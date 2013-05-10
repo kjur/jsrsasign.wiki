@@ -4,11 +4,14 @@ KJUR.asn1 ASN.1 DER classes are very similar to [ASN.1 classes of BouncyCastle J
 
 ### Getting Started
 When you want to generate this data structure:
+
     SEQUENCE {
         INTEGER 3
         UTF8String 'apple'
         OBJECT IDENTIFIER serialNumber (2 5 4 5) }
+
 you can get its hexadecimal encoded data by following code:
+
     var seq =
         new KJUR.asn1.DERSequence({'array': 
                                    [new KJUR.asn1.DERInteger({'int':3}),
