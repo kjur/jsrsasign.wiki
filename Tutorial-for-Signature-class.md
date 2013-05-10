@@ -20,7 +20,7 @@ You can also update a hexadecimal string as hash input.
     sig.updateHex('5f6de0');
     var sigValueHex = sig.sign()
 
-### progressive hashing
+### progressive signing
 The 'updateHex' and 'updateString' method can be called one or more times.
 
     var sig = new KJUR.crypto.Signature({"alg": "SHA1withRSA", "prov": "cryptojs/jsrsa"});
