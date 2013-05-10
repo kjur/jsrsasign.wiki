@@ -48,3 +48,7 @@ To use MessageDigest class following codes will be required.
     <script src="http://crypto-js.googlecode.com/svn/tags/3.1.2/build/components/core-min.js"></script>
     <script src="http://crypto-js.googlecode.com/svn/tags/3.1.2/build/components/sha1.js"></script>
     <script src="http://kjur.github.io/jsrsasign/crypto-1.0.js"></script>
+
+### Reference
+
+* [CryptoJS Library](https://code.google.com/p/crypto-js/) - progressive hashing supported crypto library
