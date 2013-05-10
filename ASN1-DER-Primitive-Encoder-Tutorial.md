@@ -18,3 +18,14 @@ you can get its hexadecimal encoded data by following code:
                                     new KJUR.asn1.DERUTF8String({'str':'apple'}),
                                     new KJUR.asn1.DERObjectIdentifier({'oid':'2.5.4.5'})]});
     var hDATA = seq.getEncodedHex(); // result will be 300f0201030c056170706c650603550405
+
+ASN.1 primitive classes constructor may have a argument as initial parameters such like {'int': 3}. Superclass of the ASN.1 primitive class is KJUR.asn1.ASN1Object and it has getEncodedHex() method. It returns a hexadecimal encoded string of the ASN1Object.
+
+### ASN.1 TLV structure
+ASN.1 has tag(T), length(L) and value(V) structure. For example, above hexadecimal data has following TLV structure.
+
+    [30][0f] - SEQUENCE len=0f
+        [02][01][03]         - INTEGER len=1 Val=3
+        [0c][05][6170706c65] - UTF8STRING len=5 Val=apple
+        [06][03][550405]     - OID len=3 Val=2.5.4.5
+
