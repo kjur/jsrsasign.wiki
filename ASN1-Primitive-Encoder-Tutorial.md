@@ -3,3 +3,16 @@ ITU-T X.690 ASN.1 DER format is used for network protocol, digital certificate o
 KJUR.asn1 ASN.1 DER classes are very similar to [ASN.1 classes of BouncyCastle JCE Library](http://www.bouncycastle.org/docs/docs1.6/index.html?org/bouncycastle/asn1/package-summary.html). If you know it you can learn KJUR.asn1 classes easily.
 
 ### Getting Started
+When you want to generate this data structure:
+    SEQUENCE {
+        INTEGER 3
+        UTF8String 'apple'
+        OBJECT IDENTIFIER serialNumber (2 5 4 5) }
+you can get its hexadecimal encoded data by following code:
+    var seq =
+        new KJUR.asn1.DERSequence({'array': 
+                                   [new KJUR.asn1.DERInteger({'int':3}),
+                                    new KJUR.asn1.DERUTF8String({'str':'apple'}),
+                                    new KJUR.asn1.DERObjectIdentifier({'oid':'2.5.4.5'})]});
+    var hDATA = seq.getEncodedHex();
+
