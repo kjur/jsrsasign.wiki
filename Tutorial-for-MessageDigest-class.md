@@ -37,3 +37,14 @@ To update and digest in a one method you can use 'digestHex' or 'digestString' m
     var md = new KJUR.crypto.MessageDigest({"alg": "sha1", "prov": "cryptojs"});
     var hashValueHex = md.digestString('orange');
 
+### supported hash algorithms and cryptographic providers
+Currently MessageDigest class supports 'sha1' and 'cryptojs' only.
+However other algorithms and providers will be supported near in the future.
+
+### required JavaScript sources
+To use MessageDigest class following codes will be required.
+
+    <script src="http://yui.yahooapis.com/2.9.0/build/yahoo/yahoo-min.js"></script>
+    <script src="http://crypto-js.googlecode.com/svn/tags/3.1.2/build/components/core-min.js"></script>
+    <script src="http://crypto-js.googlecode.com/svn/tags/3.1.2/build/components/sha1.js"></script>
+    <script src="http://kjur.github.io/jsrsasign/crypto-1.0.js"></script>
