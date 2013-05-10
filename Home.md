@@ -2,8 +2,8 @@ Welcome to the jsrsasign wiki!
 
 ## PROGRAMMING TUTORIAL
 
-[ASN.1 encoder class tutorial](https://github.com/kjur/jsrsasign/wiki/Tutorial-ASN1)
-
+* [MessageDigest class tutorial](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-MessageDigest-class)
+* [ASN.1 encoder class tutorial](https://github.com/kjur/jsrsasign/wiki/Tutorial-ASN1)
 
 
 
