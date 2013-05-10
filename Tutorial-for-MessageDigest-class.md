@@ -1,4 +1,4 @@
-The [KJUR.crypto.MessageDigest](http://kjur.github.io/jsrsasign/api/symbols/KJUR.crypto.MessageDigest.html) class is a very similar to Java JCE [java.security.MessageDigest] (http://docs.oracle.com/javase/7/docs/api/index.html?java/security/MessageDigest.html) class for cryptographic  hash algorithm calculation.
+The [KJUR.crypto.MessageDigest](http://kjur.github.io/jsrsasign/api/symbols/KJUR.crypto.MessageDigest.html) class is a very similar to Java JCE [java.security.MessageDigest] (http://docs.oracle.com/javase/7/docs/api/index.html?java/security/MessageDigest.html) class for cryptographic  hash algorithm calculation. So it's easy to learn.
 
 ### Getting Started
 Here is a basic example for 'SHA1' hash calculation.
