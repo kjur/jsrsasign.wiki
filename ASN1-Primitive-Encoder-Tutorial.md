@@ -17,5 +17,4 @@ you can get its hexadecimal encoded data by following code:
                                    [new KJUR.asn1.DERInteger({'int':3}),
                                     new KJUR.asn1.DERUTF8String({'str':'apple'}),
                                     new KJUR.asn1.DERObjectIdentifier({'oid':'2.5.4.5'})]});
-    var hDATA = seq.getEncodedHex();
-
+    var hDATA = seq.getEncodedHex(); // result will be 300f0201030c056170706c650603550405
