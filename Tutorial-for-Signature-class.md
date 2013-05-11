@@ -46,10 +46,18 @@ To update and digest in a one method you can use 'signHex' or 'signString' metho
     sig.initSign(rsaPrivateKey);
     var sigValueHex = sig.signHex('1bdeff')
 
-### supported signature algorithms and cryptographic providers
-Currently Signature class supports 'SHA1withRSA' and 'cryptojs/jsrsa' only.
+### supported cryptographic providers and signature algorithms
+Here is a list of supported cryptographic providers and signature algorithms.
+
+* cryptojs/jsrsa - MD5withRSA
+* cryptojs/jsrsa - SHA1withRSA
+* cryptojs/jsrsa - SHA224withRSA
+* cryptojs/jsrsa - SHA256withRSA
+* cryptojs/jsrsa - SHA384withRSA
+* cryptojs/jsrsa - SHA512withRSA
+* cryptojs/jsrsa - RIPEMD160withRSA
+
 Also Signature class doesn't support signature validation at this time.
-However other algorithms and providers will be supported near in the future.
 
 ### required JavaScript sources
 To use Signature class following codes will be required.
