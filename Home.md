@@ -1,4 +1,4 @@
-[[TOP]](http://kjur.github.io/jsrsasign/)|[[DOWNLOAD]](https://github.com/kjur/jsrsasign/tags/)|[[TUTORIAL]](https://github.com/kjur/jsrsasign/wiki#programming-tutorial)
+[TOP](http://kjur.github.io/jsrsasign/) | [DOWNLOAD](https://github.com/kjur/jsrsasign/tags/) | [TUTORIAL](https://github.com/kjur/jsrsasign/wiki#programming-tutorial)
 
 Welcome to the jsrsasign wiki! Project top page is [here](http://kjur.github.io/jsrsasign/).
 
