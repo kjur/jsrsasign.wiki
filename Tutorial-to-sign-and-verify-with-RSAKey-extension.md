@@ -6,7 +6,7 @@ RSA signing and verifying by extended RSAKey is **_DEPRECATED_** and will not be
 
 Signature class has following advantages:
 
-* RSAKey can sign string only however Signature class can also sign a hexadecimal string.
+* RSAKey can sign a string only however Signature class can also sign a hexadecimal string.
 * progressive signing for large sized data.
 * class and methods are aligned to Java JCE Signature class
 * easy to understand and learn
