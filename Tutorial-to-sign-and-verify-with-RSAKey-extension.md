@@ -2,7 +2,16 @@
 ***
 
 ### (DEPRECATED)
-RSA signing and verifying by extended RSAKey is **_DEPRECATED_** and will not be supported near in the future. Please move to Signature class. Thanks.
+RSA signing and verifying by extended RSAKey is **_DEPRECATED_** and will not be supported near in the future. Please consider to move to Signature class. Thanks.
+
+Signature class has following advantages:
+
+* progressive signing for large sized data.
+* class and methods are aligned to Java JCE Signature class
+* easy to understand and learn
+* good class architecture
+* less global variables and functions
+
 
 ### Signing
 Here is an example to sign a string "aaa" with "SHA1withRSA" algorithm by PEM formatted private key.
