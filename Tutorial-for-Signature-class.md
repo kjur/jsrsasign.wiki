@@ -14,6 +14,17 @@ Here is a basic example for 'SHA1withRSA' signature calculation.
     // calculate signature
     var sigValueHex = sig.sign()
 
+Here is a example for signature validation.
+
+    // initialize
+    var sig = new KJUR.crypto.Signature({"alg": "SHA1withRSA", "prov": "cryptojs/jsrsa"});
+    // initialize for signature validation
+    sig.initVerifyByCertificatePEM("-----BEGIN CERTIFICATE-----(snip)"); // signer's certificate
+    // update data
+    sig.updateString('aaa')
+    // verify signature
+    var isValid = sig.verify(sigValueHex)
+
 ### for hexadecimal input
 You can also update a hexadecimal string as hash input.
 
@@ -56,8 +67,6 @@ Here is a list of supported cryptographic providers and signature algorithms.
 * cryptojs/jsrsa - SHA384withRSA
 * cryptojs/jsrsa - SHA512withRSA
 * cryptojs/jsrsa - RIPEMD160withRSA
-
-Also Signature class doesn't support signature validation at this time.
 
 ### required JavaScript sources
 To use Signature class following codes will be required.
