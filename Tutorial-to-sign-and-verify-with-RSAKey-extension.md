@@ -4,7 +4,7 @@
 ### (DEPRECATED)
 RSA signing and verifying by extended RSAKey is **_DEPRECATED_** and will not be supported near in the future. Please move to Signature class. Thanks.
 
-### Signing Signature
+### Signing
 Here is an example to sign a string "aaa" with "SHA1withRSA" algorithm by PEM formatted private key.
 
     var rsa = new RSAKey();
