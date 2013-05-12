@@ -24,4 +24,13 @@ To read a key as RSAKey object here is an example code:
     var rsa = new RSAKey();
     rsa.readPrivateKeyFromASN1HexString(decryptedKeyHex);
 
+### Supported Key Encryption Algorithm
+Here are supported algorithms.
+
+* DES-EDE3-CBC
+* AES-256-CBC
+* AES-192-CBC
+* AES-128-CBC
+
+***
 
