@@ -24,6 +24,8 @@ To read a key as RSAKey object here is an example code:
     var rsa = new RSAKey();
     rsa.readPrivateKeyFromASN1HexString(decryptedKeyHex);
 
+The private key you just loaded will be used for signing or encryption.
+
 ### Supported Key Encryption Algorithm
 Here are supported algorithms.
 
