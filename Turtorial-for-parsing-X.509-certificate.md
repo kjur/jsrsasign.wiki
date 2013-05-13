@@ -6,7 +6,7 @@
 * get basic fields
 * get subject public key as RSAKey object
 
-*** Getting Started
+### Getting Started
 PEM formatted X.509 certificate is a plain text such as:
 
     -----BEGIN CERTIFICATE-----
