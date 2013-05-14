@@ -40,8 +40,15 @@ To update and digest in a one method you can use 'digestHex' or 'digestString' m
     var hashValueHex = md.digestString('orange');
 
 ### supported hash algorithms and cryptographic providers
-Currently MessageDigest class supports 'sha1' and 'cryptojs' only.
-However other algorithms and providers will be supported near in the future.
+MessageDigest class supports combinations of following providers and hash algorithms.
+
+* cryptojs - md5
+* cryptojs - sha1
+* cryptojs - sha224
+* cryptojs - sha256
+* cryptojs - sha384
+* cryptojs - sha512
+* cryptojs - ripemd160
 
 ### required JavaScript sources
 To use MessageDigest class following codes will be required.
