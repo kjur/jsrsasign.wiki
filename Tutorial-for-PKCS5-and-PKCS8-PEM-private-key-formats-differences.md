@@ -40,3 +40,8 @@ This section show the difference between following private key formats with samp
     ... (snip) ...
     IjsZNp6zmlqf/RXnETsJjGd0TXRWaEdu+XOOyVyPskX2177X9DUJoD31
     -----END ENCRYPTED PRIVATE KEY-----
+
+To convert from PKCS#5 private key to encrypted PKCS#8 private key:
+
+    % openssl pkcs8 -in p5plain.pem -topk8 -v2 -des3 -out p8enc.pem
+  
