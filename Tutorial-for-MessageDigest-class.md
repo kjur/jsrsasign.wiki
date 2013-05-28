@@ -51,11 +51,26 @@ MessageDigest class supports combinations of following providers and hash algori
 * cryptojs - ripemd160
 
 ### required JavaScript sources
-To use MessageDigest class following codes will be required.
+To use MessageDigest class following JavaScript codes are required with this order:
 
-    <script src="http://yui.yahooapis.com/2.9.0/build/yahoo/yahoo-min.js"></script>
+    // core-min.js required in case cryptojs provider is used
     <script src="http://crypto-js.googlecode.com/svn/tags/3.1.2/build/components/core-min.js"></script>
+    // x64-core.js required in case sha384 and sha512 algorithm of cryptojs is used
+    <script src="http://crypto-js.googlecode.com/svn/tags/3.1.2/build/components/x64-core.js"></script>
+    // sha256.js is required if sha224 of cryptojs is used
+    <script src="http://crypto-js.googlecode.com/svn/tags/3.1.2/build/components/sha256.js"></script>
+    // sha512.js is required if sha384 of cryptojs is used
+    <script src="http://crypto-js.googlecode.com/svn/tags/3.1.2/build/components/sha512.js"></script>
+    // these depends on algorithm to be used
+    <script src="http://crypto-js.googlecode.com/svn/tags/3.1.2/build/components/md5.js"></script>
     <script src="http://crypto-js.googlecode.com/svn/tags/3.1.2/build/components/sha1.js"></script>
+    <script src="http://crypto-js.googlecode.com/svn/tags/3.1.2/build/components/sha224.js"></script>
+    <script src="http://crypto-js.googlecode.com/svn/tags/3.1.2/build/components/sha384.js"></script>
+    <script src="http://crypto-js.googlecode.com/svn/tags/3.1.2/build/components/ripemd160.js"></script>
+    // for sha256 of sjcl provider
+    <script src="http://bitwiseshiftleft.github.io/sjcl/sjcl.js"></script>
+    // for crypto-1.0.js
+    <script src="http://yui.yahooapis.com/2.9.0/build/yahoo/yahoo-min.js"></script>
     <script src="http://kjur.github.io/jsrsasign/crypto-1.0.js"></script>
 
 ### Reference
