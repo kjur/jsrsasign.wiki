@@ -76,3 +76,4 @@ To use MessageDigest class following JavaScript codes are required with this ord
 ### Reference
 
 * [CryptoJS Library](https://code.google.com/p/crypto-js/) - progressive hashing supported crypto library
+* [SJCL](http://bitwiseshiftleft.github.io/) - Stanford JavaScript Crypto Library which also supports progressive hashing
