@@ -49,6 +49,7 @@ MessageDigest class supports combinations of following providers and hash algori
 * cryptojs - sha384
 * cryptojs - sha512
 * cryptojs - ripemd160
+* sjcl - sha256  (NEW since crypto 1.0.4, sjcl only supports sha256)
 
 ### required JavaScript sources
 To use MessageDigest class following JavaScript codes are required with this order:
