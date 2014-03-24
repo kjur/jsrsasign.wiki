@@ -12,5 +12,5 @@ from bitcoin import *
 * pubtoaddr(公開鍵16進数文字列) => アドレス文字列(base58checkエンコード)
 * random_key() => 16進数64文字秘密鍵相当
 * encode_pubkey(公開鍵16進数文字列, 'bin') => バイナリ形式公開鍵
-
+* bin_to_b58check(bin_hash160(pubbin1), 0) => アドレス文字列
 
