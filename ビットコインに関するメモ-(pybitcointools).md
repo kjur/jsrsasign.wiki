@@ -10,5 +10,6 @@ from bitcoin import *
 * hash160(16進数文字列) => RIPEMD160-16進数文字列、40文字
 * privtopub(秘密鍵16進数文字列) => 公開鍵16進数文字列
 * pubtoaddr(公開鍵16進数文字列) => アドレス文字列(base58checkエンコード)
+* random_key() => 16進数64文字秘密鍵相当
 
 
