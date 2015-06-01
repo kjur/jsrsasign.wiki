@@ -1,6 +1,11 @@
 [TOP](http://kjur.github.io/jsrsasign/) | [DOWNLOADS](https://github.com/kjur/jsrsasign/releases/) | [TUTORIALS](https://github.com/kjur/jsrsasign/wiki#programming-tutorial) | [API REFERENCE](http://kjur.github.io/jsrsasign/api/) | [DEMOS](http://kjur.github.io/jsrsasign/index.html#demo)
 
 *** 
+To use jsrsasign including jsjws on your browser, just include 'jsrsasign-latest-all-min.js' script as following: 
+
+    <script language="JavaScript" type="text/javascript"
+            src="http://kjur.github.io/jsrsasign/jsrsasign-latest-all-min.js">
+    </script>
 
 The 'jsrsasign' 4.8.0 or later supports validation for JSON Web Token(JWT) by [KJUR.jws.JWS.verifyJWT](http://kjur.github.io/jsrsasign/api/symbols/KJUR.jws.JWS.html#.verifyJWT) method. To verify it, you need key for signature of JWT and some parameters.
 
