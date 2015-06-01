@@ -1,6 +1,12 @@
 [TOP(jsrsasign)](http://kjur.github.io/jsrsasign/) | [WIKI](https://github.com/kjur/jsrsasign/wiki/) | [DOWNLOADS](https://github.com/kjur/jsrsasign/releases/) | [TUTORIALS](https://github.com/kjur/jsrsasign/wiki#programming-tutorial) | [API REFERENCE](http://kjur.github.io/jsrsasign/api/) | [DEMOS](http://kjur.github.io/jsrsasign/index.html#demo)
 
 ***
+To use jsrsasign including jsjws on your browser, just include 'jsrsasign-latest-all-min.js' script as following: 
+
+    <script language="JavaScript" type="text/javascript"
+            src="http://kjur.github.io/jsrsasign/jsrsasign-latest-all-min.js">
+    </script>
+
 JSON Web Token(JWT) generation is very similar to JSON Web Signature(JWS) generation since those difference is just payload. JWS generation is to create header and payload JSON object with necessary claims and then sign it.
 
 Time in JWS/JWT, integer value for UNIX origin time since 1970 Jan 1 will be used. To specify time value [KJUR.jws.IntData.get](http://kjur.github.io/jsrsasign/api/symbols/KJUR.jws.IntDate.html#.get) method is very useful.
