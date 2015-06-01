@@ -1,6 +1,12 @@
 [TOP(jsrsasign)](http://kjur.github.io/jsrsasign/) | [WIKI](https://github.com/kjur/jsrsasign/wiki/) | [DOWNLOADS](https://github.com/kjur/jsrsasign/releases/) | [TUTORIALS](https://github.com/kjur/jsrsasign/wiki#programming-tutorial) | [API REFERENCE](http://kjur.github.io/jsrsasign/api/) | [DEMOS](http://kjur.github.io/jsrsasign/index.html#demo)
 
 ***
+To use jsrsasign including jsjws on your browser, just include 'jsrsasign-latest-all-min.js' script as following: 
+
+    <script language="JavaScript" type="text/javascript"
+            src="http://kjur.github.io/jsrsasign/jsrsasign-latest-all-min.js">
+    </script>
+
 To generate a [RFC 7515 JSON Web Signature(JWS)](https://tools.ietf.org/html/rfc7515), first you may prepare 'Header' and 'Payload'. The header will be an JSON object which has signed properties such like 'alg' for signature algorithm. As for payload, any string can be used.
 
     var oHeader = {alg: "HS256"};
