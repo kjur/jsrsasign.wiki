@@ -30,6 +30,5 @@ When you want to sign JWT by your private key, [KEYUTIL.getKey](http://kjur.gith
     var prvKey = KEYUTIL.getKey(sPKCS8PEM, "password");
     var sJWT = KJUR.jws.JWS.sign("RS256", sHeader, sPayload, prvKey);
 
-
-
+Please also see [Online JWT generation/verification](https://kjur.github.io/jsrsasign/tool_jwt.html) tool.
 
