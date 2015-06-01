@@ -38,6 +38,8 @@ As for other acceptable claims like 'iss', 'sub' and 'aud', sample fill be follo
                                          {alg: ['HS256'],
                                           verifyAt: IntDate.get('20150601000000Z'),
                                           iss: ['http://foo.com', http://us.foo.com],
-                                          sub: ['mailto:mike@foo.com', 'mailto:kate@foo.com'],
-                                          aud: ['http://foo.com/employee', http://foo.com/partner]});
+                                          sub: ['mailto:mike@foo.com',
+                                                'mailto:kate@foo.com'],
+                                          aud: ['http://foo.com/employee',
+                                                'http://foo.com/partner']});
 
