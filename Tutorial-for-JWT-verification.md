@@ -13,8 +13,23 @@ For example, certificate will be shown as following text.
     ... snip ... (Base64 encoded certificate)
     ----- END CERTIFICATE -----
 
-When you have a string for PEM certificate, you can get public key object by following method.
+When you have a string for PEM certificate, you can load public key object by following method.
 
     var pubkey = KEYUTIL.getKey(certStr)
+
+You can use the same method to load public key PEM file.
+
+Following code is for simplest HS256 JWT validation and to verify signature, time
+(i.e. ordering current time with 'exp', 'nbf' and 'iat' claims) and acceptable algorithm:
+
+    var isValid = KJUR.jws.JWS.verifyJWT("eyT...", "616161", {alg: ['HS256']});
+
+If you want to verify JWT at specified time, you can use 'verifyAt' property:
+
+    // verify JWT at 1 Jun 2015.
+    var IntDate = KJUR.jws.IntDate;
+    var isValid = KJUR.jws.JWS.verifyJWT("eyT...", "616161", 
+                                         {alg: ['HS256'],
+                                          verifyAt: IntDate.get('20150601000000Z')});
 
 
