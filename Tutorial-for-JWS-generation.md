@@ -11,5 +11,18 @@ Then you should prepare HMAC shared key or private key for public key cryptograp
 
     var sJWS = KJUR.jws.JWS.sign("HS256", sHeader, sPayload, "616161");
 
-In order to use RSA algorithm or RSA-PSS algorithm for signing, you may prepare RSAKey object of private key.
+In order to use RSA algorithm or RSA-PSS algorithm for signing, you may prepare RSAKey object of private key. [KEYUTIL.getKey](http://kjur.github.io/jsrsasign/api/symbols/KEYUTIL.html#.getKey) method can be used to load PKCS#1 or PKCS#8 PEM formatted encrypted or plain RSA/DSA/ECC private key. Here is an example for RSA key:
+
+    var prvKey = KEYUTIL.getKey(sRSAPRV_PKCS8PEM, "password");
+    var sJWS = KJUR.jws.JWS.sign("RS256", JSON.stringify({alg: "RS256"}), sPayload, prvKey);
+
+As for RSA-PSS, the same as well:
+
+    var sJWS = KJUR.jws.JWS.sign("PS256", JSON.stringify({alg: "PS256"}), sPayload, prvKey);
+
+As for ECC ECDSA, code will be following:
+
+    var prvKey = KEYUTIL.getKey(sECCPRV_PKCS8PEM, "password");
+    var sJWS = KJUR.jws.JWS.sign("ES256", JSON.stringify({alg: "ES256"}), sPayload, prvKey);
+
 
