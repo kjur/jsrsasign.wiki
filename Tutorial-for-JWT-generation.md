@@ -5,7 +5,7 @@ JSON Web Token(JWT) generation is very similar to JSON Web Signature(JWS) genera
 
 Time in JWS/JWT, integer value for UNIX origin time since 1970 Jan 1 will be used. To specify time value [KJUR.jws.IntData.get](http://kjur.github.io/jsrsasign/api/symbols/KJUR.jws.IntDate.html#.get) method is very useful.
 
-Here is a sample for a JWT generation:
+Here is a sample for a JWT generation with HS256 signature algorithm:
 
     // Header
     var oHeader = {alg: 'HS256', typ: 'JWT'};
@@ -20,10 +20,11 @@ Here is a sample for a JWT generation:
     oPayload.exp = tEnd;
     oPayload.jti = "id123456";
     oPayload.aud = "http://foo.com/employee";
-    // Sign JWT
+    // Sign JWT, password=616161
     var sHeader = JSON.stringify(oHeader);
     var sPayload = JSON.stringify(oPayload);
     var sJWT = KJUR.jws.JWS.sign("HS256", sHeader, sPayload, "616161");
+
 
 
 
