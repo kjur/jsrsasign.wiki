@@ -19,17 +19,25 @@ When you have a string for PEM certificate, you can load public key object by fo
 
 You can use the same method to load public key PEM file.
 
-Following code is for simplest HS256 JWT validation and to verify signature, time
-(i.e. ordering current time with 'exp', 'nbf' and 'iat' claims) and acceptable algorithm:
+Following code is for simplest HS256 JWT validation and to verify signature, time(i.e. ordering current time with 'exp', 'nbf' and 'iat' claims) existence of 'jti' claim and acceptable algorithm:
 
     var isValid = KJUR.jws.JWS.verifyJWT("eyT...", "616161", {alg: ['HS256']});
 
 If you want to verify JWT at specified time, you can use 'verifyAt' property:
 
-    // verify JWT at 1 Jun 2015.
+    // verify JWT at 1 Jun 2015. HMAC shared key is "616161" (i.e. string "aaa")
     var IntDate = KJUR.jws.IntDate;
     var isValid = KJUR.jws.JWS.verifyJWT("eyT...", "616161", 
                                          {alg: ['HS256'],
                                           verifyAt: IntDate.get('20150601000000Z')});
 
+As for other acceptable claims like 'iss', 'sub' and 'aud', sample fill be following:
+
+    var IntDate = KJUR.jws.IntDate;
+    var isValid = KJUR.jws.JWS.verifyJWT("eyT...", "616161", 
+                                         {alg: ['HS256'],
+                                          verifyAt: IntDate.get('20150601000000Z'),
+                                          iss: ['http://foo.com', http://us.foo.com],
+                                          sub: ['mailto:mike@foo.com', 'mailto:kate@foo.com'],
+                                          aud: ['http://foo.com/employee', http://foo.com/partner]});
 
