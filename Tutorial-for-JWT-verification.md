@@ -8,13 +8,13 @@ If HMAC is used for JWT signing, you can specify shared key by a hexadecimal str
 
 For example, certificate will be shown as following text.
 
- ----- BEGIN CERTIFICATE -----
- MIIDET....
- ... snip ... (Base64 encoded certificate)
- ----- END CERTIFICATE -----
+    ----- BEGIN CERTIFICATE -----
+    MIIDET....
+    ... snip ... (Base64 encoded certificate)
+    ----- END CERTIFICATE -----
 
 When you have a string for PEM certificate, you can get public key object by following method.
 
- var pubkey = KEYUTIL.getKey(certStr)
+    var pubkey = KEYUTIL.getKey(certStr)
 
 
