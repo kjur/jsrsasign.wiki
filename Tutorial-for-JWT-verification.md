@@ -43,4 +43,4 @@ As for other acceptable claims like 'iss', 'sub' and 'aud', sample fill be follo
                                           aud: ['http://foo.com/employee',
                                                 'http://foo.com/partner']});
 
-Please also see [Online JWT verification]"https://kjur.github.io/jsrsasign/tool_jwtveri.html" tool.
+Please also see [Online JWT verification](https://kjur.github.io/jsrsasign/tool_jwtveri.html) tool.
