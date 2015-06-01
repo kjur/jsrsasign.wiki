@@ -13,3 +13,4 @@ Welcome to the jsrsasign wiki! Project top page is [here](http://kjur.github.io/
 * [Tutorial to sign and verify with RSAKey extension](https://github.com/kjur/jsrsasign/wiki/Tutorial-to-sign-and-verify-with-RSAKey-extension) (DEPRECATED)
 
 ## JSON Web Signature/Token PROGRAMMING TUTORIAL
+* [Tutorial for JWT verification](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWT-verification)
