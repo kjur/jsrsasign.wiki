@@ -31,7 +31,7 @@ Here is a sample for a JWT generation with HS256 signature algorithm:
     var sPayload = JSON.stringify(oPayload);
     var sJWT = KJUR.jws.JWS.sign("HS256", sHeader, sPayload, "616161");
 
-When you want to sign JWT by your private key, [KEYUTIL.getKey](http://kjur.github.io/jsrsasign/api/symbols/KEYUTIL.html#.getKey) method can be used to load PKCS#1 or PKCS#8 PEM formatted encrypted or plain private key. Here is an example:
+When you want to sign JWT by your private key of public key cryptography, [KEYUTIL.getKey](http://kjur.github.io/jsrsasign/api/symbols/KEYUTIL.html#.getKey) method can be used to load PKCS#1 or PKCS#8 PEM formatted encrypted or plain private key. Here is an example:
 
     var prvKey = KEYUTIL.getKey(sPKCS8PEM, "password");
     var sJWT = KJUR.jws.JWS.sign("RS256", sHeader, sPayload, prvKey);
