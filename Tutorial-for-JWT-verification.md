@@ -50,8 +50,8 @@ As for other acceptable claims like 'iss', 'sub' and 'aud', sample fill be follo
 
 Finally, to get JSON object of header and payload in the token, there are many ways but here is one:
 
- var sJWT = "eyT...";
- var headerObj = KJUR.jws.JWS.readSafeJSONString(b64utoutf8(sJWT.split(".")[0]));
- var payloadObj = KJUR.jws.JWS.readSafeJSONString(b64utoutf8(sJWT.split(".")[1]));
+    var sJWT = "eyT...";
+    var headerObj = KJUR.jws.JWS.readSafeJSONString(b64utoutf8(sJWT.split(".")[0]));
+    var payloadObj = KJUR.jws.JWS.readSafeJSONString(b64utoutf8(sJWT.split(".")[1]));
 
 Please also see [Online JWT verification](https://kjur.github.io/jsrsasign/tool_jwtveri.html) tool.
