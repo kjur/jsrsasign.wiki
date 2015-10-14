@@ -14,7 +14,7 @@ Welcome to the jsrsasign wiki! Project top page is [here](http://kjur.github.io/
 
 ## VERSION MIGRATION GUIDE
 
-* [jsrsasign JWS API 4.9.2 to 5.0.0 migration guide](https://github.com)/
+* [jsrsasign JWS API 4.9.2 to 5.0.0 migration guide](https://github.com/kjur/jsrsasign/wiki/jsrsasign-JWS-API-4.9.2-to-5.0.0-migration-guide)
 
 ## JSON Web Signature/Token PROGRAMMING TUTORIAL
 * [Tutorial for JWS generation](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWS-generation)
