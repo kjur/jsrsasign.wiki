@@ -1,4 +1,4 @@
-While jsrsasign version from 4.9.2 to 5.0.0 or later, some deprecated JWS class APIs are removed.
+While jsrsasign version update from 4.9.2 to 5.0.0 or later, some deprecated JWS class APIs are removed.
 
 This page will show you how to migrate your code for jsrsasign 5.0.0.
 
