@@ -21,7 +21,7 @@ From JWS.verifyByPemX509Cert
 
     var jws = new KJUR.jws.JWS();
     var isValid = jws.verifyJWSByPemX509Cert(sJWS, sPemX509Cert);
-
+    // will be modified to 
     var pubkey = KEYUTIL.getKey(sPemX509Cert);
     var isValid = KJUR.jws.JWS.verify(sJWS, pubkey);
 
