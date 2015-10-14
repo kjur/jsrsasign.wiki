@@ -14,7 +14,7 @@ From JWS.verifyJWSByKey
 
     var jws = new KJUR.jws.JWS();
     var isValid = jws.verifyJWSByKey(sJWS, key);
-
+    &darr;
     var isValid = KJUR.jws.JWS.verify(sJWS, key);
 
 From JWS.verifyByPemX509Cert
