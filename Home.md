@@ -12,6 +12,10 @@ Welcome to the jsrsasign wiki! Project top page is [here](http://kjur.github.io/
 * [Tutorial for reading PKCS#5 RSA private key with password](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-reading-PKCS%235-RSA-private-key-with-password)
 * [Tutorial to sign and verify with RSAKey extension](https://github.com/kjur/jsrsasign/wiki/Tutorial-to-sign-and-verify-with-RSAKey-extension) (DEPRECATED)
 
+## VERSION MIGRATION GUIDE
+
+* [jsrsasign JWS API 4.9.2 to 5.0.0 migration guide](https://github.com)/
+
 ## JSON Web Signature/Token PROGRAMMING TUTORIAL
 * [Tutorial for JWS generation](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWS-generation)
 * [Tutorial for JWS verification](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWS-verification)
