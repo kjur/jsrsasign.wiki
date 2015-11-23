@@ -1,8 +1,8 @@
 1. aaa
 
-* * aaa
+** aaa
 
-* * * bbb
+*** bbb
 
 1. aaa
 
