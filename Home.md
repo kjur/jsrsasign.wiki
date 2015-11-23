@@ -11,6 +11,10 @@ It also provides npm packages and can be installed as following ('-g' for global
 
     % npm install -g jsrasign
 
+Off course, you can also clone by git:
+
+    % git clone https://github.com/kjur/jsrsasign.git
+
 ## PROGRAMMING TUTORIAL
 
 * [MessageDigest class tutorial](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-MessageDigest-class)
