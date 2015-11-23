@@ -4,8 +4,11 @@ Welcome to the jsrsasign wiki! Project top page is [here](http://kjur.github.io/
 
 ## INSTALLATION
 The 'jsrsasign' provides bower package and can be installed as following:
+
     % bower install jsrsasign
+
 It also provides npm packages and can be installed as following ('-g' for global installation):
+
     % npm install -g jsrasign
 
 ## PROGRAMMING TUTORIAL
