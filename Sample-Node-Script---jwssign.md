@@ -22,7 +22,7 @@ To output JWS signature to standard output not to a file, you can specify "-" as
 
 To force specifying signature algorithm as though whatever algorithm specified in a header, use "-f" option:
 
-   % jwssign -k rsa1.prv -f PS384 '{"typ":"jws","alg":"RS256"}' payload.txt aaa.jws
+    % jwssign -k rsa1.prv -f PS384 '{"typ":"jws","alg":"RS256"}' payload.txt aaa.jws
 
 For RSA private key, you can specify RS* and PS* signature algorithms.
 
