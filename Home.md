@@ -37,3 +37,4 @@ Off course, you can also clone by git:
 
 ## Sample Node script tools
 * [jwssign - sign JWS(JSON Web Signature)](https://github.com/kjur/jsrsasign/wiki/Sample-Node-Script---jwssign)
+* [jwtverify - verify JWT/JWS signature](https://github.com/kjur/jsrsasign/wiki/Sample-Node-Script---jwtverify)
