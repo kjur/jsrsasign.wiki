@@ -6,7 +6,8 @@ This script signs JWS(JSON Web Signature) by specified header and payload file o
 # USAGE
 To generate JWS file 'aaa.jws' with specified PKCS#8 RSA private key 'rsa1.prv', header and payload, type following at the command line:
 
-    % jwssign -k rsa1.prv '{"typ":"jws","alg":"RS256"}' '{"product":"orange","quantity":100}' aaa.jws
+    % jwssign -k rsa1.prv '{"typ":"jws","alg":"RS256"}' \
+                          '{"product":"orange","quantity":100}' aaa.jws
 
 Generated file will be following:
     eyJ0eXAiOiJqd3MiLCJhbGciOiJSUzI1NiJ9.eyJuYW1lIjoib...
@@ -47,7 +48,8 @@ With '-h' or '--help' option, script shows command line help:
 
     % jwssign -h
   
-    Usage: jwssign [options] <JWS Header file/string> <JWS payload file/string> <output JWS file>
+    Usage: jwssign [options] <JWS Header file/string> \
+                             <JWS payload file/string> <output JWS file>
   
     sign JWS by header/payload file or string
   
