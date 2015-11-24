@@ -9,6 +9,8 @@
 
 ## COMMAND LINE HELP
 
+Script supports '-h' or '--help' option for help:
+
     % jwtverify -h
   
     Usage: jwtverify [options] <JWT/JWS file or string to verify>
