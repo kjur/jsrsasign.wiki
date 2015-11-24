@@ -3,6 +3,8 @@
 
 # CODE
 
+Script source code is [here](https://github.com/kjur/jsrsasign/blob/master/sample_node/jwssign).
+
 # DESCRIPTION
 This script signs JWS(JSON Web Signature) by specified header and payload file or string. This can be also sign JWT(JSON Web Token) by specifying proper header and payload.
 
