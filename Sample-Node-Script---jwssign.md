@@ -41,6 +41,7 @@ To generate HS* hmac JWS signature, there are four ways to specify hmac password
 
 * -t b64u -p YWFh (specify password 'YWFh' (i.e. aaa) by Base64URL encoded string
 
+For example, to generate HS256 JWS signature with password 'passwd', command will be following:
 
     % jwssign -t utf8 -p passwd '{"typ":"jws","alg":"HS256"}' payload.txt' aaa.jws
 
