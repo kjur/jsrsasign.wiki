@@ -34,3 +34,6 @@ Off course, you can also clone by git:
 * [Tutorial for JWS verification](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWS-verification)
 * [Tutorial for JWT generation](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWT-generation)
 * [Tutorial for JWT verification](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWT-verification)
+
+## Sample Node script tools
+* [jwssign - sign JWS(JSON Web Signature)](https://github.com/kjur/jsrsasign/wiki/Sample-Node-Script---jwssign)
