@@ -34,7 +34,7 @@ For RSA private key, you can specify RS* and PS* signature algorithms.
 
 To generate ES256 signature with ECC private key, type following:
 
-    % jwssign -k ec1.prv '{"typ":"jws","alg":"ES256"}' payload.txt' aaa.jws
+    % jwssign -k ec1.prv '{"typ":"jws","alg":"ES256"}' payload.txt aaa.jws
 
 To generate HS* hmac JWS signature, there are four ways to specify hmac password using password type '-t' and password '-p' option.
 
