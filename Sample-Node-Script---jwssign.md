@@ -39,11 +39,8 @@ To generate ES256 signature with ECC private key, type following:
 To generate HS* hmac JWS signature, there are four ways to specify hmac password using password type '-t' and password '-p' option.
 
 * -t utf8 -p aaa (specify password 'aaa' by UTF-8 string)
-
 * -t hex -p 616161 (specify password '616161' (i.e. aaa) by hexadecimal string
-
 * -t b64 -p YWFh (specify password 'YWFh' (i.e. aaa) by Base64 encoded string
-
 * -t b64u -p YWFh (specify password 'YWFh' (i.e. aaa) by Base64URL encoded string
 
 For example, to generate HS256 JWS signature with password 'passwd', command will be following:
