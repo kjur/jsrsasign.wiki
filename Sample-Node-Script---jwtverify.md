@@ -29,7 +29,25 @@ For an invalid signature, following message will be shown.
     % jwtverify -k rsa2.pem aaa.jws
     This JWT/JWS is *NOT* valid.
 
+To verify HS* hmac JWS signature, there are four ways to specify hmac password using password type '-t' and password '-p' option.
 
+* -t utf8 -p aaa (specify password 'aaa' by UTF-8 string)
+* -t hex -p 616161 (specify password '616161' (i.e. aaa) by hexadecimal string
+* -t b64 -p YWFh (specify password 'YWFh' (i.e. aaa) by Base64 encoded string
+* -t b64u -p YWFh (specify password 'YWFh' (i.e. aaa) by Base64URL encoded string
+
+For example, to verify HS256 JWS signature with password '616161' in hexadecimal string, command will be following:
+
+    % jwtverify -t hex -p 616161 aaa.jws
+
+Password type "-t utf8" and password "-p passwd" is default. When the password is "passwd" for JWS, you can omit options:
+
+    % jwtverify aaa.jws (when password is string "passwd")
+    This JWT/JWS is valid.
+
+When HMAC password is string "test", then you can omit "-t utf8" option:
+
+    % jwtverify -p test aaa.jws
 
 ### JWT validation
 
