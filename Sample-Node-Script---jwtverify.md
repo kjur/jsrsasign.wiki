@@ -51,6 +51,42 @@ When HMAC password is string "test", then you can omit "-t utf8" option:
 
 ### JWT validation
 
+For JWT validation, this script will do extra check about following payload properties:
+
+* time relation among validation time, 'nbf', 'exp' and 'iat' properties
+* acceptable 'iss' property
+* acceptable 'sub' property
+
+The '-v' (verbose) option can be specified to see JSON header, JSON payload and what kind of check is done.
+
+    % jwtverify -v \
+        --accept_iss https://jwt-idp.example.com \
+        --accept_sub mailto:mike@example.com,mailto:joe@example.com \
+        --verify_at 20050101000000Z -p passwd aaa.jwt
+    *** HEADER ***
+    {
+      "alg": "HS256",
+      "typ": "JWT"
+    }
+    *** PAYLOAD ***
+    {
+      "iss": "https://jwt-idp.example.com",
+      "sub": "mailto:mike@example.com",
+      "nbf": 946684800,
+      "exp": 1262304000,
+      "iat": 946684800,
+      "jti": "id123456",
+      "typ": "https://example.com/register",
+      "aud": "http://foo1.com"
+    }
+    *** JWT/JWS VALIDATION RESULT ***
+      - on: JWS signature validation
+      - on: check acceptable signature algorithm
+      - on: verify at "20050101000000Z"
+      - on: check iss in "https://jwt-idp.example.com"
+      - on: check sub in "mailto:mike@example.com,mailto:joe@example.com"
+    This JWT/JWS is valid.
+
 ## COMMAND LINE HELP
 
 Script supports '-h' or '--help' option for help:
