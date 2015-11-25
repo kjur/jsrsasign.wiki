@@ -24,6 +24,11 @@ To verify JWS(JSON Web Signature) or signature of JWT(JSON Web Token), you need 
     % jwtverify -k rsa1.pem aaa.jws
     This JWT/JWS is valid.
 
+For an invalid signature, following message will be shown.
+
+    % jwtverify -k rsa2.pem aaa.jws
+    This JWT/JWS is *NOT* valid.
+
 
 
 ### JWT validation
