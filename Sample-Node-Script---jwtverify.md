@@ -29,13 +29,12 @@ Script supports '-h' or '--help' option for help:
   
     Options:
   
-      -h, --help                       output usage information
-      -V, --version                    output the version number
-      -s, --hmacpassstr <pass string>  Hmac(HS*) pass string (ex. passwd)
-      -x, --hmacpasshex <pass hex>     Hmac(HS*) pass hex (ex. 7e5f...)
-      -b, --hmacpassb64u <pass b64u>   Hmac(HS*) pass base 64 url encoding)
-      -k, --pubkey <file>              public key file (ex. PKCS#8 PEM or JWK)
-      -v, --verbose                    show header and payload
-      --accept_iss <iss1,...>          check iss is in the iss list (ex. a@a.com,b@b.com)
-      --accept_sub <sub1,...>          check sub is in the sub list (ex. a@a.com,b@b.com)
-      --verify_at <YYYYMMDDHHmmSSZ>    verify at specified UTC time(ex. 20151123235959Z)
+      -h, --help                          output usage information
+      -V, --version                       output the version number
+      -t, --passtype <utf8|hex|b64|b64u>  Hmac(HS*) pass type
+      -p, --pass <pass>                   Hmac(HS*) password in specfied type
+      -k, --pubkey <file>                 public key file (ex. PKCS#8 PEM or JWK)
+      -v, --verbose                       show header and payload
+      --accept_iss <iss1,...>             check iss is in the iss list (ex. a@a.com,b@b.com)
+      --accept_sub <sub1,...>             check sub is in the sub list (ex. a@a.com,b@b.com)
+      --verify_at <YYYYMMDDHHmmSSZ>       verify at specified UTC time(ex. 20151123235959Z)
