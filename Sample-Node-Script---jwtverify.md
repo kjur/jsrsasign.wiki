@@ -3,7 +3,17 @@
 
 ## CODE
 
+Script source code is [here](https://github.com/kjur/jsrsasign/blob/master/sample_node/jwtverify).
+
 ## DESCRIPTION
+
+This script is to verify JWT(JSON Web Token) or JWS(JSON Web Signature) file or string using [KJUR.jws.JWS.verifyJWT()](http://kjur.github.io/jsrsasign/api/symbols/KJUR.jws.JWS.html#.verifyJWT) method. It has following features:
+
+* HS256/384/512,RS256/384/512,PS256/384/512,ES256/384 signature algorithm support
+* string, hexadecimal and Base64URL passcode support for HS* signatures
+* JWS and JWT validation
+* JWT/JWS signature can be provided by a file or a string argument.
+* Verbose mode for validation in detail.
 
 ## USAGE
 
