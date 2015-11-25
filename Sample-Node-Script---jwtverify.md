@@ -17,6 +17,16 @@ This script is to verify JWT(JSON Web Token) or JWS(JSON Web Signature) file or 
 
 ## USAGE
 
+### Basic JWS validation
+
+To verify JWS(JSON Web Signature) or signature of JWT(JSON Web Token), you need to specify public key or HMAC password. For RS*, PS* and ES* signatures, you can specify public key by '-k' option as following:
+
+    % jwtverify -k rsa1.pem aaa.jws
+
+
+
+### JWT validation
+
 ## COMMAND LINE HELP
 
 Script supports '-h' or '--help' option for help:
