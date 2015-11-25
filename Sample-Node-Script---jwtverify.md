@@ -53,9 +53,9 @@ When HMAC password is string "test", then you can omit "-t utf8" option:
 
 For JWT validation, this script will do extra check about following payload properties:
 
-* time relation among validation time, 'nbf', 'exp' and 'iat' properties
-* acceptable 'iss' property
-* acceptable 'sub' property
+* --verify_at: time relation among validation time, 'nbf', 'exp' and 'iat' properties
+* --accept_iss: acceptable 'iss' property
+* --accept_sub: acceptable 'sub' property
 
 The '-v' (verbose) option can be specified to see JSON header, JSON payload and what kind of check is done.
 
