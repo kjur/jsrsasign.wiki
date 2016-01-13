@@ -9,7 +9,7 @@ The 'jsrsasign' provides bower package and can be installed as following:
 
 It also provides npm packages and can be installed as following ('-g' for global installation):
 
-    % npm install -g jsrasign
+    % npm install -g jsrsasign
 
 Off course, you can also clone by git:
 
