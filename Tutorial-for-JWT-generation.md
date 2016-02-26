@@ -38,3 +38,24 @@ When you want to sign JWT by your private key of public key cryptography, [KEYUT
 
 Please also see [Online JWT generation/verification](https://kjur.github.io/jsrsasign/tool_jwt.html) tool.
 
+### jwt.io site interoperability
+
+[jwt.io site](https://jwt.io) can generate and verify HS256/384/512 JWT online and it uses old version of jsrsasign.
+However difference of way to specify password between jwt.io and jsrsasign may make some confusion.
+
+jwt.io
+* default password is an ascii string of "secret".
+* it can accept password ascii string or Base64URL encoded data.
+
+jsrsasign
+* Password encoding is detected automatically by default. If is hexadecimal string, then decode it as hexadecimal.
+* It supports many way of password encoding: raw string, utf8 string, hexadecimal string, base64 string, base64url string.
+
+In order to verify jsrsasign generated HS* JWT by jwt.io site, specify password as one of follows:
+
+    var sJWT = KJUR.jws.JWS.sign("HS256", sHeader, sPayload, {rstr: "secret"});
+    var sJWT = KJUR.jws.JWS.sign("HS256", sHeader, sPayload, {utf8: "secret"});
+    var sJWT = KJUR.jws.JWS.sign("HS256", sHeader, sPayload, {b64u: "c2VjcmV0"});
+    var sJWT = KJUR.jws.JWS.sign("HS256", sHeader, sPayload, {b64: "c2VjcmV0"});
+    var sJWT = KJUR.jws.JWS.sign("HS256", sHeader, sPayload, {hex: "736563726574"});
+    var sJWT = KJUR.jws.JWS.sign("HS256", sHeader, sPayload, "736563726574");
