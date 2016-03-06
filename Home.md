@@ -11,7 +11,7 @@ It also provides npm packages for Node.js and can be installed as following ('-g
 
     % npm install -g jsrsasign
 
-Off course, you can also clone by git:
+Off course, you can also clone it by git:
 
     % git clone https://github.com/kjur/jsrsasign.git
 
