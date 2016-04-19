@@ -6,9 +6,9 @@ The [KJUR.crypto.Signature](http://kjur.github.io/jsrsasign/api/symbols/KJUR.cry
 Here is a basic example for 'SHA1withRSA' signature calculation.
 
     // initialize
-    var sig = new KJUR.crypto.Signature({"alg": "SHA1withRSA", "prov": "cryptojs/jsrsa"});
+    var sig = new KJUR.crypto.Signature({"alg": "SHA1withRSA"});
     // initialize for signature generation
-    sig.initSign(rsaPrivateKey);   // rsaPrivateKey of RSAKey object
+    sig.init(rsaPrivateKey);   // rsaPrivateKey of RSAKey object
     // update data
     sig.updateString('aaa')
     // calculate signature
@@ -17,9 +17,9 @@ Here is a basic example for 'SHA1withRSA' signature calculation.
 Here is a example for signature validation.
 
     // initialize
-    var sig = new KJUR.crypto.Signature({"alg": "SHA1withRSA", "prov": "cryptojs/jsrsa"});
+    var sig = new KJUR.crypto.Signature({"alg": "SHA1withRSA"});
     // initialize for signature validation
-    sig.initVerifyByCertificatePEM("-----BEGIN CERTIFICATE-----(snip)"); // signer's certificate
+    sig.init("-----BEGIN CERTIFICATE-----(snip)"); // signer's certificate
     // update data
     sig.updateString('aaa')
     // verify signature
@@ -28,16 +28,16 @@ Here is a example for signature validation.
 ### for hexadecimal input
 You can also update a hexadecimal string as hash input.
 
-    var sig = new KJUR.crypto.Signature({"alg": "SHA1withRSA", "prov": "cryptojs/jsrsa"});
-    sig.initSign(rsaPrivateKey);
+    var sig = new KJUR.crypto.Signature({"alg": "SHA1withRSA"});
+    sig.init(rsaPrivateKey);
     sig.updateHex('5f6de0');
     var sigValueHex = sig.sign()
 
 ### progressive signing
 The 'updateHex' and 'updateString' method can be called one or more times.
 
-    var sig = new KJUR.crypto.Signature({"alg": "SHA1withRSA", "prov": "cryptojs/jsrsa"});
-    sig.initSign(rsaPrivateKey);
+    var sig = new KJUR.crypto.Signature({"alg": "SHA1withRSA"});
+    sig.init(rsaPrivateKey);
     sig.updateHex('5f6de0');
     sig.updateHex('9a3bcd345793173');
     sig.updateHex('5f6de0');
@@ -49,12 +49,12 @@ The 'updateHex' and 'updateString' method can be called one or more times.
 ### in short
 To update and digest in a one method you can use 'signHex' or 'signString' method.
 
-    var sig = new KJUR.crypto.Signature({"alg": "SHA1withRSA", "prov": "cryptojs/jsrsa"});
-    sig.initSign(rsaPrivateKey);
+    var sig = new KJUR.crypto.Signature({"alg": "SHA1withRSA"});
+    sig.init(rsaPrivateKey);
     var sigValueHex = sig.signString('aaa')
     
-    var sig = new KJUR.crypto.Signature({"alg": "SHA1withRSA", "prov": "cryptojs/jsrsa"});
-    sig.initSign(rsaPrivateKey);
+    var sig = new KJUR.crypto.Signature({"alg": "SHA1withRSA"});
+    sig.init(rsaPrivateKey);
     var sigValueHex = sig.signHex('1bdeff')
 
 ### supported cryptographic providers and signature algorithms
@@ -71,14 +71,7 @@ Here is a list of supported cryptographic providers and signature algorithms.
 ### required JavaScript sources
 To use Signature class following codes will be required.
 
-    <script src="http://yui.yahooapis.com/2.9.0/build/yahoo/yahoo-min.js"></script>
-    <script src="http://crypto-js.googlecode.com/svn/tags/3.1.2/build/components/core-min.js"></script>
-    <script src="http://crypto-js.googlecode.com/svn/tags/3.1.2/build/components/sha1.js"></script>
-    <script src="http://kjur.github.io/jsrsasign/jsbn.js"></script>
-    <script src="http://kjur.github.io/jsrsasign/jsbn2.js"></script>
-    <script src="http://kjur.github.io/jsrsasign/rsa.js"></script>
-    <script src="http://kjur.github.io/jsrsasign/rsa2.js"></script>
-    <script src="http://kjur.github.io/jsrsasign/crypto-1.0.js"></script>
+    <script src="http://kjur.github.io/jsrsasign/jsrsasign-latest-all-min.js"></script>
 
 ### Reference
 
