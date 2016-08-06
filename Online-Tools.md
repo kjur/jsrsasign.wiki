@@ -7,3 +7,9 @@ Some useful online tools using "jsrsasign" are provided. You can also see them a
     * decode Base64URL encoded string. This may be useful for JOSE such like JWS or JWK.
 * [Base64URL Encoder](https://kjur.github.io/jsrsasign/tool_b64uenc.html)
     * encode from any string to Base64URL encoded string. This may be useful for JOSE such like JWS or JWK.
+
+## RFC 3161 Timestamp Utilities
+* [Timestamp Request Generator](https://kjur.github.io/jsrsasign/tool_tsreq.html)
+    * This tool generates RFC 3161 TimeStampReq data from specified hash value for data to be timestamped.
+* [Timestamp Token and Response Generator](https://kjur.github.io/jsrsasign/tool_tsres.html)
+    * This tool generates RFC 3161 TimeStampToken and TimeStampResp data by specifying signing private key for TSA(timestamp authority), TSA certificate and time stamp request. This works like TSA.
