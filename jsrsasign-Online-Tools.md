@@ -10,6 +10,10 @@ Some useful online tools using "jsrsasign" are provided. You can also see them a
 * [ASN.1 Dumper](https://kjur.github.io/jsrsasign/tool_asn1dumper.html)
     * dump a PEM string or a hexadecimal string as ASN.1 data.
 
+## PKI Utilities
+* [Simple Certification Authority (Certificate Issuer)](https://kjur.github.io/jsrsasign/tool_ca.html)
+    * simple certification authority which issues a certificate using CA private key.
+
 ## RFC 3161 Timestamp Utilities
 * [Timestamp Request Generator](https://kjur.github.io/jsrsasign/tool_tsreq.html)
     * This tool generates RFC 3161 TimeStampReq data from specified hash value for data to be timestamped.
