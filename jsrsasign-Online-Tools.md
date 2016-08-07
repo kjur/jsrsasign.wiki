@@ -29,3 +29,5 @@ Some useful online tools using "jsrsasign" are provided. You can also see them a
 ## JSON Web Token(JWT) Utilities
 * [JWT generator and verifier](https://kjur.github.io/jsrsasign/tool_jwt.html)
     * This tool can generate and verify JWT.
+* [JWT Verifier](https://kjur.github.io/jsrsasign/tool_jwtveri.html)
+    * This tool verifies JWT token by specifying shared secret or public key and some claimed attributes such as validation time or issuer.
