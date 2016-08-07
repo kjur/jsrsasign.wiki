@@ -1,4 +1,4 @@
-Some useful online tools using "jsrsasign" are provided. You can also see them as sample codes for "jsrsasign".
+Some useful online tools using "jsrsasign" are provided. You can also see them as sample codes for "jsrsasign". You can copy them to your web server or local file then they works on your browser.
 
 ## String Converters
 * [String Converter](https://kjur.github.io/jsrsasign/tool_string.html)
