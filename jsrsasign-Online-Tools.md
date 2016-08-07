@@ -15,9 +15,17 @@ Some useful online tools using "jsrsasign" are provided. You can also see them a
     * simple certification authority which issues a certificate using CA private key.
 * [Certificate Viewer](https://kjur.github.io/jsrsasign/tool_certview.html)
     * simple PEM formatted X.509 certificate viewer
+* [Keypair and Certificate Signing Request(CSR/PKCS#10) Generator](https://kjur.github.io/jsrsasign/tool_csr.html)
+    * generate public key pair and certificate signing request(CSR/PKCS#10) and get them with PEM format.
+* [For Factrable Checker(DEPRECATED)](https://kjur.github.io/jsrsasign/tool_forfact.html)
+    * <a href="https://factorable.net/">https://factorable.net/</a> site is used to check certificate public key is vulnerable for randomness. However this site can check only existing certificate. In other word, site can't check a key before certificate issuance. This tool can generate fake certificate to check key by factorable site from CSR. That's mean a public key can be check before certificate issuance. Now factorable.net site had stopped providing checking service so that this tool is now DEPRECATED.
 
 ## RFC 3161 Timestamp Utilities
 * [Timestamp Request Generator](https://kjur.github.io/jsrsasign/tool_tsreq.html)
     * This tool generates RFC 3161 TimeStampReq data from specified hash value for data to be timestamped.
 * [Timestamp Token and Response Generator](https://kjur.github.io/jsrsasign/tool_tsres.html)
     * This tool generates RFC 3161 TimeStampToken and TimeStampResp data by specifying signing private key for TSA(timestamp authority), TSA certificate and time stamp request. This works like TSA.
+
+## JSON Web Token(JWT) Utilities
+* [JWT generator and verifier](https://kjur.github.io/jsrsasign/tool_jwt.html)
+    * This tool can generate and verify JWT.
