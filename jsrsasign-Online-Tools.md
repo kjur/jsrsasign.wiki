@@ -13,6 +13,8 @@ Some useful online tools using "jsrsasign" are provided. You can also see them a
 ## PKI Utilities
 * [Simple Certification Authority (Certificate Issuer)](https://kjur.github.io/jsrsasign/tool_ca.html)
     * simple certification authority which issues a certificate using CA private key.
+* [Certificate Viewer](https://kjur.github.io/jsrsasign/tool_certview.html)
+    * simple PEM formatted X.509 certificate viewer
 
 ## RFC 3161 Timestamp Utilities
 * [Timestamp Request Generator](https://kjur.github.io/jsrsasign/tool_tsreq.html)
