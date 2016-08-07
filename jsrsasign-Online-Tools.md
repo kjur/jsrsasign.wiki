@@ -17,6 +17,8 @@ Some useful online tools using "jsrsasign" are provided. You can also see them a
     * simple PEM formatted X.509 certificate viewer
 * [Keypair and Certificate Signing Request(CSR/PKCS#10) Generator](https://kjur.github.io/jsrsasign/tool_csr.html)
     * generate public key pair and certificate signing request(CSR/PKCS#10) and get them with PEM format.
+* [PKCS#5 Encrypted RSA private key viewer](https://kjur.github.io/jsrsasign/tool_pkcs5view.html)
+    * This tool decrypts PEM formatted PKCS#5 encrypted RSA private key and shows modulus(n), public exponent(e), prime1(p), prime2(q), prime1 exponent(dp), prime2 exponent(dq) and coefficient(co).
 * [For Factrable Checker(DEPRECATED)](https://kjur.github.io/jsrsasign/tool_forfact.html)
     * <a href="https://factorable.net/">https://factorable.net/</a> site is used to check certificate public key is vulnerable for randomness. However this site can check only existing certificate. In other word, site can't check a key before certificate issuance. This tool can generate fake certificate to check key by factorable site from CSR. That's mean a public key can be check before certificate issuance. Now factorable.net site had stopped providing checking service so that this tool is now DEPRECATED.
 
