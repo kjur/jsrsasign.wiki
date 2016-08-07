@@ -20,6 +20,12 @@ Some useful online tools using "jsrsasign" are provided. You can also see them a
 * [For Factrable Checker(DEPRECATED)](https://kjur.github.io/jsrsasign/tool_forfact.html)
     * <a href="https://factorable.net/">https://factorable.net/</a> site is used to check certificate public key is vulnerable for randomness. However this site can check only existing certificate. In other word, site can't check a key before certificate issuance. This tool can generate fake certificate to check key by factorable site from CSR. That's mean a public key can be check before certificate issuance. Now factorable.net site had stopped providing checking service so that this tool is now DEPRECATED.
 
+## CMS and CAdES Signature Utilities
+* [CAdES signer](https://kjur.github.io/jsrsasign/tool_cades.html)
+    * This tool generates RFC 5126 CAdES long term signature format data. Currently, this only supports CAdES-BES and CAdES-EPES.
+* [CMS SignedData generator](https://kjur.github.io/jsrsasign/tool_cmssign.html)
+    * This tool generates RFC 5652 Cryptography Message Syntax(CMS) SignedData format data.
+
 ## RFC 3161 Timestamp Utilities
 * [Timestamp Request Generator](https://kjur.github.io/jsrsasign/tool_tsreq.html)
     * This tool generates RFC 3161 TimeStampReq data from specified hash value for data to be timestamped.
