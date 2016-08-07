@@ -7,6 +7,8 @@ Some useful online tools using "jsrsasign" are provided. You can also see them a
     * decode Base64URL encoded string. This may be useful for JOSE such like JWS or JWK.
 * [Base64URL Encoder](https://kjur.github.io/jsrsasign/tool_b64uenc.html)
     * encode from any string to Base64URL encoded string. This may be useful for JOSE such like JWS or JWK.
+* [ASN.1 Dumper](https://kjur.github.io/jsrsasign/tool_asn1dumper.html)
+    * dump hexadecimal string as ASN.1 data.
 
 ## RFC 3161 Timestamp Utilities
 * [Timestamp Request Generator](https://kjur.github.io/jsrsasign/tool_tsreq.html)
