@@ -7,5 +7,11 @@ jsrsasign provides following demonstrations to learn jsrsasign programming.
 * [ECDSA](sample-ecdsa.html) - ECDSA sample application to generate ECC keypair, sign message and verify signature.
 * [RSA signing](sample-rsasign.html) - RSA sample application to sign message and verify signature.
 
+## JWS(JSON Web Signatures)
+
+* [JWS sample](sample_jwsgenerate.html) - RS256 JWS sample in JWS I-D draft4 Annex.2 where RSA private key is represented by N, E and D.
+
+
+
 
 
