@@ -11,7 +11,7 @@ jsrsasign provides following demonstrations to learn jsrsasign programming.
 
 * [JWS sample](sample_jwsgenerate.html) - RS256 JWS sample in [JWS Internet Draft 04 Annex.2](https://tools.ietf.org/html/draft-jones-json-web-signature-04#appendix-A.2) where RSA private key is represented by N, E and D.
 * [JWS sample2](sample_jwsgenerate2.html) - RS256 JWS sample in [JWS Internet Draft 04 Annex.2](https://tools.ietf.org/html/draft-jones-json-web-signature-04#appendix-A.2) where RSA private key is PEM PKCS#1 private key.
-
+* [JWS sample3](sample_jwsgenerate3.html) - PS256 RSA-PSS JWS sample in [JWS Internet Draft 04 Annex.2](https://tools.ietf.org/html/draft-jones-json-web-signature-04#appendix-A.2) where RSA private key is PEM PKCS#1 private key.
 
 
 
