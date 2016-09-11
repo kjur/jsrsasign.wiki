@@ -36,7 +36,7 @@ Off course, you can also clone it by git:
 * [Tutorial for JWT verification](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWT-verification)
 
 ## Sample Node script tools
-Before using there tools, please install "jsrsasign", "jsrsasign-util" and "commander" npm packages since "jsrsasign 6.0.0".
+NOTE: Before using there tools, please install "jsrsasign", "jsrsasign-util" and "commander" npm packages since "jsrsasign 6.0.0".
 * [jwssign - sign JWS(JSON Web Signature)](https://github.com/kjur/jsrsasign/wiki/Sample-Node-Script---jwssign)
 * [jwtverify - verify JWT/JWS signature](https://github.com/kjur/jsrsasign/wiki/Sample-Node-Script---jwtverify)
 * [more sample tools in Node.JS](https://github.com/kjur/jsrsasign/tree/master/sample_node)
