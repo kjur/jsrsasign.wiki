@@ -2,11 +2,11 @@
 
 *** 
 To use jsrsasign including jsjws on your browser, just include 'jsrsasign-latest-all-min.js' script as following: 
-
+```html
     <script language="JavaScript" type="text/javascript"
             src="https://kjur.github.io/jsrsasign/jsrsasign-latest-all-min.js">
     </script>
-
+```
 The 'jsrsasign' 4.8.0 or later supports validation for JSON Web Token(JWT) by [KJUR.jws.JWS.verifyJWT](http://kjur.github.io/jsrsasign/api/symbols/KJUR.jws.JWS.html#.verifyJWT) method. To verify it, you need key for signature of JWT and some parameters.
 
 If HMAC is used for JWT signing, you can specify shared key by a hexadecimal string of key. Otherwise, you may need to specify public key. Easiest way is to provide PEM text formatted X.509 public key certificate for JWT signer.
