@@ -3,9 +3,9 @@
 *** 
 To use jsrsasign including jsjws on your browser, just include 'jsrsasign-latest-all-min.js' script as following: 
 ```html
-    <script language="JavaScript" type="text/javascript"
-            src="https://kjur.github.io/jsrsasign/jsrsasign-latest-all-min.js">
-    </script>
+<script language="JavaScript" type="text/javascript"
+  src="https://kjur.github.io/jsrsasign/jsrsasign-latest-all-min.js">
+</script>
 ```
 The 'jsrsasign' 4.8.0 or later supports validation for JSON Web Token(JWT) by [KJUR.jws.JWS.verifyJWT](http://kjur.github.io/jsrsasign/api/symbols/KJUR.jws.JWS.html#.verifyJWT) method. To verify it, you need key for signature of JWT and some parameters.
 
@@ -19,9 +19,9 @@ For example, certificate will be shown as following text.
     ----- END CERTIFICATE -----
 
 When you have a string for PEM certificate, you can load public key object by following method.
-
-    var pubkey = KEYUTIL.getKey(certStr)
-
+```javascript
+var pubkey = KEYUTIL.getKey(certStr);
+```
 You can use the same method to load public key PEM file.
 
 Following code is for simplest HS256 JWT validation and to verify signature, time(i.e. ordering current time with 'exp', 'nbf' and 'iat' claims) existence of 'jti' claim and acceptable algorithm:
