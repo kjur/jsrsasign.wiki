@@ -14,7 +14,7 @@ Some useful online tools using "jsrsasign" are provided. You can also see them a
 * [ASN.1 Dumper](https://kjur.github.io/jsrsasign/tool_asn1dumper.html)
     * dump a PEM string or a hexadecimal string as ASN.1 data.
 * [ASN.1 Encoder](https://kjur.github.io/jsrsasign/tool_asn1encoder.html)
-    * generate ASN.1 data structure by JSON.
+    * generate ASN.1 data structure by JSON. Then save its ASN.1 DER data to local file.
 
 ## PKI Utilities
 * [Simple Certification Authority (Certificate Issuer)](https://kjur.github.io/jsrsasign/tool_ca.html)
