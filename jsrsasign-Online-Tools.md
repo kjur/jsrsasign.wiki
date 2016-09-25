@@ -9,8 +9,12 @@ Some useful online tools using "jsrsasign" are provided. You can also see them a
     * decode Base64URL encoded string. This may be useful for JOSE such like JWS or JWK.
 * [Base64URL Encoder](https://kjur.github.io/jsrsasign/tool_b64uenc.html)
     * encode from any string to Base64URL encoded string. This may be useful for JOSE such like JWS or JWK.
+
+## ASN.1 Utilities
 * [ASN.1 Dumper](https://kjur.github.io/jsrsasign/tool_asn1dumper.html)
     * dump a PEM string or a hexadecimal string as ASN.1 data.
+* [ASN.1 Encoder](https://kjur.github.io/jsrsasign/tool_asn1encoder.html)
+    * generate ASN.1 data structure by JSON.
 
 ## PKI Utilities
 * [Simple Certification Authority (Certificate Issuer)](https://kjur.github.io/jsrsasign/tool_ca.html)
