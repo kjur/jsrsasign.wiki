@@ -5,5 +5,5 @@
 # JWS, JWT tools
 
 * [[jwtverify|Sample Node Tool   jwtverify]] - JWT(JSON Web Token) verifier
-* bbb
+* [[jwssign|Sample Node Tool   jwssign]] - JWS(JSON Web Signatures) signer
 
