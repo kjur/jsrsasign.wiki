@@ -8,6 +8,11 @@ To see github folder of sample node tools, visit [here](https://github.com/kjur/
 * [[jwtverify|Sample Node Tool   jwtverify]] - JWT(JSON Web Token) verifier
 * [[jwssign|Sample Node Tool   jwssign]] - JWS(JSON Web Signatures) signer
 
+# ASN.1 tools
+
+* [[asn1dump|Sample Node Tool   asn1dump]] - ASN.1 data dumper
+* [[asn1extract|Sample Node Tool   asn1extract]] - extract specified position (i.e. nested indexes) of ASN.1 data
+
 # REQUIRED NPMS
 
 To execute above scripts some npm packages are reuiqred:
