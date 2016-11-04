@@ -1,6 +1,7 @@
 [TOP](http://kjur.github.io/jsrsasign/) | [GITHUB](https://github.com/kjur/jsrsasign) | [DOWNLOADS](https://github.com/kjur/jsrsasign/releases) | [TUTORIALS](https://github.com/kjur/jsrsasign/wiki#programming-tutorial) | [API REFERENCE](http://kjur.github.io/jsrsasign/api/) | [DEMOS](http://kjur.github.io/jsrsasign/index.html#demo) | [[NODE TOOL|Sample Node Tool List]]
 ***
 
+To see github folder of sample node tools, visit [here](https://github.com/kjur/jsrsasign/tree/master/sample_node).
 
 # JWS, JWT tools
 
