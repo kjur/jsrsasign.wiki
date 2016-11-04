@@ -8,3 +8,10 @@ To see github folder of sample node tools, visit [here](https://github.com/kjur/
 * [[jwtverify|Sample Node Tool   jwtverify]] - JWT(JSON Web Token) verifier
 * [[jwssign|Sample Node Tool   jwssign]] - JWS(JSON Web Signatures) signer
 
+# REQUIRED NPMS
+
+To execute above scripts some npm packages are reuiqred:
+
+    % npm install -g commander
+    % npm install -g jsrsasign
+    % npm install -g jsrsasign-util
