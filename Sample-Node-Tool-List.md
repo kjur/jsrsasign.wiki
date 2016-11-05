@@ -10,8 +10,8 @@ To see github folder of sample node tools, visit [here](https://github.com/kjur/
 
 # Crypto tools
 
-* [[dataencrypt|Sample Node Tool   dataencrypt]] - RSA/RSAOAEP encryptor using [Cipher.encrypt method](https://kjur.github.io/jsrsasign/api/symbols/KJUR.crypto.Cipher.html#.encrypt)
-* [[datadecrypt|Sample Node Tool   datadecrypt]] - RSA/RSAOAEP decryptor using [Cipher.decrypt method](https://kjur.github.io/jsrsasign/api/symbols/KJUR.crypto.Cipher.html#.decrypt)
+* [[dataencrypt|Sample Node Tool   dataencrypt]] [(src)](https://github.com/kjur/jsrsasign/blob/master/sample_node/dataencrypt) - RSA/RSAOAEP encryptor using [Cipher.encrypt method](https://kjur.github.io/jsrsasign/api/symbols/KJUR.crypto.Cipher.html#.encrypt)
+* [[datadecrypt|Sample Node Tool   datadecrypt]] [(src)](https://github.com/kjur/jsrsasign/blob/master/sample_node/datadecrypt) - RSA/RSAOAEP decryptor using [Cipher.decrypt method](https://kjur.github.io/jsrsasign/api/symbols/KJUR.crypto.Cipher.html#.decrypt)
 
 # PKI tools
 
