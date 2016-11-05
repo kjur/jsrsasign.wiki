@@ -5,8 +5,8 @@ To see github folder of sample node tools, visit [here](https://github.com/kjur/
 
 # JWS, JWT tools
 
-* [[jwtverify|Sample Node Tool   jwtverify]] - JWT(JSON Web Token) verifier using [JWS class](https://kjur.github.io/jsrsasign/api/symbols/KJUR.jws.JWS.html)
-* [[jwssign|Sample Node Tool   jwssign]] - JWS(JSON Web Signatures) signer using [JWS class](https://kjur.github.io/jsrsasign/api/symbols/KJUR.jws.JWS.html)
+* [[jwtverify|Sample Node Tool   jwtverify]] [(src)](https://github.com/kjur/jsrsasign/blob/master/sample_node/jwtverify) - JWT(JSON Web Token) verifier using [JWS class](https://kjur.github.io/jsrsasign/api/symbols/KJUR.jws.JWS.html)
+* [[jwssign|Sample Node Tool   jwssign]] [(src)](https://github.com/kjur/jsrsasign/blob/master/sample_node/jwssign) - JWS(JSON Web Signatures) signer using [JWS class](https://kjur.github.io/jsrsasign/api/symbols/KJUR.jws.JWS.html)
 
 # Crypto tools
 
@@ -15,19 +15,19 @@ To see github folder of sample node tools, visit [here](https://github.com/kjur/
 
 # PKI tools
 
-* [[gencsr|Sample Node Tool   gencsr]] - RSA/ECDSA keypair and CSR(certificate signing request) generator using [CSRUtil.newCSRPEM method](https://kjur.github.io/jsrsasign/api/symbols/KJUR.asn1.csr.CSRUtil.html#.newCSRPEM)
-* [[pemtobin|Sample Node Tool   pemtobin]] - convert from any PEM format file to binary file using [KEYUTIL.getHexFromPEM method](https://kjur.github.io/jsrsasign/api/symbols/KEYUTIL.html#.getHexFromPEM)
-* [[showcert|Sample Node Tool   showcert]] - PEM or DER binary X.509 certificate file viewer
+* [[gencsr|Sample Node Tool   gencsr]] [(src)](https://github.com/kjur/jsrsasign/blob/master/sample_node/gencsr) - RSA/ECDSA keypair and CSR(certificate signing request) generator using [CSRUtil.newCSRPEM method](https://kjur.github.io/jsrsasign/api/symbols/KJUR.asn1.csr.CSRUtil.html#.newCSRPEM)
+* [[pemtobin|Sample Node Tool   pemtobin]] [(src)](https://github.com/kjur/jsrsasign/blob/master/sample_node/pemtobin) - convert from any PEM format file to binary file using [KEYUTIL.getHexFromPEM method](https://kjur.github.io/jsrsasign/api/symbols/KEYUTIL.html#.getHexFromPEM)
+* [[showcert|Sample Node Tool   showcert]] [(src)](https://github.com/kjur/jsrsasign/blob/master/sample_node/showcert) - PEM or DER binary X.509 certificate file viewer
 
 # Key tools
 
-* [[jwktopkcs8|Sample Node Tool   jwktopkcs8]] - convert from JWK(JSON Web Key) format public or private key to PKCS#8 using [KEYUTIL class](https://kjur.github.io/jsrsasign/api/symbols/KEYUTIL.html)
-* [[pemtojwk|Sample Node Tool   pemtojwk]] - convert from PEM formatted RSA/DSA/ECDSA private/public PKCS#1/#5/#8 key to JWK(JSON Web Key) file using [KEYUTIL class](https://kjur.github.io/jsrsasign/api/symbols/KEYUTIL.html)
+* [[jwktopkcs8|Sample Node Tool   jwktopkcs8]] [(src)](https://github.com/kjur/jsrsasign/blob/master/sample_node/jwktopkcs8) - convert from JWK(JSON Web Key) format public or private key to PKCS#8 using [KEYUTIL class](https://kjur.github.io/jsrsasign/api/symbols/KEYUTIL.html)
+* [[pemtojwk|Sample Node Tool   pemtojwk]] [(src)](https://github.com/kjur/jsrsasign/blob/master/sample_node/pemtojwk) - convert from PEM formatted RSA/DSA/ECDSA private/public PKCS#1/#5/#8 key to JWK(JSON Web Key) file using [KEYUTIL class](https://kjur.github.io/jsrsasign/api/symbols/KEYUTIL.html)
 
 # ASN.1 tools
 
-* [[asn1dump|Sample Node Tool   asn1dump]] - ASN.1 data dumper using [ASN1HEX.dump method](https://kjur.github.io/jsrsasign/api/symbols/ASN1HEX.html#.dump)
-* [[asn1extract|Sample Node Tool   asn1extract]] - extract specified position (i.e. nested indexes) of ASN.1 data using [ASN1HEX.getDecendantHexTLVByNthList method](https://kjur.github.io/jsrsasign/api/symbols/ASN1HEX.html#.getDecendantHexTLVByNthList)
+* [[asn1dump|Sample Node Tool   asn1dump]] [(src)](https://github.com/kjur/jsrsasign/blob/master/sample_node/asn1dump) - ASN.1 data dumper using [ASN1HEX.dump method](https://kjur.github.io/jsrsasign/api/symbols/ASN1HEX.html#.dump)
+* [[asn1extract|Sample Node Tool   asn1extract]] [(src)](https://github.com/kjur/jsrsasign/blob/master/sample_node/asn1extract) - extract specified position (i.e. nested indexes) of ASN.1 data using [ASN1HEX.getDecendantHexTLVByNthList method](https://kjur.github.io/jsrsasign/api/symbols/ASN1HEX.html#.getDecendantHexTLVByNthList)
 
 # REQUIRED NPMS
 
