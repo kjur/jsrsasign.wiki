@@ -7,6 +7,7 @@ To see github folder of sample node tools, visit [here](https://github.com/kjur/
 
 * [[jwtverify|Sample Node Tool   jwtverify]] [(src)](https://github.com/kjur/jsrsasign/blob/master/sample_node/jwtverify) - JWT(JSON Web Token) verifier using [JWS class](https://kjur.github.io/jsrsasign/api/symbols/KJUR.jws.JWS.html)
 * [[jwssign|Sample Node Tool   jwssign]] [(src)](https://github.com/kjur/jsrsasign/blob/master/sample_node/jwssign) - JWS(JSON Web Signatures) signer using [JWS class](https://kjur.github.io/jsrsasign/api/symbols/KJUR.jws.JWS.html)
+* [[jwsview|Sample Node Tool   jwsview]] [(src)](https://github.com/kjur/jsrsasign/blob/master/sample_node/jwsview) - JWS(JSON Web Signatures) viewer
 
 # Crypto tools
 
