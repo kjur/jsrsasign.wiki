@@ -22,7 +22,7 @@ To see github folder of sample node tools, visit [here](https://github.com/kjur/
 # Key tools
 
 * [[jwktopkcs8|Sample Node Tool   jwktopkcs8]] - convert from JWK(JSON Web Key) format public or private key to PKCS#8 using [KEYUTIL class](https://kjur.github.io/jsrsasign/api/symbols/KEYUTIL.html)
-* [pemtojwk|Sample Node Tool   pemtojwk]] - convert from PEM formatted RSA/DSA/ECDSA private/public PKCS#1/#5/#8 key to JWK(JSON Web Key) file using [KEYUTIL class](https://kjur.github.io/jsrsasign/api/symbols/KEYUTIL.html)
+* [[pemtojwk|Sample Node Tool   pemtojwk]] - convert from PEM formatted RSA/DSA/ECDSA private/public PKCS#1/#5/#8 key to JWK(JSON Web Key) file using [KEYUTIL class](https://kjur.github.io/jsrsasign/api/symbols/KEYUTIL.html)
 
 # ASN.1 tools
 
