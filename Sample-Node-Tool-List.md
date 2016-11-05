@@ -1,7 +1,7 @@
 [TOP](http://kjur.github.io/jsrsasign/) | [GITHUB](https://github.com/kjur/jsrsasign) | [DOWNLOADS](https://github.com/kjur/jsrsasign/releases) | [TUTORIALS](https://github.com/kjur/jsrsasign/wiki#programming-tutorial) | [API REFERENCE](http://kjur.github.io/jsrsasign/api/) | [DEMOS](http://kjur.github.io/jsrsasign/index.html#demo) | [[NODE TOOL|Sample Node Tool List]]
 ***
 
-To see github folder of sample node tools, visit [here](https://github.com/kjur/jsrsasign/tree/master/sample_node). You may find some tools not listed here.
+To see github folder of sample node tools, visit [here](https://github.com/kjur/jsrsasign/tree/master/sample_node). You may find some tools not listed here. Also you can find some tool usage description in its source code.
 
 # JWS, JWT tools
 
@@ -16,6 +16,13 @@ To see github folder of sample node tools, visit [here](https://github.com/kjur/
 # PKI tools
 
 * [[gencsr|Sample Node Tool   gencsr]] - RSA/ECDSA keypair and CSR(certificate signing request) generator using [CSRUtil.newCSRPEM method](https://kjur.github.io/jsrsasign/api/symbols/KJUR.asn1.csr.CSRUtil.html#.newCSRPEM)
+* [[pemtobin|Sample Node Tool   pemtobin]] - convert from any PEM format file to binary file using [KEYUTIL.getHexFromPEM method](https://kjur.github.io/jsrsasign/api/symbols/KEYUTIL.html#.getHexFromPEM)
+* [[showcert|Sample Node Tool   showcert]] - PEM or DER binary X.509 certificate file viewer
+
+# Key tools
+
+* [[jwktopkcs8|Sample Node Tool   jwktopkcs8]] - convert from JWK(JSON Web Key) format public or private key to PKCS#8 using [KEYUTIL class](https://kjur.github.io/jsrsasign/api/symbols/KEYUTIL.html)
+* [pemtojwk|Sample Node Tool   pemtojwk]] - convert from PEM formatted RSA/DSA/ECDSA private/public PKCS#1/#5/#8 key to JWK(JSON Web Key) file using [KEYUTIL class](https://kjur.github.io/jsrsasign/api/symbols/KEYUTIL.html)
 
 # ASN.1 tools
 
