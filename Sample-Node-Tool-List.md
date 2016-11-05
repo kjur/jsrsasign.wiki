@@ -5,13 +5,22 @@ To see github folder of sample node tools, visit [here](https://github.com/kjur/
 
 # JWS, JWT tools
 
-* [[jwtverify|Sample Node Tool   jwtverify]] - JWT(JSON Web Token) verifier
-* [[jwssign|Sample Node Tool   jwssign]] - JWS(JSON Web Signatures) signer
+* [[jwtverify|Sample Node Tool   jwtverify]] - JWT(JSON Web Token) verifier using [JWS class](https://kjur.github.io/jsrsasign/api/symbols/KJUR.jws.JWS.html)
+* [[jwssign|Sample Node Tool   jwssign]] - JWS(JSON Web Signatures) signer using [JWS class](https://kjur.github.io/jsrsasign/api/symbols/KJUR.jws.JWS.html)
+
+# Crypto tools
+
+* [[dataencrypt|Sample Node Tool   dataencrypt]] - RSA/RSAOAEP encryptor using [Cipher.encrypt method](https://kjur.github.io/jsrsasign/api/symbols/KJUR.crypto.Cipher.html#.encrypt)
+* [[datadecrypt|Sample Node Tool   datadecrypt]] - RSA/RSAOAEP decryptor using [Cipher.decrypt method](https://kjur.github.io/jsrsasign/api/symbols/KJUR.crypto.Cipher.html#.decrypt)
+
+# PKI tools
+
+* [[gencsr|Sample Node Tool   gencsr]] - RSA/ECDSA keypair and CSR(certificate signing request) generator using [CSRUtil.newCSRPEM method](https://kjur.github.io/jsrsasign/api/symbols/KJUR.asn1.csr.CSRUtil.html#.newCSRPEM)
 
 # ASN.1 tools
 
-* [[asn1dump|Sample Node Tool   asn1dump]] - ASN.1 data dumper
-* [[asn1extract|Sample Node Tool   asn1extract]] - extract specified position (i.e. nested indexes) of ASN.1 data
+* [[asn1dump|Sample Node Tool   asn1dump]] - ASN.1 data dumper using [ASN1HEX.dump method](https://kjur.github.io/jsrsasign/api/symbols/ASN1HEX.html#.dump)
+* [[asn1extract|Sample Node Tool   asn1extract]] - extract specified position (i.e. nested indexes) of ASN.1 data using [ASN1HEX.getDecendantHexTLVByNthList method](https://kjur.github.io/jsrsasign/api/symbols/ASN1HEX.html#.getDecendantHexTLVByNthList)
 
 # REQUIRED NPMS
 
