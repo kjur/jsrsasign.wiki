@@ -6,8 +6,6 @@ There are two major representation for it:
 
  * ex. CN=example.com,O=TEST,C=US
 
- * ex. CN=example.com,O=TEST,C=US
-
  * RDN(relative distinguished name) is separated by ','
 
  * RDNs are shown by reverse order.
