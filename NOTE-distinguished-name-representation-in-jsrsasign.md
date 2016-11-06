@@ -4,7 +4,7 @@ There are two major representation for it:
 
 * standard form(LDAP, RFC 1779, 2253 or 4514)
 
-⋅⋅*  ex. CN=example.com,O=TEST,C=US
+  * ex. CN=example.com,O=TEST,C=US
 
 ..* ex. CN=example.com,O=TEST,C=US
 
