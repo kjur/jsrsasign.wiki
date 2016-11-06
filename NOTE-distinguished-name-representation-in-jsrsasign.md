@@ -3,7 +3,9 @@ The 'jsrsasign' uses "OpenSSL oneline" format is used for X.500 directory name s
 There are two major representation for it:
 
 * standard form(LDAP, RFC 1779, 2253 or 4514)
+
 ⋅⋅*  ex. CN=example.com,O=TEST,C=US
+
 ..* ex. CN=example.com,O=TEST,C=US
 
 ..* RDN(relative distinguished name) is separated by ','
