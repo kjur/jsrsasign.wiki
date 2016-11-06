@@ -1,0 +1,23 @@
+The 'jsrsasign' uses "OpenSSL oneline" format is used for X.500 directory name string representation which is used in subject or issuer name of certificate or server name of OCSP or TSA.
+
+There are two major representation for it:
+
+* standard form(LDAP, RFC 1779, 2253 or 4514)
+** ex. CN=example.com,O=TEST,C=US
+** RDN(relative distinguished name) is separated by ','
+** RDNs are shown by reverse order.
+* OpenSSL oneline form
+** ex. /C=US/O=TEST/CN=example.com
+** RDN(relative distinguished name) is separated by '/'
+** RDNs are shown by non-reverse order.
+** Used by OpenSSL and OpenSSL based web servers like Apache, nginx.
+
+There is no converter between 'oneline' and 'standard' form however it will be provided near in the future.
+
+## REFERENCES
+
+* [Java example source code file (X500Name.java)](http://alvinalexander.com/java/jwarehouse/openjdk-8/jdk/src/share/classes/sun/security/x509/X500Name.java.shtml)
+* [OpenSSL X509 command manual](https://www.openssl.org/docs/man1.0.1/apps/x509.html);
+* [stackoverflow: Why does Nginx Provide the Client SSL DN in reverse order?](http://stackoverflow.com/questions/33769978/why-does-nginx-provide-the-client-ssl-dn-in-reverse-order)
+* [LShift: What's in a Distinguished Name?](http://www.lshift.net/blog/2007/10/30/whats-in-a-distinguished-name/)
+* [IETF RFC 2253 Lightweight Directory Access Protocol (v3): UTF-8 String Representation of Distinguished Names](https://tools.ietf.org/html/rfc2253)
