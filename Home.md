@@ -29,6 +29,10 @@ Off course, you can also clone it by git:
 
 * [jsrsasign JWS API 4.9.2 to 5.0.0 migration guide](https://github.com/kjur/jsrsasign/wiki/jsrsasign-JWS-API-4.9.2-to-5.0.0-migration-guide)
 
+## NOTES
+
+* [[DN(distinguished name) representation in jsrsasign|NOTE distinguished name representation in jsrsasign]]
+
 ## JSON Web Signature/Token PROGRAMMING TUTORIAL
 * [Tutorial for JWS generation](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWS-generation)
 * [Tutorial for JWS verification](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWS-verification)
