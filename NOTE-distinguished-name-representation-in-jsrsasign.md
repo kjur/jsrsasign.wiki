@@ -11,7 +11,7 @@ There are two major representation for it:
 
  * RDN(relative distinguished name) is separated by ','
 
- * RDNs are shown by reverse order.
+ * RDNs are shown in reverse order.
 
 * OpenSSL oneline form
 
@@ -19,7 +19,7 @@ There are two major representation for it:
 
  * RDN(relative distinguished name) is separated by '/'
 
- * RDNs are shown by non-reverse order.
+ * RDNs are shown in non-reverse order.
 
  * Used by OpenSSL and OpenSSL based web servers like Apache, nginx.
 
