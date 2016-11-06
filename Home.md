@@ -31,7 +31,7 @@ Off course, you can also clone it by git:
 
 ## NOTES
 
-* [[DN(distinguished name) representation in jsrsasign|NOTE distinguished name representation in jsrsasign]]
+* [[DN(distinguished name) representation in jsrsasign (06-Nov-2016)|NOTE distinguished name representation in jsrsasign]]
 
 ## JSON Web Signature/Token PROGRAMMING TUTORIAL
 * [Tutorial for JWS generation](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWS-generation)
