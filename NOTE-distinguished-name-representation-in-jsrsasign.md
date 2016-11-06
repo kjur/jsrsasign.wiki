@@ -23,7 +23,7 @@ There are two major representation for it:
 
  * Used by OpenSSL and OpenSSL based web servers like Apache, nginx.
 
-There is no converter between 'oneline' and 'standard' form however it will be provided near in the future.
+Currently there is no converter between 'oneline' and 'standard' form however it will be provided near in the future.
 
 ## REFERENCES
 
