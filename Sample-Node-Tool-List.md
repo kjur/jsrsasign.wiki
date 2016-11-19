@@ -13,6 +13,8 @@ To see github folder of sample node tools, visit [here](https://github.com/kjur/
 
 * [[dataencrypt|Sample Node Tool   dataencrypt]] [(src)](https://github.com/kjur/jsrsasign/blob/master/sample_node/dataencrypt) - RSA/RSAOAEP encryptor using [Cipher.encrypt method](https://kjur.github.io/jsrsasign/api/symbols/KJUR.crypto.Cipher.html#.encrypt)
 * [[datadecrypt|Sample Node Tool   datadecrypt]] [(src)](https://github.com/kjur/jsrsasign/blob/master/sample_node/datadecrypt) - RSA/RSAOAEP decryptor using [Cipher.decrypt method](https://kjur.github.io/jsrsasign/api/symbols/KJUR.crypto.Cipher.html#.decrypt)
+* [[datasign|Sample Node Tool   datasign]] [(src)](https://github.com/kjur/jsrsasign/blob/master/sample_node/datasign) - sign data with private key using [Signature.sign method](https://kjur.github.io/jsrsasign/api/symbols/KJUR.crypto.Signature.html#.sign)
+* [[dataverify|Sample Node Tool   dataverify]] [(src)](https://github.com/kjur/jsrsasign/blob/master/sample_node/dataverify) - verify signature with public key using [Signature.verify method](https://kjur.github.io/jsrsasign/api/symbols/KJUR.crypto.Signature.html#.verify)
 
 # PKI tools
 
