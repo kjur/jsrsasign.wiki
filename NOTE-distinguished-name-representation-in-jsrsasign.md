@@ -23,7 +23,18 @@ There are two major representation for it:
 
  * Used by OpenSSL and OpenSSL based web servers like Apache, nginx.
 
-Currently there is no converter between 'oneline' and 'standard' form however it will be provided near in the future.
+LDAP string representation for distinguished name is fully supported since jsrsasign 6.2.2.
+
+## CONVERTERS
+
+To convert from LDAP to OpenSSL online representation, X500Name.ldapToOneline static method can be used.
+
+    KJUR.asn1.x509.X500Name.ldapToOneline("O=test,C=US") => /C=US/O=test
+
+
+To convert from OpenSSL online to LDAP representation, X500Name.onelineToLdap static method can be used.
+
+    KJUR.asn1.x509.X500Name.onelineToLdap("/C=US/O=test") => O=test,C=US
 
 ## REFERENCES
 
