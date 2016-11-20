@@ -25,6 +25,11 @@ There are two major representation for it:
 
 LDAP string representation for distinguished name is fully supported since jsrsasign 6.2.2.
 
+## GENERATORS
+
+    dn = new KJUR.asn1.x509.X500Name({str: "/C=JP/O=Test/CN=john+E=john@example.com"}); // OpenSSL oneline format(default)
+    dn = new KJUR.asn1.x509.X500Name({ldapstr: "CN=john+E=john@example.com,O=Test,C=JP"}); // LDAP(RFC 2253) format
+
 ## CONVERTERS
 
 To convert from LDAP to OpenSSL online representation, X500Name.ldapToOneline static method can be used.
