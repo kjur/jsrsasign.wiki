@@ -3,19 +3,20 @@ While jsrsasign version update from 4.9.2 to 5.0.0 or later, some deprecated JWS
 This page will show you how to migrate your code for jsrsasign 5.0.0.
 
 From JWS.verifyJWSByNE
-
-    var jws = new KJUR.jws.JWS();
-    var isValid = jws.verifyJWSByNE(sJWS, hN, hE);
-    // will be modified to
-    var pubkey = KEYUTIL.getKey({n: hN, e: hE});
-    var isValid = KJUR.jws.JWS.verify(sJWS, pubkey);
-
+```JavaScript
+var jws = new KJUR.jws.JWS();
+var isValid = jws.verifyJWSByNE(sJWS, hN, hE);
+// will be modified to
+var pubkey = KEYUTIL.getKey({n: hN, e: hE});
+var isValid = KJUR.jws.JWS.verify(sJWS, pubkey);
+```
 From JWS.verifyJWSByKey
-
-    var jws = new KJUR.jws.JWS();
-    var isValid = jws.verifyJWSByKey(sJWS, key);
-    // will be modified to    
-    var isValid = KJUR.jws.JWS.verify(sJWS, key);
+```JavaScript
+var jws = new KJUR.jws.JWS();
+var isValid = jws.verifyJWSByKey(sJWS, key);
+// will be modified to    
+var isValid = KJUR.jws.JWS.verify(sJWS, key);
+```
 
 From JWS.verifyByPemX509Cert
 
