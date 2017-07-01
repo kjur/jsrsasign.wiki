@@ -14,3 +14,6 @@ This package is to sign and verify with RSA algorithm. It can load RSA private a
 
 ![graph of jsrsasign-all-min.js file size](https://docs.google.com/spreadsheets/d/1wBOK8pwkJurilK9x97RgYXMUJO8Sr8i-1-rFoJqIQXk/pubchart?oid=531274246&format=image)
 
+In jsrsasign 8.0.0, most of deprecated methods, classes and files are removed so that "jsrsasign-all-min.js" get smaller than before.
+
+
