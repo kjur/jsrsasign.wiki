@@ -12,6 +12,5 @@ This package is to sign and verify JSON Web Signatures(JWS) and JSON Web Token(J
 
 This package is to sign and verify with RSA algorithm. It can load RSA private and public key. Please see [this test code](https://kjur.github.io/jsrsasign/test/qunit-do-package-rsa.html).
 
-
-
+![graph of jsrsasign-all-min.js file size](https://docs.google.com/spreadsheets/d/1wBOK8pwkJurilK9x97RgYXMUJO8Sr8i-1-rFoJqIQXk/pubchart?oid=531274246&format=image)
 
