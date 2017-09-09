@@ -85,4 +85,6 @@ var result = sig.verify(hSig);
 console.log(result);
 ```
 
-You'll see how simple to verify a signature with jsrsasign.
+You'll see how easy to verify a signature with jsrsasign.
+[KEYUTIL.getKey](https://kjur.github.io/jsrsasign/api/symbols/KEYUTIL.html#.getKey) method provides very easy way to load a key. This program can load PKCS#8 public key as well as a PKCS#5 public key or a X.509 certificate by the same code.
+
