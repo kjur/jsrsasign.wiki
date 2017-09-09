@@ -84,3 +84,5 @@ var result = sig.verify(hSig);
 
 console.log(result);
 ```
+
+You'll see how simple to verify a signature with jsrsasign.
