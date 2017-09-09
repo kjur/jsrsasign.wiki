@@ -74,7 +74,7 @@ var rs = require("jsrsasign");
 var rsu = require("jsrsasign-util");
 
 var hSig = rsu.readFileHexByBin("TSign.sig.bin");
-var pubpem = rsu.readFile("0cert_rsa/z1.pub.p8.pem");
+var pubpem = rsu.readFile("z1.pub.p8.pem");
 var pubkey = rs.KEYUTIL.getKey(pubpem);
 
 var sig = new rs.KJUR.crypto.Signature({alg: "SHA1withRSA"});
