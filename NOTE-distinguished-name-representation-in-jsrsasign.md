@@ -5,7 +5,7 @@ The 'jsrsasign' uses "OpenSSL oneline" format (ex. /C=US/O=Test) for X.500 direc
 
 There are two major representation for it:
 
-* standard form(LDAP, RFC 1779, 2253 or 4514)
+### standard form(LDAP, RFC 1779, 2253 or 4514)
 
  * ex. CN=example.com,O=TEST,C=US
 
@@ -13,7 +13,7 @@ There are two major representation for it:
 
  * RDNs are shown in reverse order.
 
-* OpenSSL oneline form
+### OpenSSL oneline form
 
  * ex. /C=US/O=TEST/CN=example.com
 
