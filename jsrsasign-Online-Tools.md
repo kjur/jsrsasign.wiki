@@ -24,7 +24,7 @@ Some useful online tools using "jsrsasign" are provided. You can also see them a
 * [Simple Certification Authority (Certificate Issuer)](https://kjur.github.io/jsrsasign/tool/tool_ca.html)
     * simple certification authority which issues a certificate using CA private key.
 * [Yet Another Certification Authority (Certificate Issuer)](https://kjur.github.io/jsrsasign/tool/tool_ca2.html)
-    * simple certification authority which issues a certificate using CA private key by a JSON parameter.
+    * simple certification authority which issues a certificate using CA private key by a JSON parameter. **NEW**
 * [Certificate Viewer](https://kjur.github.io/jsrsasign/tool/tool_certview.html)
     * simple PEM formatted X.509 certificate viewer
 * [Keypair and Certificate Signing Request(CSR/PKCS#10) Generator](https://kjur.github.io/jsrsasign/tool/tool_csr.html)
