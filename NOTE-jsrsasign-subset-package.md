@@ -16,4 +16,9 @@ This package is to sign and verify with RSA algorithm. It can load RSA private a
 
 In jsrsasign 8.0.0, most of deprecated methods, classes and files are removed so that "jsrsasign-all-min.js" get smaller than before.
 
+## in npm package
+In the npm package of jsrsasign, you can also find 
+* jsrsasign-jwths-min.js
+* jsrsasign-rsa-min.js
+in the 'lib' directory.
 
