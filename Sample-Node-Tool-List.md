@@ -21,6 +21,7 @@ To see github folder of sample node tools, visit [here](https://github.com/kjur/
 * [[gencsr|Sample Node Tool   gencsr]] [(src)](https://github.com/kjur/jsrsasign/blob/master/sample_node/gencsr) - RSA/ECDSA keypair and CSR(certificate signing request) generator using [CSRUtil.newCSRPEM method](https://kjur.github.io/jsrsasign/api/symbols/KJUR.asn1.csr.CSRUtil.html#newCSRPEM)
 * [[pemtobin|Sample Node Tool   pemtobin]] [(src)](https://github.com/kjur/jsrsasign/blob/master/sample_node/pemtobin) - convert from any PEM format file to binary file using [KEYUTIL.getHexFromPEM method](https://kjur.github.io/jsrsasign/api/symbols/KEYUTIL.html#getHexFromPEM)
 * [[showcert|Sample Node Tool   showcert]] [(src)](https://github.com/kjur/jsrsasign/blob/master/sample_node/showcert) - PEM or DER binary X.509 certificate file viewer
+* [[tsr2certs|Sample Node Tool   tsr2certs]] [(src)](https://github.com/kjur/jsrsasign/blob/master/sample_node/tsr2certs) - extract certificate files from RFC 3161 timestamp response or token
 
 # Key tools
 
