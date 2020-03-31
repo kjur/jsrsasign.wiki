@@ -22,9 +22,9 @@ Off course, you can also clone it by git:
 * [ASN.1 DER primitive encoder tutorial](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-ASN1-DER-Primitive-Encoder)
 * [ASN.1 structure classes for X.509 certificate tutorial](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-ASN.1-structure-classes-of-X.509-certificate)
 * [Turtorial for parsing X.509 certificate](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-parsing-X.509-certificate)
-* [Tutorial for reading PKCS#5 RSA private key with password](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-reading-PKCS%235-RSA-private-key-with-password)
 * [Tutorial for interoperability with Java signing](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-interoperability-with-java-signing)
 * [Tutorial to sign and verify with RSAKey extension](https://github.com/kjur/jsrsasign/wiki/Tutorial-to-sign-and-verify-with-RSAKey-extension) (DEPRECATED)
+* [Tutorial for reading PKCS#5 RSA private key with password](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-reading-PKCS%235-RSA-private-key-with-password) (DEPRECATED)
 
 ## VERSION MIGRATION GUIDE
 
