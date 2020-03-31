@@ -1,10 +1,10 @@
 [TOP](http://kjur.github.io/jsrsasign/) | [DOWNLOADS](https://github.com/kjur/jsrsasign/tags/) | [TUTORIALS](https://github.com/kjur/jsrsasign/wiki#programming-tutorial) | [API REFERENCE](http://kjur.github.io/jsrsasign/api/) | [DEMOS](http://kjur.github.io/jsrsasign/index.html#demo)
 ***
 
-### (DEPRECATED)
-[PKCS5PKEY](http://kjur.github.io/jsrsasign/api/symbols/PKCS5PKEY.html) class is **_DEPRECATED_** and already not supported. Please consider to move to [KEYUTIL](http://kjur.github.io/jsrsasign/api/symbols/KEYUTIL.html) class. Thanks.
+### (DELETED)
+PKCS5PKEY class is deleted and merged into [KEYUTIL](http://kjur.github.io/jsrsasign/api/symbols/KEYUTIL.html) class. Thanks.
 
-[PKCS5PKEY](http://kjur.github.io/jsrsasign/api/symbols/PKCS5PKEY.html) class provides password protected PKCS#5 PEM formatted RSA private key parser in JavaScript.
+PKCS5PKEY class provides password protected PKCS#5 PEM formatted RSA private key parser in JavaScript.
 
 ### Getting Started
 Here is an example of such private key.
