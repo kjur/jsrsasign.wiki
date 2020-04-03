@@ -32,7 +32,7 @@ LDAP string representation for distinguished name is fully supported since jsrsa
 
 ## CONVERTERS
 
-To convert from LDAP to OpenSSL online representation, X500Name.ldapToOneline static method can be used.
+To convert from LDAP to OpenSSL online representation, [X500Name.ldapToOneline](https://kjur.github.io/jsrsasign/api/symbols/KJUR.asn1.x509.X500Name.html#.ldapToOneline) static method can be used.
 
     KJUR.asn1.x509.X500Name.ldapToOneline("O=test,C=US") => /C=US/O=test
 
