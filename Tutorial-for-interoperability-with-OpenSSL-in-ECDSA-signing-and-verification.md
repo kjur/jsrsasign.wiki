@@ -19,12 +19,11 @@ Export PKCS#8 PEM public key of private.key
 Then private key file "private.key" and public key file "public.key" have been generated. They can be used by OpenSSL and jsrsasign.
 
 ## Sign with datasign and verify with openssl
-Please prepare any data file to be signed. I'll use "aaa.txt" file. Sign "aaa.txt" file with EC private key:
+Please prepare any data file to be signed. I'll use "aaa.txt" file. Sign "aaa.txt" file with EC private key and a signature file "sig1" will be created:
 ```
 % datasign aaa.txt private.key sig1 SHA256withECDSA
 successfully signed
 ```
-Signature file "sig1" will be created.
 
 Then verify it with openssl command and it will be verified successfully:
 ```
