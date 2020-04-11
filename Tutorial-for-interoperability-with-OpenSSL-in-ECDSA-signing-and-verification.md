@@ -4,11 +4,11 @@ This tutorial shows ECDSA signing and verification interoperability between jsrs
 [datasign](https://github.com/kjur/jsrsasign/blob/master/sample_node/datasign) and [dataverify](https://github.com/kjur/jsrsasign/blob/master/sample_node/dataverify) are sample Node.js script of [Signature](https://kjur.github.io/jsrsasign/api/symbols/KJUR.crypto.Signature.html) class.
 
 ## EC key generation with OpenSSL
-Generate private key and public key for secp256r1 elliptic curve.
+Generate private key and public key for secp256r1 elliptic curve by openssl command.
 ```
 # generate PKCS#5 PEM private key file for EC secp256r1 curve
 % openssl ecparam -genkey -name secp256r1 -out private.key
 # export PKCS#8 PEM public key of private.key
 % openssl ec -in private.key -pubout -out public.key
 ```
-
+Then private key file "private.key" and public key file "public.key" have been generated. They can be used by OpenSSL and jsrsasign.
