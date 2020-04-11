@@ -56,5 +56,5 @@ SEQUENCE {
 Some other implementation may use other signature data format such as just a concatenation of hexadecimal R and S value. Jsrsasign provides some converter static methods in ECDSA class:
 - [asn1SigToConcatSig](https://kjur.github.io/jsrsasign/api/symbols/KJUR.crypto.ECDSA.html#.asn1SigToConcatSig) - convert from a hexadecimal ASN.1 EC signature to a hexadecimal concatenated EC signature
 - [concatSigToASN1Sig](https://kjur.github.io/jsrsasign/api/symbols/KJUR.crypto.ECDSA.html#.concatSigToASN1Sig) - convert from a hexadecimal concatenated EC signature to a hexadecimal ASN.1 EC signature
-- [parseSigHex](https://kjur.github.io/jsrsasign/api/symbols/KJUR.crypto.ECDSA.html#.parseSigHex) - parse a hexadecimal ASN.1 EC signature and returns associative array of BigInteger such as {r: BigInteger, s: BigInteger}
-- [parseSigHexInHexRS](https://kjur.github.io/jsrsasign/api/symbols/KJUR.crypto.ECDSA.html#.parseSigHexInHexRS) - parse a hexadecimal ASN.1 EC signature and returns associative array of hexadecimal string such as {r: hex string, s: hex string}
+- [parseSigHex](https://kjur.github.io/jsrsasign/api/symbols/KJUR.crypto.ECDSA.html#.parseSigHex) - parse a hexadecimal ASN.1 EC signature and returns an associative array of BigInteger such as {r: BigInteger, s: BigInteger}
+- [parseSigHexInHexRS](https://kjur.github.io/jsrsasign/api/symbols/KJUR.crypto.ECDSA.html#.parseSigHexInHexRS) - parse a hexadecimal ASN.1 EC signature and returns an associative array of hexadecimal string such as {r: hex string, s: hex string}
