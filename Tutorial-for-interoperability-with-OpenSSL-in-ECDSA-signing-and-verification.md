@@ -41,3 +41,20 @@ signature is valid
 ```
 Now you can sign and verify a ECDSA signature both OpenSSL and jsrsasign each other.
 
+## EC signature data format for OpenSSL and jsrsasign
+A EC signature data format for OpenSSL and jsrsasign is a ASN.1 binary data of two integers R and S of sequence like here:
+```
+SEQUENCE {
+  INTEGER
+    4B 5F CF E8 A7 BD 6A C2 1D 25 0D F8 DE 9C EF DC
+    C4 DF 33 F3 AF 2F 3D 5B 83 2C 1F BD 98 C8 61 34
+  INTEGER
+    7E F9 E9 60 B1 E6 7F 59 9E 2C 38 22 39 B2 C4 B1
+    71 3E FA AE 24 A4 B7 D2 03 5A 60 8D F3 34 3D E8
+  }
+```
+Some other implementation may use other signature data format such as just a concatenation of hexadecimal R and S value. Jsrsasign provides some converter static methods in ECDSA class:
+- asn1SigToConcatSig - convert from a hexadecimal ASN.1 EC signature to a hexadecimal concatenated EC signature
+- concatSigToASN1Sig - convert from a hexadecimal concatenated EC signature to a hexadecimal ASN.1 EC signature
+- parseSigHex - parse a hexadecimal ASN.1 EC signature and returns associative array of BigInteger such as {r: BigInteger, s: BigInteger}
+- parseSigHexInHexRS - parse a hexadecimal ASN.1 EC signature and returns associative array of hexadecimal string such as {r: hex string, s: hex string}
