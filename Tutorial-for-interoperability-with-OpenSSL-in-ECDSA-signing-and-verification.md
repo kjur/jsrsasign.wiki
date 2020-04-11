@@ -24,10 +24,18 @@ Please prepare any data file to be signed. I'll use "aaa.txt" file. Sign "aaa.tx
 % datasign aaa.txt private.key sig1 SHA256withECDSA
 successfully signed
 ```
-
 Then verify it with openssl command and it will be verified successfully:
 ```
 % openssl dgst -sha256 -verify public.key -signature sig1 aaa.txt
 Verified OK
+```
+## Sign with openssl and verify with jsrsasign
+Sign "aaa.txt" by the private key with openssl and a signature file "sig2" will be created:
+```
+% openssl dgst -sha256 -sign private.key -out sig2 aaa.txt
+```
+Then verify it with dataverify tool of jsrsasign and it will be verified successfully:
+```
+% dataverify aaa.txt public.key sig2 SHA256withECDSA
 ```
 
