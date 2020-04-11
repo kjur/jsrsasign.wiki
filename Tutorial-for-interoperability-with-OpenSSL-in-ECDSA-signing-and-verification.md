@@ -39,4 +39,5 @@ Then verify it with dataverify tool of jsrsasign and it will be verified success
 % dataverify aaa.txt public.key sig2 SHA256withECDSA
 signature is valid
 ```
+Now you can sign and verify a ECDSA signature both OpenSSL and jsrsasign each other.
 
