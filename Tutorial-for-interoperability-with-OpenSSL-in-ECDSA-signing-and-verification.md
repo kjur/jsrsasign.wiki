@@ -21,14 +21,14 @@ Then private key file "private.key" and public key file "public.key" have been g
 ## Sign with datasign and verify with openssl
 Please prepare any data file to be signed. I'll use "aaa.txt" file. Sign "aaa.txt" file with EC private key:
 ```
-% datasign aaa.txt private.key sigout1 SHA256withECDSA
+% datasign aaa.txt private.key sig1 SHA256withECDSA
 successfully signed
 ```
-Signature file "sigout1" will be created.
+Signature file "sig1" will be created.
 
 Then verify it with openssl command and it will be verified successfully:
 ```
-% openssl dgst -sha256 -verify public.key -signature sigout1 aaa.txt
+% openssl dgst -sha256 -verify public.key -signature sig1 aaa.txt
 Verified OK
 ```
 
