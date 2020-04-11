@@ -37,5 +37,6 @@ Sign "aaa.txt" by the private key with openssl and a signature file "sig2" will 
 Then verify it with dataverify tool of jsrsasign and it will be verified successfully:
 ```
 % dataverify aaa.txt public.key sig2 SHA256withECDSA
+signature is valid
 ```
 
