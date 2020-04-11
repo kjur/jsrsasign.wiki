@@ -26,7 +26,7 @@ successfully signed
 ```
 Signature file "sigout1" will be created.
 
-Then verify it with openssl command:
+Then verify it with openssl command and it will be verified successfully:
 ```
 % openssl dgst -sha256 -verify public.key -signature sigout1 aaa.txt
 Verified OK
