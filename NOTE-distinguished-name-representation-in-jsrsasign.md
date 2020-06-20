@@ -2,6 +2,7 @@
 ***
 
 The 'jsrsasign' uses "OpenSSL compat" format (ex. /C=US/O=Test) for X.500 directory name string representation which is used in subject or issuer name of certificate or server name of OCSP or TSA.
+
 _(21-Jun-2020) I've misunderstood that DN like "/C=US/O=Test" is oneline format however it is 'compat' format_
 
 There are two major representation for it:
@@ -14,7 +15,7 @@ There are two major representation for it:
 
  * RDNs are shown in reverse order.
 
-### OpenSSL oneline form
+### OpenSSL compat form
 
  * ex. /C=US/O=TEST/CN=example.com
 
@@ -28,12 +29,12 @@ LDAP string representation for distinguished name is fully supported since jsrsa
 
 ## GENERATORS
 
-    dn = new KJUR.asn1.x509.X500Name({str: "/C=JP/O=Test/CN=john+E=john@example.com"}); // OpenSSL oneline format(default)
+    dn = new KJUR.asn1.x509.X500Name({str: "/C=JP/O=Test/CN=john+E=john@example.com"}); // OpenSSL compat format(default)
     dn = new KJUR.asn1.x509.X500Name({ldapstr: "CN=john+E=john@example.com,O=Test,C=JP"}); // LDAP(RFC 2253) format
 
 ## CONVERTERS
 
-To convert from LDAP to OpenSSL online representation, [X500Name.ldapToOneline](https://kjur.github.io/jsrsasign/api/symbols/KJUR.asn1.x509.X500Name.html#.ldapToOneline) static method can be used.
+To convert from LDAP to OpenSSL compat representation, [X500Name.ldapToOneline](https://kjur.github.io/jsrsasign/api/symbols/KJUR.asn1.x509.X500Name.html#.ldapToOneline) static method can be used.
 
     KJUR.asn1.x509.X500Name.ldapToOneline("O=test,C=US") => /C=US/O=test
 
