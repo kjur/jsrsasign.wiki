@@ -41,7 +41,7 @@ To convert from LDAP to OpenSSL compat representation, [X500Name.ldapToOneline](
 
 To convert from OpenSSL online to LDAP representation, [X500Name.onelineToLdap](https://kjur.github.io/jsrsasign/api/symbols/KJUR.asn1.x509.X500Name.html#.onelineToLdapldap) static method can be used.
 
-    KJUR.asn1.x509.X500Name.onelineToLdap("/C=US/O=test") &rarr; => O=test,C=US
+    KJUR.asn1.x509.X500Name.onelineToLdap("/C=US/O=test") => O=test,C=US
 
 ## REFERENCES
 
