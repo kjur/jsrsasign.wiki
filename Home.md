@@ -27,6 +27,8 @@ Off course, you can also clone it by git:
 * [Tutorial for signing and verification with extended RSAKey class](https://github.com/kjur/jsrsasign/wiki/Tutorial-to-sign-and-verify-with-RSAKey-extension) (DEPRECATED)
 * [Tutorial for reading PKCS#5 RSA private key with password](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-reading-PKCS%235-RSA-private-key-with-password) (class DELETED)
 
+You can also find sample codes in [Node.js sample codes](https://github.com/kjur/jsrsasign/tree/master/sample_node), [tool web pages](https://github.com/kjur/jsrsasign/tree/master/tool), [test codes](https://github.com/kjur/jsrsasign/tree/master/test) and [API documents](https://kjur.github.io/jsrsasign/api/).
+
 ## VERSION MIGRATION GUIDE
 
 * [jsrsasign JWS API 4.9.2 to 5.0.0 migration guide](https://github.com/kjur/jsrsasign/wiki/jsrsasign-JWS-API-4.9.2-to-5.0.0-migration-guide)
