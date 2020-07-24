@@ -24,6 +24,7 @@ Off course, you can also clone it by git:
 * [Turtorial for parsing X.509 certificate](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-parsing-X.509-certificate)
 * [Tutorial for interoperability with Java signing](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-interoperability-with-java-signing)
 * [[Tutorial for interoperability with OpenSSL in ECDSA signing and verification]] (NEW)
+* [[Tutorial for accessing deep inside of ASN.1 structure by using new ASN1HEX.getIdxbyList]] (NEW)
 * [Tutorial for signing and verification with extended RSAKey class](https://github.com/kjur/jsrsasign/wiki/Tutorial-to-sign-and-verify-with-RSAKey-extension) (DEPRECATED)
 * [Tutorial for reading PKCS#5 RSA private key with password](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-reading-PKCS%235-RSA-private-key-with-password) (class DELETED)
 
@@ -36,6 +37,8 @@ You can also find more sample codes in [Node.js sample codes](https://github.com
 ## NOTES
 
 * [[DN(distinguished name) representation in jsrsasign (06-Nov-2016)|NOTE distinguished name representation in jsrsasign]]
+* [[jsrsasign subset package|NOTE jsrsasign subset package]]
+* [[PKCS5 private key ASN.1 structure|NOTE PKCS5 private key ASN.1 structure]]
 
 ## JSON Web Signature/Token PROGRAMMING TUTORIAL
 * [Tutorial for JWS generation](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWS-generation)
