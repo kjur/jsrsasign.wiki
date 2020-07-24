@@ -24,7 +24,7 @@ Off course, you can also clone it by git:
 * [Turtorial for parsing X.509 certificate](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-parsing-X.509-certificate)
 * [Tutorial for interoperability with Java signing](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-interoperability-with-java-signing)
 * [[Tutorial for interoperability with OpenSSL in ECDSA signing and verification]] (NEW)
-* [[Tutorial for accessing deep inside of ASN.1 structure by using new ASN1HEX.getIdxbyList]] (NEW)
+* [[Tutorial for accessing deep inside of ASN.1 structure by using new ASN1HEX.getIdxbyListEx]] (NEW)
 * [Tutorial for signing and verification with extended RSAKey class](https://github.com/kjur/jsrsasign/wiki/Tutorial-to-sign-and-verify-with-RSAKey-extension) (DEPRECATED)
 * [Tutorial for reading PKCS#5 RSA private key with password](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-reading-PKCS%235-RSA-private-key-with-password) (class DELETED)
 
