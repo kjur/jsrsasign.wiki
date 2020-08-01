@@ -33,7 +33,7 @@ To see github folder of sample node tools, visit [here](https://github.com/kjur/
 # ASN.1 tools
 
 * [[asn1dump|Sample Node Tool   asn1dump]] [(src)](https://github.com/kjur/jsrsasign/blob/master/sample_node/asn1dump) - ASN.1 data dumper using [ASN1HEX.dump method](https://kjur.github.io/jsrsasign/api/symbols/ASN1HEX.html#dump)
-* [[asn1extract|Sample Node Tool   asn1extract]] [(src)](https://github.com/kjur/jsrsasign/blob/master/sample_node/asn1extract) - extract specified position (i.e. nested indexes) of ASN.1 data using [ASN1HEX.getDecendantHexTLVByNthList method](https://kjur.github.io/jsrsasign/api/symbols/ASN1HEX.html#getDecendantHexTLVByNthList)
+* [[asn1extract|Sample Node Tool   asn1extract]] [(src)](https://github.com/kjur/jsrsasign/blob/master/sample_node/asn1extract) - extract specified position (i.e. nested indexes) of ASN.1 data using [ASN1HEX.getTLVbyList method](https://kjur.github.io/jsrsasign/api/symbols/ASN1HEX.html#getTLVbyList)
 
 # REQUIRED NPMS
 
