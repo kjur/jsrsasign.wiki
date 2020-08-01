@@ -1,1 +1,1 @@
-# TBD
+ASN.1 DER encoded data parsing by [ASN1HEX](https://kjur.github.io/jsrsasign/api/symbols/ASN1HEX.html) class is a one of powerful feature in jsrsasign library. Most of other ASN.1 libraries require to parse whole ASN.1 structured data to access deep inside of the structure. However it's not necessary for jsrsasign.  
