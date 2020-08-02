@@ -7,6 +7,14 @@ ASN.1 is a structured binary data representation defined in [ITU-T X.680](https:
 - one data is represented by TAG(data type), LENGTH(value length), and VALUE
 - used in communication and security protocol or formats such as X.509 digital certificate, S/MIME secure mail, private/public key formats, LDAP, Radius, SNMP or Kerberos
 
-If you are new in ASN.1, you may see [introduction video](https://www.youtube.com/watch?v=EccHushRhWs).
+If you are new in ASN.1, you may see introduction [video](https://www.youtube.com/watch?v=EccHushRhWs) or [page](https://en.wikipedia.org/wiki/ASN.1).
+
+## What is ASN1HEX?
+
+## What is ASN.1 context specific tag?
+
+## difference between getIdxbyList and getIdxbyListEx
+
+
 
 # TBD
