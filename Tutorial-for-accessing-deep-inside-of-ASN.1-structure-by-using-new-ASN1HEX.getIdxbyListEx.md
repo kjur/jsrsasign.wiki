@@ -6,6 +6,7 @@ ASN.1 is a structured binary data representation defined in [ITU-T X.680](https:
 - can represent very long length of data exceeds such as 64 bit integer limitation
 - one data is represented by TAG(data type), LENGTH(value length), and VALUE
 - used in communication and security protocol or formats such as X.509 digital certificate, S/MIME secure mail, private/public key formats, LDAP, Radius, SNMP or Kerberos
+
 If you are new in ASN.1, you may see [introduction video](https://www.youtube.com/watch?v=EccHushRhWs).
 
 # TBD
