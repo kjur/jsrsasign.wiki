@@ -10,8 +10,10 @@ ASN.1 is a structured binary data representation defined in [ITU-T X.680](https:
 If you are new in ASN.1, you may see introduction [video](https://www.youtube.com/watch?v=EccHushRhWs) or [page](https://en.wikipedia.org/wiki/ASN.1).
 
 ## What is ASN1HEX?
+TBD
 
 ## What is ASN.1 context specific tag?
+TBD
 
 ## difference between getIdxbyList and getIdxbyListEx
 Here is a ASN.1 schema of Certificate TBSCertificate and Validity in [RFC 5280](https://tools.ietf.org/html/rfc5280#section-4.1).
@@ -42,10 +44,16 @@ Validity ::= SEQUENCE {
 ```
 Please note the version field is OPTIONAL using a context specific tag [0]. So the position index of Validity will be 4 for X.509v3 certificate or 3 for X.509v1 certificate. To get netBefore value from entire hexadecimal ASN.1 string of certificate, you can use old [getIdxbyList](https://kjur.github.io/jsrsasign/api/symbols/ASN1HEX.html#.getIdxbyList) as follows. It depends on X.509 v1 or v3:
 ```JavaScript
-For X.509v3
-ASN1HEX.getIdxbyList(<<CERTHEX>>, 0, [0, 4, 0])
-Or for X.509v1
-ASN1HEX.getIdxbyList(<<CERTHEX>>, 0, [0, 3, 0])
+//For X.509v3
+ASN1HEX.getVbyList(<<CERTHEX>>, 0, [0, 4, 0])
+//Or for X.509v1
+ASN1HEX.getVbyList(<<CERTHEX>>, 0, [0, 3, 0])
 ```
-
-# TBD
+When you use new [getIdxbyListEx](https://kjur.github.io/jsrsasign/api/symbols/ASN1HEX.html#.getIdxbyListEx), position index will be always 3 since all context specific tag will be treated as a optional item and skipped to count index:
+```JavaScript
+ASN1HEX.getVbyListEx(<<CERTHEX>>, 0, [0, 3, 0])
+```
+To access context specific tag in new [getIdxbyListEx](https://kjur.github.io/jsrsasign/api/symbols/ASN1HEX.html#.getIdxbyListEx) use a tag string instead of index number. You can refer extension field as follows. You don't need to care about optional field such as version or issuerUniqueID:
+```JavaScript
+ASN1HEX.getIdxbyListEx(<<CERTHEX>>, 0, [0, "[3]"])
+```
