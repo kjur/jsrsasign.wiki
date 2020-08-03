@@ -21,7 +21,7 @@ If you are new in ASN.1, you may see introduction [video](https://www.youtube.co
 ![asn1hex-2](https://kjur.github.io/jsrsasign/images/wiki/asn1hex-2.png "ASN1HEX children")
 
 ## What is ASN.1 context specific tag?
-Here is a ASN.1 schema of Certificate TBSCertificate and Validity in [RFC 5280](https://tools.ietf.org/html/rfc5280#section-4.1).
+Here is a ASN.1 schema of Certificate, TBSCertificate and Validity in [RFC 5280](https://tools.ietf.org/html/rfc5280#section-4.1).
 ```
 Certificate  ::=  SEQUENCE  {
      tbsCertificate       TBSCertificate,
