@@ -14,7 +14,7 @@ If you are new in ASN.1, you may see introduction [video](https://www.youtube.co
 ## What is ASN.1 context specific tag?
 
 ## difference between getIdxbyList and getIdxbyListEx
-Here is a ASN.1 schema of Certificate and TBSCertificate in [RFC 5280](https://tools.ietf.org/html/rfc5280#section-4.1).
+Here is a ASN.1 schema of Certificate TBSCertificate and Validity in [RFC 5280](https://tools.ietf.org/html/rfc5280#section-4.1).
 ```
 Certificate  ::=  SEQUENCE  {
      tbsCertificate       TBSCertificate,
@@ -35,7 +35,11 @@ TBSCertificate  ::=  SEQUENCE  {
                           -- If present, version MUST be v2 or v3
      extensions      [3]  EXPLICIT Extensions OPTIONAL
                           -- If present, version MUST be v3 }
-```
 
+Validity ::= SEQUENCE {
+     notBefore      Time,
+     notAfter       Time }
+```
+Please note the version field is OPTIONAL using a context specific tag [0]. So the position index of Validity will be 4 for X.509v3 certificate or 3 for X.509v1 certificate. 
 
 # TBD
