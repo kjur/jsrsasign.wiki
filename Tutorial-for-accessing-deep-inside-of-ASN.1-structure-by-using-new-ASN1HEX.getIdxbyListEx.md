@@ -9,7 +9,17 @@ ASN.1 is a structured binary data representation defined in [ITU-T X.680](https:
 
 If you are new in ASN.1, you may see introduction [video](https://www.youtube.com/watch?v=EccHushRhWs) or [page](https://en.wikipedia.org/wiki/ASN.1).
 
+![asn1-1](https://kjur.github.io/jsrsasign/images/wiki/asn1-1.png "ASN.1")
+
+![asn1-2](https://kjur.github.io/jsrsasign/images/wiki/asn1-2.png "ASN.1 structure")
+
 ## What is ASN1HEX?
+
+![asn1hex-1](https://kjur.github.io/jsrsasign/images/wiki/asn1hex-1.png "ASN1HEX")
+
+![asn1hex-2](https://kjur.github.io/jsrsasign/images/wiki/asn1hex-2.png "ASN1HEX children")
+
+
 TBD
 
 ## What is ASN.1 context specific tag?
