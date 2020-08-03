@@ -53,7 +53,7 @@ When you use new [getIdxbyListEx](https://kjur.github.io/jsrsasign/api/symbols/A
 ```JavaScript
 ASN1HEX.getVbyListEx(<<CERTHEX>>, 0, [0, 3, 0])
 ```
-To access context specific tag in new [getIdxbyListEx](https://kjur.github.io/jsrsasign/api/symbols/ASN1HEX.html#.getIdxbyListEx) use a tag string instead of index number. You can refer extension field as follows. You don't need to care about optional field such as version or issuerUniqueID:
+To access context specific tag in new [getIdxbyListEx](https://kjur.github.io/jsrsasign/api/symbols/ASN1HEX.html#.getIdxbyListEx) use a tag string (ex. "[3]") instead of index number. You can refer extension field as follows. You don't need to care about optional field such as version or issuerUniqueID:
 ```JavaScript
 ASN1HEX.getIdxbyListEx(<<CERTHEX>>, 0, [0, "[3]"])
 ```
