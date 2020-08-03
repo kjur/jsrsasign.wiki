@@ -14,7 +14,26 @@ If you are new in ASN.1, you may see introduction [video](https://www.youtube.co
 ## What is ASN.1 context specific tag?
 
 ## difference between getIdxbyList and getIdxbyListEx
-
+Here is a ASN.1 schema of Certificate and TBSCertificate in [RFC 5280](https://tools.ietf.org/html/rfc5280#section-4.1).
+>    Certificate  ::=  SEQUENCE  {
+>         tbsCertificate       TBSCertificate,
+>         signatureAlgorithm   AlgorithmIdentifier,
+>         signatureValue       BIT STRING  }
+> 
+>    TBSCertificate  ::=  SEQUENCE  {
+>         version         [0]  EXPLICIT Version DEFAULT v1,
+>         serialNumber         CertificateSerialNumber,
+>         signature            AlgorithmIdentifier,
+>         issuer               Name,
+>         validity             Validity,
+>         subject              Name,
+>         subjectPublicKeyInfo SubjectPublicKeyInfo,
+>         issuerUniqueID  [1]  IMPLICIT UniqueIdentifier OPTIONAL,
+>                              -- If present, version MUST be v2 or v3
+>         subjectUniqueID [2]  IMPLICIT UniqueIdentifier OPTIONAL,
+>                              -- If present, version MUST be v2 or v3
+>         extensions      [3]  EXPLICIT Extensions OPTIONAL
+>                              -- If present, version MUST be v3 }
 
 
 # TBD
