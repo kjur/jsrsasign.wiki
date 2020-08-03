@@ -21,11 +21,6 @@ If you are new in ASN.1, you may see introduction [video](https://www.youtube.co
 ![asn1hex-2](https://kjur.github.io/jsrsasign/images/wiki/asn1hex-2.png "ASN1HEX children")
 
 ## What is ASN.1 context specific tag?
-
-
-TBD
-
-## difference between getIdxbyList and getIdxbyListEx
 Here is a ASN.1 schema of Certificate TBSCertificate and Validity in [RFC 5280](https://tools.ietf.org/html/rfc5280#section-4.1).
 ```
 Certificate  ::=  SEQUENCE  {
@@ -52,7 +47,12 @@ Validity ::= SEQUENCE {
      notBefore      Time,
      notAfter       Time }
 ```
-Please note the version field is OPTIONAL using a context specific tag [0]. So the position index of Validity will be 4 for X.509v3 certificate or 3 for X.509v1 certificate. To get netBefore value from entire hexadecimal ASN.1 string of certificate, you can use old [getIdxbyList](https://kjur.github.io/jsrsasign/api/symbols/ASN1HEX.html#.getIdxbyList) as follows. It depends on X.509 v1 or v3:
+In above, "[0]", "[1]", "[2]" and "[3]" are called "context-specific" tag. In general, context-specific tag represents optional item. Pre-defined tag such as "PrintableString", "INTEGER" or "SEQUENCE" is called "universal tag" which has a value from 0x00 to 0x1f. Context-specific simple tag has a value from 0x80 to 0x9f represented from "[0]" to "[31]" respectively. Context-specific structured tag has a value from 0xa0 to 0xbf also represented from "[0]" to "[31]" respectively.
+
+To learn "context-specific" tag further, please see [this guide](http://luca.ntop.org/Teaching/Appunti/asn1.html).
+
+## difference between getIdxbyList and getIdxbyListEx
+In above ASN.1 schema definition, note the version field is OPTIONAL using a context specific tag [0]. So the position index of Validity will be 4 for X.509v3 certificate or 3 for X.509v1 certificate. To get netBefore value from entire hexadecimal ASN.1 string of certificate, you can use old [getIdxbyList](https://kjur.github.io/jsrsasign/api/symbols/ASN1HEX.html#.getIdxbyList) as follows. It depends on X.509 v1 or v3:
 ```JavaScript
 //For X.509v3
 ASN1HEX.getVbyList(<<CERTHEX>>, 0, [0, 4, 0])
