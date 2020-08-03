@@ -67,4 +67,4 @@ To access context specific tag in new [getIdxbyListEx](https://kjur.github.io/js
 ```JavaScript
 ASN1HEX.getIdxbyListEx(<<CERTHEX>>, 0, [0, "[3]"])
 ```
-You can also dig into "OctetString Encapsulated", "BitString Encapsulated" or "Explicit Context Specific Tag" which has a ASN.1 TLV structure in its ASN.1 value(V) by the same way as above.
+I hope you can handle context-specific tag more easily by new [getIdxbyListEx](https://kjur.github.io/jsrsasign/api/symbols/ASN1HEX.html#.getIdxbyListEx). You can also dig into "OctetString Encapsulated", "BitString Encapsulated" or "Explicit Context Specific Tag" which has a ASN.1 TLV structure in its ASN.1 value(V) by the same way as above.
