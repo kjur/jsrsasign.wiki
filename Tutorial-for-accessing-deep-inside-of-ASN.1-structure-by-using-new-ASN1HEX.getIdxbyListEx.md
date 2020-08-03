@@ -52,7 +52,7 @@ In above, "[0]", "[1]", "[2]" and "[3]" are called "context-specific" tag. In ge
 To learn "context-specific" tag further, please see [this guide](http://luca.ntop.org/Teaching/Appunti/asn1.html).
 
 ## difference between getIdxbyList and getIdxbyListEx
-In above ASN.1 schema definition, note the version field is OPTIONAL using a context specific tag [0]. So the position index of Validity will be 4 for X.509v3 certificate or 3 for X.509v1 certificate. To get netBefore value from entire hexadecimal ASN.1 string of certificate, you can use old [getIdxbyList](https://kjur.github.io/jsrsasign/api/symbols/ASN1HEX.html#.getIdxbyList) as follows. It depends on X.509 v1 or v3:
+In above ASN.1 schema definition, note the version field is OPTIONAL using a context specific tag [0]. So the position index of Validity will be 4 for X.509v3 certificate or 3 for X.509v1 certificate. To get netBefore value from entire hexadecimal ASN.1 string of certificate, you can use old [getIdxbyList](https://kjur.github.io/jsrsasign/api/symbols/ASN1HEX.html#.getVbyList) as follows. It depends on X.509 v1 or v3:
 ```JavaScript
 //For X.509v3
 ASN1HEX.getVbyList(<<CERTHEX>>, 0, [0, 4, 0])
@@ -67,3 +67,4 @@ To access context specific tag in new [getIdxbyListEx](https://kjur.github.io/js
 ```JavaScript
 ASN1HEX.getIdxbyListEx(<<CERTHEX>>, 0, [0, "[3]"])
 ```
+You can also dig into "OctetString Encapsulated", "BitString Encapsulated" or "Explicit Context Specific Tag" which has a ASN.1 TLV structure in its ASN.1 value(V) by the same way as above.
