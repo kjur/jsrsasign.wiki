@@ -40,6 +40,12 @@ Validity ::= SEQUENCE {
      notBefore      Time,
      notAfter       Time }
 ```
-Please note the version field is OPTIONAL using a context specific tag [0]. So the position index of Validity will be 4 for X.509v3 certificate or 3 for X.509v1 certificate. 
+Please note the version field is OPTIONAL using a context specific tag [0]. So the position index of Validity will be 4 for X.509v3 certificate or 3 for X.509v1 certificate. To get netBefore value from entire hexadecimal ASN.1 string of certificate, you can use old [getIdxbyList](https://kjur.github.io/jsrsasign/api/symbols/ASN1HEX.html#.getIdxbyList) as follows. It depends on X.509 v1 or v3:
+```JavaScript
+For X.509v3
+ASN1HEX.getIdxbyList(<<CERTHEX>>, 0, [0, 4, 0])
+Or for X.509v1
+ASN1HEX.getIdxbyList(<<CERTHEX>>, 0, [0, 3, 0])
+```
 
 # TBD
