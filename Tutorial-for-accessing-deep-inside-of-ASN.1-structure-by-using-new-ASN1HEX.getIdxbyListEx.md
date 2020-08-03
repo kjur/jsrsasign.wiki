@@ -7,22 +7,22 @@ ASN.1 is a structured binary data representation defined in [ITU-T X.680](https:
 - one data is represented by TAG(data type), LENGTH(value length), and VALUE
 - used in communication and security protocol or formats such as X.509 digital certificate, S/MIME secure mail, private/public key formats, LDAP, Radius, SNMP or Kerberos
 
-If you are new in ASN.1, you may see introduction [video](https://www.youtube.com/watch?v=EccHushRhWs) or [page](https://en.wikipedia.org/wiki/ASN.1).
-
 ![asn1-1](https://kjur.github.io/jsrsasign/images/wiki/asn1-1.png "ASN.1")
 
 ![asn1-2](https://kjur.github.io/jsrsasign/images/wiki/asn1-2.png "ASN.1 structure")
 
+If you are new in ASN.1, you may see introduction [video](https://www.youtube.com/watch?v=EccHushRhWs) or [page](https://en.wikipedia.org/wiki/ASN.1).
+
 ## What is ASN1HEX?
+[ASN1HEX class](https://kjur.github.io/jsrsasign/api/symbols/ASN1HEX.html) is a simple ASN.1 parser. A hexadecimal string of ASN.1 DER data will be parsed and a string index, length bytes, value or TLV bytes will be returned by it.
 
 ![asn1hex-1](https://kjur.github.io/jsrsasign/images/wiki/asn1hex-1.png "ASN1HEX")
 
 ![asn1hex-2](https://kjur.github.io/jsrsasign/images/wiki/asn1hex-2.png "ASN1HEX children")
 
-
-TBD
-
 ## What is ASN.1 context specific tag?
+
+
 TBD
 
 ## difference between getIdxbyList and getIdxbyListEx
