@@ -26,6 +26,10 @@ Off course, you can also clone it by git:
 * [[Tutorial for accessing deep inside of ASN.1 structure by using new ASN1HEX.getIdxbyListEx]] ![under construction][underconstruction]
 * [Tutorial for signing and verification with extended RSAKey class](https://github.com/kjur/jsrsasign/wiki/Tutorial-to-sign-and-verify-with-RSAKey-extension) (DEPRECATED)
 * [Tutorial for reading PKCS#5 RSA private key with password](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-reading-PKCS%235-RSA-private-key-with-password) (class DELETED)
+* [Tutorial for JWS generation](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWS-generation)
+* [Tutorial for JWS verification](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWS-verification)
+* [Tutorial for JWT generation](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWT-generation)
+* [Tutorial for JWT verification](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWT-verification)
 
 You can also find more sample codes in [Node.js sample codes](https://github.com/kjur/jsrsasign/tree/master/sample_node), [tool web pages](https://github.com/kjur/jsrsasign/tree/master/tool), [test codes](https://github.com/kjur/jsrsasign/tree/master/test) and [API documents](https://kjur.github.io/jsrsasign/api/).
 
@@ -38,12 +42,6 @@ You can also find more sample codes in [Node.js sample codes](https://github.com
 * [[DN(distinguished name) representation in jsrsasign (06-Nov-2016)|NOTE distinguished name representation in jsrsasign]]
 * [[jsrsasign subset package|NOTE jsrsasign subset package]]
 * [[PKCS5 private key ASN.1 structure|NOTE PKCS5 private key ASN.1 structure]]
-
-## JSON Web Signature/Token PROGRAMMING TUTORIAL
-* [Tutorial for JWS generation](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWS-generation)
-* [Tutorial for JWS verification](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWS-verification)
-* [Tutorial for JWT generation](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWT-generation)
-* [Tutorial for JWT verification](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWT-verification)
 
 ## Sample Node script tools
 NOTE: Before using there tools, please install "jsrsasign", "jsrsasign-util" and "commander" npm packages since "jsrsasign 6.0.0".
