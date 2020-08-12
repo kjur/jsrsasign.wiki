@@ -36,7 +36,7 @@ You can also find more sample codes in [Node.js sample codes](https://github.com
 ## VERSION MIGRATION GUIDE
 
 * [[jsrsasign migration guide 4.9.x to 5.0.0 JWS API]]
-* [[jsrsasign 8.0.x to 9.0.0 Certificate Extension API migration guide|NOTE jsrsasign 8.0.x to 9.0.0 Certificate Extension API migration guide]]
+* [[jsrsasign 8.0.x to 9.0.0 Certificate Extension API migration guide|NOTE jsrsasign 8.0.x to 9.0.0 Certificate Extension API migration guide]] ![new page][newbadge]
 
 ## NOTES
 
