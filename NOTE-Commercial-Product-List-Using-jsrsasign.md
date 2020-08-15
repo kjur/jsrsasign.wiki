@@ -15,7 +15,7 @@ The "jsrsasign" library is also used by commercial products. Here is a some of l
 - [Oracle](https://www.oracle.com/)
     - Oracle Blockchain platform [(third party license)](https://docs.oracle.com/en/cloud/paas/blockchain-cloud/licenseoci/licensing-information-user-manual-oracle-blockchain-platform-gen-2.pdf)
 - [Yokogawa](https://www.yokogawa.com/)
-    - [SMARTDAC+](https://lp.yokogawa.com/smartdacplus/) data recorder and viewer [(user manual)](https://web-material3.yokogawa.com/IM04L61B01-11EN.pdf)
+    - [SMARTDAC+](https://lp.yokogawa.com/smartdacplus/) data recorder and monitor [(user manual)](https://web-material3.yokogawa.com/IM04L61B01-11EN.pdf)
 - [VERINT](https://www.verint.com/)
     - [knowledge management system](https://www.verint.com/engagement/our-offerings/solutions/employee-engagement/knowledge-management/) [(third party license)](https://www.verint.com/wp-content/uploads/km-professional-open-source-and-third-party-documentation.pdf)
 - [BlackBerry](https://www.blackberry.com/)
