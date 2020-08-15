@@ -1,5 +1,5 @@
 
-The "jsrsasign" is also used by commercial products. Here is a some of list.
+The "jsrsasign" library is also used by commercial products. Here is a some of list.
 
 - [SONY](https://www.sony.com/)
     - Video Projector [(LSPX-A1 user guide)](https://www.sony.jp/ServiceArea/impdf/pdf/47320880M-JP.pdf)
