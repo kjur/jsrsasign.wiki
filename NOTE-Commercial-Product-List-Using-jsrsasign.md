@@ -18,6 +18,7 @@ The "jsrsasign" library is also used by commercial products. Here is a some of l
     - [SMARTDAC+](https://lp.yokogawa.com/smartdacplus/) data recorder and monitor [(user manual)](https://web-material3.yokogawa.com/IM04L61B01-11EN.pdf)
 - [VERINT](https://www.verint.com/)
     - [knowledge management system](https://www.verint.com/engagement/our-offerings/solutions/employee-engagement/knowledge-management/) [(third party license)](https://www.verint.com/wp-content/uploads/km-professional-open-source-and-third-party-documentation.pdf)
+    - engage management system [(third party license)](https://www.verint.com/wp-content/uploads/EM-Open-Source-and-Third-Party-Documentation-15.3-FP8.pdf)
 - [BlackBerry](https://www.blackberry.com/)
     - VPN Authenticator [(third party license)](https://uk.blackberry.com/content/dam/blackBerry/pdf/legal/northAmerica/english/VPN_Authentication_ThirdPartySoftware_Windows.pdf)
 - [EU CITADEL](https://www.citadel-h2020.eu/)
