@@ -5,6 +5,7 @@ The "jsrsasign" library is also used by commercial products. Here is a some of l
     - Video Projector [(LSPX-A1 user guide)](https://www.sony.jp/ServiceArea/impdf/pdf/47320880M-JP.pdf)
     - Professional Media Station XDS-1000 [(user guide)](https://www.docs.sony.com/release/xds1000_1000c_oge2.pdf)
     - Professional Disc Field Station PDW-HR1 [(user guide)](https://pro.sony/s3/2019/01/23080201/4135249091.pdf)
+    - Home Audio System MHC-GT7DW/MHC-V77DW [(third party license)](https://www.docs.sony.com/release/help_4691898012.pdf)
 - [Canon](https://global.canon/en/)
     - imageRUNNER ADVANCE multi-function printer (thrid party license [(iRADV8505)](https://oip.manual.canon/USRMA-0033-00-PS-jaJP/pdfs/iRADV_8505_lic_JPN_01.pdf) [(iRADV4500)](https://cweb.canon.jp/e-support/products/office-mfp/info/pdf/iradv-4500-lic-jpn-02.pdf)
     - imagePRESS digital printing system for commercial printing [(C165 user guide)](https://oip.manual.canon/USRMA-4523-01-PS-nnef-jaJP.pdf)
