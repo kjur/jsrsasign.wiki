@@ -2,6 +2,8 @@ _LAST UPDATE: 14-AUG-2020_
 
 The "jsrsasign" library is also used by commercial products. Here is a some of list.
 
+## BUNDLED
+
 - [SONY](https://www.sony.com/)
     - Video Projector [(LSPX-A1 user guide)](https://www.sony.jp/ServiceArea/impdf/pdf/47320880M-JP.pdf)
     - Professional Media Station XDS-1000 [(user guide)](https://www.docs.sony.com/release/xds1000_1000c_oge2.pdf)
@@ -28,3 +30,8 @@ The "jsrsasign" library is also used by commercial products. Here is a some of l
 - [EU CITADEL](https://www.citadel-h2020.eu/)
     - CITADEL public sector system in EU ([deliverables](https://www.citadel-h2020.eu/content/deliverables)/[D6.4 third party license](https://www.citadel-h2020.eu/sites/citadel.drupal.pulsartecnalia.com/files/documents/D6.4%20Initial%20IPR%20Registry_v1.0.pdf))
 - ... and more ...
+
+## SAMPLE CODES
+
+- [Adobe](https://www.adobe.com/)
+    - [Adobe I/O Cloud Manager API](https://www.adobe.io/apis/experiencecloud/cloud-manager/docs.html#!AdobeDocs/cloudmanager-api-docs/master/README.md) [getting JWT access token](https://www.adobe.io/apis/experiencecloud/cloud-manager/docs.html#!AdobeDocs/cloudmanager-api-docs/master/tutorial/4-getting-an-access-token.md)
