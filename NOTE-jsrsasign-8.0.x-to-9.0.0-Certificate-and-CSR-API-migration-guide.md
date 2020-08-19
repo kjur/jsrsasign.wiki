@@ -9,21 +9,33 @@ Before 8.0.24 Certificate and CSR parser and generator have not worked together.
 
 <img src="https://raw.githubusercontent.com/kjur/jsrsasign/gh-pages/images/wiki/updateafter900.svg" width="640"/>
 
-## major difference between 8.0.x and 9.0.0
-Here are major changes between jsrsasign 8.0.x and 9.0.0:
+## general migration guide
+* When you codes don't use certificate and CSR parsing and generation, you can update to 9.0.0.
+* When you codes use certificate, certificate extension and CSR APIs without backward compatibility, you need to modify your codes.
 
-* make arguments for certificate extension constructors defined in [KJUR.asn1.x509](https://kjur.github.io/jsrsasign/api/symbols/KJUR.asn1.x509.html) consistent and changed
-* make certificate extension parsers defined in [X509 class](https://kjur.github.io/jsrsasign/api/symbols/X509.html) consistent and changed
+## certificate generation
+In 8.0.24 or before, [X509Util.newCertPEM](https://kjur.github.io/jsrsasign/api/symbols/KJUR.asn1.x509.X509Util.html#.newCertPEM) method may be used. In 9.0.0 or later you don't need to use it. Just you can use [Certificate](https://kjur.github.io/jsrsasign/api/symbols/KJUR.asn1.x509.Certificate.html) class constructor as follows:
 
-This update misses backward compatibility in some certificate extension APIs.
-
-## benefits of 9.0.0 update
-* method names for all certificate extension parsers are "X509.getExt<<EXTENSION-NAME>>" like X509.getExtAuthorityInfoAccess. They are easy to remember
-* all result by certificate extension parsers are JSON objects and they can be passed to constructors for certificate extension like "new KJUR.asn1.x509.AuthorityInfoAccess({...})"
-
-## migration guide
-* When you codes don't use certificate extensions, you can update to 9.0.0.
-* When you codes use certificate extension APIs without backward compatibility, you need to modify your codes. Check the list below.
+```JavaScript
+var cert = new KJUR.asn1x509.Certificate({
+ version: 3,
+ serial: {hex: "2345..."},
+ sigalg: "SHA256withRSA",
+ issuer: {str: "/C=JP/O=CA1"},
+ notbefore: "011231235959Z",
+ notafter:  "221231235959Z",
+ subject: {str: "/CN=User1"},
+ sbjpubkey: "-----BEGIN PUBLIC KEY..."
+ ext: [
+  {extname: "keyUsage", names:["digitalSignature"]},
+  {extname: "subjectAltName", array:[{"rfc822": "user1@example.com"}]},
+  {extname: "cRLDistributionPoints", array:[{fulluri:"https://example.com/ca1.crl"}]}
+ ],
+ cakey: "-----BEGIN PRIVATE KEY..."
+});
+var pem = cert.getPEM();
+```
+Note that no need to use TBSCertificate class.
 
 ## updated APIs without backward compatibility
 * return value format of X509.getExtAuthorityKeyIdentifier
