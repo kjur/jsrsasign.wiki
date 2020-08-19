@@ -78,7 +78,20 @@ var pem = csr.getPEM();
 As for "extensionRequest" attribute, you can add any extension parameter in the "extreq" parameter. As though in 8.0.24 or before, only "subjectAltName" extension can be used.
 
 ## CSR parsing
-TBD
+In 8.0.24 or before, parsing CSR can be done by CSRUtil.getInfo class however its result JSON object can't be passed to  [CSRUtil.newCSRPEM](https://kjur.github.io/jsrsasign/api/symbols/KJUR.asn1.csr.CSRUtil.html#.newCSRPEM). So you need to modify the result and pass to newCSRPEM. In 9.0.0 or later, we can use [CSRUtil.getParam](https://kjur.github.io/jsrsasign/api/symbols/KJUR.asn1.csr.CSRUtil.html#.getParam) method instead:
+```JavaScript
+var json = KJUR.asn1.csr.CSRUtil.getParam("-----BEGIN CERTIIFCATE REQUEST...");
+console.log(json);
+{
+  subject: {str: "/C=JP/O=Test/CN=user1@example.com"},
+  sbjpubkey: kp.pubKeyObj,  // you can also set PEM public key string
+  extreq: [{extname:"subjectAltName",array:[{rfc822:"user1@example.com"}]},
+           {extname:"extKeyUsage",array:["clientAuth"]}]
+  sigalg: "SHA256withRSA",  // you can also set PEM private key string
+  sighex: "1234abcd..."
+}
+```
+The result JSON object can be passed to CertificationRequest class constructor.
 
 ## updated APIs without backward compatibility
 * return value format of X509.getExtAuthorityKeyIdentifier
