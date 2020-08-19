@@ -27,7 +27,7 @@ var cert = new KJUR.asn1x509.Certificate({
  subject: {str: "/CN=User1"},
  sbjpubkey: "-----BEGIN PUBLIC KEY..."
  ext: [
-  {extname: "keyUsage", names:["digitalSignature"]},
+  {extname: "keyUsage", names:["digitalSignature"], critical:true},
   {extname: "subjectAltName", array:[{"rfc822": "user1@example.com"}]},
   {extname: "cRLDistributionPoints", array:[{fulluri:"https://example.com/ca1.crl"}]}
  ],
@@ -36,6 +36,15 @@ var cert = new KJUR.asn1x509.Certificate({
 var pem = cert.getPEM();
 ```
 Note that no need to use TBSCertificate class.
+
+## certificate parsing
+TBD
+
+## CSR generation
+TBD
+
+## CSR parsing
+TBD
 
 ## updated APIs without backward compatibility
 * return value format of X509.getExtAuthorityKeyIdentifier
