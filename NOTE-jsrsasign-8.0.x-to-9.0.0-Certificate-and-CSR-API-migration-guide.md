@@ -63,7 +63,19 @@ console.log(x.getParam());
 As you see above, the result of getParam() method can be passed to Certificate class constructor described above.
 
 ## CSR generation
-TBD
+In 8.0.24 or before, [CSRUtil.newCSRPEM](https://kjur.github.io/jsrsasign/api/symbols/KJUR.asn1.csr.CSRUtil.html#.newCSRPEM) is used to generate CSR(certificate signing request). In 9.0.0 or later, [CertificationRequest](https://kjur.github.io/jsrsasign/api/symbols/KJUR.asn1.csr.CertificationRequest.html) class constructor can be used instead:
+```JavaScript
+var kp = KEYUTIL.generateKeypair("RSA", 2048);
+var csr = new KJUR.asn1.csr.CertificationRequest({
+  subject: {str: "/C=JP/O=Test/CN=user1@example.com"},
+  sbjpubkey: kp.pubKeyObj,  // you can also set PEM public key string
+  extreq: [{extname:"subjectAltName",array:[{rfc822:"user1@example.com"}]}]
+  sigalg: "SHA256withRSA",  // you can also set PEM private key string
+  sbjprvkey: kp.prvKeyObj
+});
+var pem = csr.getPEM();
+```
+As for "extensionRequest" attribute, you can add any extension parameter in the "extreq" parameter. As though in 8.0.24 or before, only "subjectAltName" extension can be used.
 
 ## CSR parsing
 TBD
