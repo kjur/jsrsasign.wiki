@@ -85,7 +85,7 @@ console.log(json);
   subject: {str: "/C=JP/O=Test/CN=user1@example.com"},
   sbjpubkey: kp.pubKeyObj,  // you can also set PEM public key string
   extreq: [{extname:"subjectAltName",array:[{rfc822:"user1@example.com"}]},
-           {extname:"extKeyUsage",array:["clientAuth"]}]
+           {extname:"extKeyUsage",array:["clientAuth"]}],
   sigalg: "SHA256withRSA",  // you can also set PEM private key string
   sighex: "1234abcd..."
 }
