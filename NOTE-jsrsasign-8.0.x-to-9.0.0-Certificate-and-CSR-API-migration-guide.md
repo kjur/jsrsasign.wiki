@@ -24,7 +24,7 @@ var cert = new KJUR.asn1x509.Certificate({
  notbefore: "011231235959Z",
  notafter:  "221231235959Z",
  subject: {str: "/CN=User1"},
- sbjpubkey: "-----BEGIN PUBLIC KEY..."
+ sbjpubkey: "-----BEGIN PUBLIC KEY...",
  ext: [
   {extname: "keyUsage", names:["digitalSignature"], critical:true},
   {extname: "subjectAltName", array:[{"rfc822": "user1@example.com"}]},
@@ -50,7 +50,7 @@ console.log(x.getParam());
  notbefore: "011231235959Z",
  notafter:  "221231235959Z",
  subject: {str: "/CN=User1"},
- sbjpubkey: "-----BEGIN PUBLIC KEY..."
+ sbjpubkey: "-----BEGIN PUBLIC KEY...",
  ext: [
   {extname: "keyUsage", names:["digitalSignature"], critical:true},
   {extname: "subjectAltName", array:[{"rfc822": "user1@example.com"}]},
@@ -68,7 +68,7 @@ var kp = KEYUTIL.generateKeypair("RSA", 2048);
 var csr = new KJUR.asn1.csr.CertificationRequest({
   subject: {str: "/C=JP/O=Test/CN=user1@example.com"},
   sbjpubkey: kp.pubKeyObj,  // you can also set PEM public key string
-  extreq: [{extname:"subjectAltName",array:[{rfc822:"user1@example.com"}]}]
+  extreq: [{extname:"subjectAltName",array:[{rfc822:"user1@example.com"}]}],
   sigalg: "SHA256withRSA",  // you can also set PEM private key string
   sbjprvkey: kp.prvKeyObj
 });
