@@ -35,10 +35,32 @@ var cert = new KJUR.asn1x509.Certificate({
 });
 var pem = cert.getPEM();
 ```
-Note that no need to use TBSCertificate class.
+Note that no need to use TBSCertificate class. Argument parameter of Certificate class constructor is almost the same as TBSCertificate. The only difference is the "cakey" attribute.
 
 ## certificate parsing
-TBD
+In 8.0.24 or before, there is no method to get entire certificate parameters. We need to develop such method by combining methods to get each fields. In 9.0.0 or later, we can use [X509.getParam](https://kjur.github.io/jsrsasign/api/symbols/X509.html#getParam) method as follows:
+```JavaScript
+var x = new X509();
+x.readCertPEM("-----BEGIN CERTIFICATE...");
+console.log(x.getParam());
+{
+ version: 3,
+ serial: {hex: "2345..."},
+ sigalg: "SHA256withRSA",
+ issuer: {str: "/C=JP/O=CA1"},
+ notbefore: "011231235959Z",
+ notafter:  "221231235959Z",
+ subject: {str: "/CN=User1"},
+ sbjpubkey: "-----BEGIN PUBLIC KEY..."
+ ext: [
+  {extname: "keyUsage", names:["digitalSignature"], critical:true},
+  {extname: "subjectAltName", array:[{"rfc822": "user1@example.com"}]},
+  {extname: "cRLDistributionPoints", array:[{fulluri:"https://example.com/ca1.crl"}]}
+ ],
+ sighex: "1234abcd..."
+}
+```
+As you see above, the result of getParam() method can be passed to Certificate class constructor described above.
 
 ## CSR generation
 TBD
