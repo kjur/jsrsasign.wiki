@@ -1,6 +1,6 @@
 _UNDER CONSTRUCTION_
 
-Some changes such as Certificate class or CertificationRequest class are not yet described in this document. In such case, please see API document or test cases to understand the 9.0.0 updates. Sorry for patience.
+> Some changes such as Certificate class or CertificationRequest class are not yet described in this document. In such case, please see API document or test cases to understand the 9.0.0 updates. Sorry for patience.
 
 ## major difference between 8.0.x and 9.0.0
 Here are major changes between jsrsasign 8.0.x and 9.0.0:
