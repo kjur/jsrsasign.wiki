@@ -2,6 +2,13 @@ _UNDER CONSTRUCTION_
 
 > Some changes such as Certificate class or CertificationRequest class are not yet described in this document. In such case, please see API document or test cases to understand the 9.0.0 updates. Sorry for patience.
 
+## INTRODUCTION: 9.0.0 update concept
+Before 8.0.24 Certificate and CSR parser and generator have not worked together. Further more, they didn't have API consistency. In version 9.0.0, such issue will be solved.
+
+<img src="https://raw.githubusercontent.com/kjur/jsrsasign/gh-pages/images/wiki/updatebefore8024.svg" width="640"/>
+
+<img src="https://raw.githubusercontent.com/kjur/jsrsasign/gh-pages/images/wiki/updateafter900.svg" width="640"/>
+
 ## major difference between 8.0.x and 9.0.0
 Here are major changes between jsrsasign 8.0.x and 9.0.0:
 
