@@ -1,6 +1,5 @@
-_UNDER CONSTRUCTION_
 
-> Some changes such as Certificate class or CertificationRequest class are not yet described in this document. In such case, please see API document or test cases to understand the 9.0.0 updates. Sorry for patience.
+> You can also see API document or test cases to understand the 9.0.0 updates.
 
 ## INTRODUCTION: 9.0.0 update concept
 Before 8.0.24 Certificate and CSR parser and generator have not worked together. Further more, they didn't have API consistency. In version 9.0.0, such issue will be solved.
