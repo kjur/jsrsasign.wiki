@@ -107,7 +107,7 @@ Note that all extensions have "extname" property for extension name and JSON par
 New method to parse certificate or CSR extensions have been introduced in 9.0.0. That is [X509.getExtParamArray method](https://kjur.github.io/jsrsasign/api/symbols/X509.html#getExtParamArray). It can be used for both certificate and CSR.
 
 ## add new X500Name parameter representation
-In 8.0.24 or before, X500Name JSON parameter used in such as subject or issuer name or subjectAltName have been following
+In 8.0.24 or before, [X500Name](https://kjur.github.io/jsrsasign/api/symbols/KJUR.asn1.x509.X500Name.html) JSON parameter used in such as subject or issuer name or subjectAltName have been following
 ```JavaScript
 // by OpenSSL compat format string
 {"str": "/C=JP/O=User1/CN=user1@example.com"}
@@ -126,7 +126,7 @@ In 9.0.0 or later, new 3-tuple array representation have been introduced. Here i
  [{type:"CN",value:"user1@example.com",ds:"ia5"}]
 ]}
 ```
-3-tuple represents AttributeTypeAndValue ASN.1 structure and has "type", "value" and "ds" property. RDN will be array of 3-tuple and it can also handle multi-valued RDN. X500Name will be 3-tuple array of array. Then it can specify Directory string type explicitly. When "array", "str" and "hex" have been specified in the JSON parameter at one time, "array" have priority. 
+3-tuple represents [AttributeTypeAndValue](https://kjur.github.io/jsrsasign/api/symbols/KJUR.asn1.x509.AttributeTyeAndValue.html] ASN.1 structure and has "type", "value" and "ds" property. [RDN](https://kjur.github.io/jsrsasign/api/symbols/KJUR.asn1.x509.RDN.html] will be array of 3-tuple and it can also handle multi-valued RDN. X500Name will be 3-tuple array of array. Then it can specify Directory string type explicitly. When "array", "str" and "hex" have been specified in the JSON parameter at one time, "array" have priority. 
 
 ## updated APIs without backward compatibility
 * return value format of X509.getExtAuthorityKeyIdentifier
