@@ -92,6 +92,42 @@ console.log(json);
 ```
 The result JSON object can be passed to CertificationRequest class constructor.
 
+## certificate extension JSON parameter format
+Certificate extension JSON parameter format have been changed in 9.0.0. In 8.0.24 or before, "basicConstraints" extension will be as following:
+```JavaScript
+{"basicConstraints": {"critical": true, "cA": true, "pathLen": 3}}
+```
+In 9.0.0 or later, it will be:
+```JavaScript
+{"extname": "basicConstraints", "critical": true, "cA": true, "pathLen": 3}
+```
+Note that all extensions have "extname" property for extension name and JSON parameter stop to use nest.
+
+## array of certificate extension parameters
+New method to parse certificate or CSR extensions have been introduced in 9.0.0. That is [X509.getExtParamArray method](https://kjur.github.io/jsrsasign/api/symbols/X509.html#getExtParamArray). It can be used for both certificate and CSR.
+
+## add new X500Name parameter representation
+In 8.0.24 or before, X500Name JSON parameter used in such as subject or issuer name or subjectAltName have been following
+```JavaScript
+// by OpenSSL compat format string
+{"str": "/C=JP/O=User1/CN=user1@example.com"}
+// or by RFC 2253 LDAP format string
+{"ldapstr": "CN=user1@example.com,O=User1,C=JP"}
+// or hexadecimal string of X500 name ASN.1 structure
+{"hex": "30..."}
+``` 
+In "str" or "ldapstr" representation, DirectoryString type such as UTF8String or PrintableString defined automatically. So to specify DirectoryString type explicitly we have needed to use "hex" representation before.
+
+In 9.0.0 or later, new 3-tuple array representation have been introduced. Here is example:
+```JavaScript
+{"array": [
+ [{type:"C",value:"JP",ds:"prn"}],
+ [{type:"O",value:"User1",ds:"utf8"}],
+ [{type:"CN",value:"user1@example.com",ds:"ia5"}]
+]}
+```
+3-tuple represents AttributeTypeAndValue ASN.1 structure and has "type", "value" and "ds" property. RDN will be array of 3-tuple and it can also handle multi-valued RDN. X500Name will be 3-tuple array of array. Then it can specify Directory string type explicitly. When "array", "str" and "hex" have been specified in the JSON parameter at one time, "array" have priority. 
+
 ## updated APIs without backward compatibility
 * return value format of X509.getExtAuthorityKeyIdentifier
 * return value format of X509.getExtSubjectKeyIdentifier
