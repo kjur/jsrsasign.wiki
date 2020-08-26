@@ -29,6 +29,8 @@ The "jsrsasign" library is also used by commercial products. Here is a some of l
     - Quest on Demand Recovery [(release note)](https://support-public.cfm.quest.com/46989_QuestOnDemandRecovery_ReleaseNotes.pdf)
 - [EU CITADEL](https://www.citadel-h2020.eu/)
     - CITADEL public sector system in EU ([deliverables](https://www.citadel-h2020.eu/content/deliverables)/[D6.4 third party license](https://www.citadel-h2020.eu/sites/citadel.drupal.pulsartecnalia.com/files/documents/D6.4%20Initial%20IPR%20Registry_v1.0.pdf))
+- [expel.io](https://expel.io)
+    - expel.io Security Operation Center(SOC) as Service ([OSS List](https://expel.io/wp-content/uploads/2020/07/Expel_Open_Source_Disclosures.pdf))
 - ... and more ...
 
 ## SAMPLE CODES
