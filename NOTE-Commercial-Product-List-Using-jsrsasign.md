@@ -31,6 +31,8 @@ The "jsrsasign" library is also used by commercial products. Here is a some of l
     - CITADEL public sector system in EU ([deliverables](https://www.citadel-h2020.eu/content/deliverables)/[D6.4 third party license](https://www.citadel-h2020.eu/sites/citadel.drupal.pulsartecnalia.com/files/documents/D6.4%20Initial%20IPR%20Registry_v1.0.pdf))
 - [expel.io](https://expel.io)
     - expel.io Security Operation Center(SOC) as Service ([OSS List](https://expel.io/wp-content/uploads/2020/07/Expel_Open_Source_Disclosures.pdf))
+- [TIBCO Software](https://www.tibco.com/)
+    - [TIBCO iProcess Engine(r) (SQL Server) for Windows](https://docs.tibco.com/products/tibco-iprocess-engine-11-8-0) [EULA](https://docs.tibco.com/pub/ipe-sql/11.8.0/license/TIB_ipe-sql_11.8.0_license.pdf)
 - ... and more ...
 
 ## SAMPLE CODES
