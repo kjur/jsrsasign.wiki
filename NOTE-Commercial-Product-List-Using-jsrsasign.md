@@ -21,7 +21,7 @@ The "jsrsasign" library is also used by commercial products. Here is a some of l
 - [Yokogawa](https://www.yokogawa.com/)
     - [SMARTDAC+](https://lp.yokogawa.com/smartdacplus/) data recorder and monitor [(user manual)](https://web-material3.yokogawa.com/IM04L61B01-11EN.pdf)
 - [LINE](https://line.me/)
-    - [LINE Chrome extension](https://chrome.google.com/webstore/detail/line/ophjlpahpchlmihnnnihgmmeilfjmjjc/related) [license](http://terms.line.me/line_chrome_opensource)
+    - [LINE Chrome extension](https://chrome.google.com/webstore/detail/line/ophjlpahpchlmihnnnihgmmeilfjmjjc/related) [(license)](http://terms.line.me/line_chrome_opensource)
 - [VERINT](https://www.verint.com/)
     - [knowledge management system](https://www.verint.com/engagement/our-offerings/solutions/employee-engagement/knowledge-management/) [(third party license)](https://www.verint.com/wp-content/uploads/km-professional-open-source-and-third-party-documentation.pdf)
     - engage management system [(third party license)](https://www.verint.com/wp-content/uploads/EM-Open-Source-and-Third-Party-Documentation-15.3-FP8.pdf)
