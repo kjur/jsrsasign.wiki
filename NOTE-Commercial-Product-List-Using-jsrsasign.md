@@ -2,7 +2,7 @@ _LAST UPDATE: 25-SEP-2020_
 
 The "jsrsasign" library is also used by commercial products. Here is a some of list.
 
-## BUNDLED
+## COMMERCIAL PRODUCT BUNDLED
 
 - [SONY](https://www.sony.com/)
     - Video Projector [(LSPX-A1 user guide)](https://www.sony.jp/ServiceArea/impdf/pdf/47320880M-JP.pdf)
@@ -36,6 +36,11 @@ The "jsrsasign" library is also used by commercial products. Here is a some of l
 - [TIBCO Software](https://www.tibco.com/)
     - [TIBCO iProcess Engine(r) (SQL Server) for Windows](https://docs.tibco.com/products/tibco-iprocess-engine-11-8-0) [EULA](https://docs.tibco.com/pub/ipe-sql/11.8.0/license/TIB_ipe-sql_11.8.0_license.pdf)
 - ... and more ...
+
+## OPEN SOURCE SOFTWARE BUNDLED
+
+- [zoomcharts](https://zoomcharts.com/)
+    - [zoomchars] JavaScript graph chart library [(license)](https://zoomcharts.com/developers/en/overview/oss.html)
 
 ## SAMPLE CODES
 
