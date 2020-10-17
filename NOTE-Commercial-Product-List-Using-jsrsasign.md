@@ -37,6 +37,8 @@ The "jsrsasign" library is also used by commercial products. Here is a some of l
     - [TIBCO iProcess Engine(r) (SQL Server) for Windows](https://docs.tibco.com/products/tibco-iprocess-engine-11-8-0) [EULA](https://docs.tibco.com/pub/ipe-sql/11.8.0/license/TIB_ipe-sql_11.8.0_license.pdf)
 - [TigerGraph](https://www.tigergraph.com/)
     - GraphStudio graph library depends on zoomcharts OSS [(license)](https://docs-beta.tigergraph.com/ui/graphstudio/patent-and-third-party-notice)
+- [DATEV eG](https://www.datev.com/)
+    - [(OSS license)](https://apps.datev.de/ushpctr/assets/licenses/NOTICE.html)
 - [SynapSoft](https://www.synapsoft.co.kr/)
     - [(OSS license)](https://www.synapsoft.co.kr/oss)
 - ... and more ...
