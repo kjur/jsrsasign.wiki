@@ -41,6 +41,8 @@ The "jsrsasign" library is also used by commercial products. Here is a some of l
     - [(OSS license)](https://apps.datev.de/ushpctr/assets/licenses/NOTICE.html)
 - [SynapSoft](https://www.synapsoft.co.kr/)
     - [(OSS license)](https://www.synapsoft.co.kr/oss)
+- [OKViz](https://okviz.com/)
+    - [(OSS license)](https://okviz.com/appsource-license/)
 - ... and more ...
 
 ## OPEN SOURCE SOFTWARE BUNDLED
