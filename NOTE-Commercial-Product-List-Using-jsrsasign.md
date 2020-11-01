@@ -14,6 +14,7 @@ The "jsrsasign" library is also used by commercial products. Here is a some of l
     - imagePRESS digital printing system for commercial printing [(C165 user guide)](https://oip.manual.canon/USRMA-4523-01-PS-nnef-jaJP.pdf)
 - [SIEMENS](https://new.siemens.com/global/en.html)
     - [Connect X300](https://new.siemens.com/global/en/products/buildings/digitalization/cloud-applications/connect-x300.html) for building gateway [(third party license)](https://assets.new.siemens.com/siemens/assets/api/uuid:bc9ce705-defd-42f2-acd8-75b576f979ad/version:1578942799/readme-for-3rd-party-software-connect-x300-baseline-v2-0-v2.pdf)
+    - [MindSphere](https://siemens.mindsphere.io/en) IoT monitoring [(oss license)](https://siemens.mindsphere.io/content/dam/mindsphere/ThirdPartyTerms_ManageMyMachines_ReadMe_OSS_v1.0.htm)
 - [Salesforce](https://www.salesforce.com/)
     - Salesforce DMP data management platform [(third party license)](https://www.salesforce.com/content/dam/web/en_us/www/documents/legal/misc/Salesforce-DMP-Open-Source.pdf)
 - [Oracle](https://www.oracle.com/)
