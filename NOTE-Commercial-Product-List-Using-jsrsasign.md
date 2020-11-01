@@ -44,6 +44,8 @@ The "jsrsasign" library is also used by commercial products. Here is a some of l
     - [(OSS license)](https://www.synapsoft.co.kr/oss)
 - [OKViz](https://okviz.com/)
     - [(OSS license)](https://okviz.com/appsource-license/)
+- [harmon.io](https://harmon.ie/)
+    - Email integration service with Microsoft SharePoint and Teams [(OSS license)](https://harmon.ie/content/harmonie-sharepoint-third-party-technologies)
 - ... and more ...
 
 ## OPEN SOURCE SOFTWARE BUNDLED
