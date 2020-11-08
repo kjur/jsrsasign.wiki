@@ -59,3 +59,5 @@ The "jsrsasign" library is also used by commercial products. Here is a some of l
 
 - [Adobe](https://www.adobe.com/)
     - [Adobe I/O Cloud Manager API](https://www.adobe.io/apis/experiencecloud/cloud-manager/docs.html#!AdobeDocs/cloudmanager-api-docs/master/README.md) [getting JWT access token](https://www.adobe.io/apis/experiencecloud/cloud-manager/docs.html#!AdobeDocs/cloudmanager-api-docs/master/tutorial/4-getting-an-access-token.md)
+- [Alibaba Cloud](https://www.alibabacloud.com/)
+    - [tutorial for signing integration between Java and jsrsasign](https://topic.alibabacloud.com/a/jsrsasign-foreground-signature-java-background-verification-foreground-signature_1_27_30446539.html)
