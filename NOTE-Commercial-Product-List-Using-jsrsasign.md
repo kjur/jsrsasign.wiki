@@ -1,4 +1,4 @@
-_LAST UPDATE: 25-SEP-2020_
+_LAST UPDATE: 06-NOV-2020_
 
 The "jsrsasign" library is also bundled by commercial products. Here is a some of list.
 
