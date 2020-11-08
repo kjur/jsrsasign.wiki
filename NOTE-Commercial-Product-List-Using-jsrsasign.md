@@ -1,6 +1,6 @@
 _LAST UPDATE: 25-SEP-2020_
 
-The "jsrsasign" library is also used by commercial products. Here is a some of list.
+The "jsrsasign" library is also bundled by commercial products. Here is a some of list.
 
 ## COMMERCIAL PRODUCT BUNDLED
 
