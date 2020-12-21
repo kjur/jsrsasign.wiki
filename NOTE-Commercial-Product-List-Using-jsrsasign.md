@@ -49,6 +49,8 @@ The "jsrsasign" library is also bundled by commercial products. Here is a some o
     - [(OSS license)](https://okviz.com/appsource-license/)
 - [harmon.io](https://harmon.ie/)
     - Email integration service with Microsoft SharePoint and Teams [(OSS license)](https://harmon.ie/content/harmonie-sharepoint-third-party-technologies)
+- [quali.com](https://quali.com/)
+    - CloudShell [(third party license)](https://www.quali.com/wp-content/uploads/2018/11/CLOUDSHELL-THIRD-PARTY-COPYRIGHT-NOTICES.pdf)
 - ... and more ...
 
 ## OPEN SOURCE SOFTWARE BUNDLED
