@@ -19,6 +19,7 @@ The "jsrsasign" library is also bundled by commercial products. Here is a some o
     - [MindSphere](https://siemens.mindsphere.io/en) IoT monitoring [(oss license)](https://siemens.mindsphere.io/content/dam/mindsphere/ThirdPartyTerms_ManageMyMachines_ReadMe_OSS_v1.0.htm)
 - [Salesforce](https://www.salesforce.com/)
     - Salesforce DMP data management platform [(third party license)](https://www.salesforce.com/content/dam/web/en_us/www/documents/legal/misc/Salesforce-DMP-Open-Source.pdf)
+    - Salesforce Audience Studio and Data Studio [(third party license)](https://www.salesforce.com/content/dam/web/en_us/www/documents/legal/misc/Audience-Studio-and-Data-Studio-Open-Source.pdf)
 - [Oracle](https://www.oracle.com/)
     - Oracle Blockchain platform [(third party license)](https://docs.oracle.com/en/cloud/paas/blockchain-cloud/licenseoci/licensing-information-user-manual-oracle-blockchain-platform-gen-2.pdf)
 - [Yokogawa](https://www.yokogawa.com/)
