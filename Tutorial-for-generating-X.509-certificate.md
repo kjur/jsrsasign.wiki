@@ -1,6 +1,5 @@
 ```JavaScript
 var rs = require("jsrsasign");
-var rsu = require("jsrsasign-util");
 
 var kp = rs.KEYUTIL.generateKeypair("EC", "secp256r1");
 var prv = kp.prvKeyObj;
