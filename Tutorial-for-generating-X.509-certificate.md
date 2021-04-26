@@ -27,7 +27,10 @@ var x = new rs.KJUR.asn1.x509.Certificate({
   cakey: prv
 });
 
+// you can modify any fields until the certificate is signed.
+x.params.subject = {str: "/CN=User2"};
+
 console.log(prvpem);
 console.log(pubpem);
-console.log(x.getPEM());
+console.log(x.getPEM()); // signed automatically with "cakey" value.
 ```
