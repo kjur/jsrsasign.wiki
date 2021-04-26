@@ -3,12 +3,14 @@ Here is a Node.JS sample code to generate a PEM string of X.509 certificate usin
 ```JavaScript
 var rs = require("jsrsasign");
 
+// 1. generate a key pair
 var kp = rs.KEYUTIL.generateKeypair("EC", "secp256r1");
 var prv = kp.prvKeyObj;
 var pub = kp.pubKeyObj;
 var prvpem = rs.KEYUTIL.getPEM(prv, "PKCS8PRV");
 var pubpem = rs.KEYUTIL.getPEM(pub, "PKCS8PUB");
 
+// 2. specify certificate parameters
 var x = new rs.KJUR.asn1.x509.Certificate({
   version: 3,
   serial: {int: 4},
@@ -30,7 +32,8 @@ var x = new rs.KJUR.asn1.x509.Certificate({
 // you can modify any fields until the certificate is signed.
 x.params.subject = {str: "/CN=User2"};
 
+// 3. show PEM strings of keys and a certificate
 console.log(prvpem);
 console.log(pubpem);
-console.log(x.getPEM()); // signed automatically with "cakey" value.
+console.log(x.getPEM()); // certificate object is signed automatically with "cakey" value.
 ```
