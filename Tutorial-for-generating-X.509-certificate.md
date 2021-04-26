@@ -1,3 +1,5 @@
+Here is a Node.JS sample code to generate a PEM string of X.509 certificate using [getPEM method](https://kjur.github.io/jsrsasign/api/symbols/KJUR.asn1.x509.Certificate.html#getPEM) of [Certificate class](https://kjur.github.io/jsrsasign/api/symbols/KJUR.asn1.x509.Certificate.html):
+
 ```JavaScript
 var rs = require("jsrsasign");
 
