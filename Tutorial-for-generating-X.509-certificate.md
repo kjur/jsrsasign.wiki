@@ -18,7 +18,7 @@ var x = new rs.KJUR.asn1.x509.Certificate({
   notbefore: "201231235959Z",
   notafter:  "221231235959Z",
   subject: {str: "/CN=User1"},
-  sbjpubkey: pub,
+  sbjpubkey: pub, // can specify public key object or PEM string
   ext: [
     {extname: "basicConstraints", cA: false},
     {extname: "keyUsage", critical: true, names:["digitalSignature"]},
@@ -26,7 +26,7 @@ var x = new rs.KJUR.asn1.x509.Certificate({
      array: [{fulluri: 'http://example.com/a.crl'}]}
   ],
   sigalg: "SHA256withECDSA",
-  cakey: prv
+  cakey: prv // can specify private key object or PEM string
 });
 
 // you can modify any fields until the certificate is signed.
