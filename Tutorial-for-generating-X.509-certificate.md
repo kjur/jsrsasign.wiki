@@ -21,7 +21,7 @@ var x = new rs.KJUR.asn1.x509.Certificate({
   sbjpubkey: pub,
   ext: [
     {extname: "basicConstraints", cA: false},
-    {extname: "keyUsage", names:["digitalSignature"]},
+    {extname: "keyUsage", critical: true, names:["digitalSignature"]},
     {extname: "cRLDistributionPoints",
      array: [{fulluri: 'http://example.com/a.crl'}]}
   ],
