@@ -38,6 +38,8 @@ console.log(pubpem);
 console.log(x.getPEM()); // certificate object is signed automatically with "cakey" value.
 ```
 
+As for available extensions specified by "ext" member, you may find the list of extensions in [Extensions class API document](https://kjur.github.io/jsrsasign/api/symbols/KJUR.asn1.x509.Extensions.html).
+
 If you want to use existing CA private key and subject public key you can modify STEP1 as following:
 ```JavaScript
 var pubpem = "...PEM STRING OF PUBLIC KEY...";
