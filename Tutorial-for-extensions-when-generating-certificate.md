@@ -21,3 +21,9 @@ This document describes samples for extensions.
   cA: true,     // OPTION. "false" can also be specified.
   pathLen: 2 }  // OPTION
 ```
+
+### Key Usage
+```JavaScript
+{ extname: "keyUsage",
+  array: ["digitalSignature"] }
+```
