@@ -24,6 +24,5 @@ This document describes samples for extensions.
 
 ### Key Usage
 ```JavaScript
-{ extname: "keyUsage",
-  array: ["digitalSignature"] }
+{ extname: "keyUsage", names: ["digitalSignature", "nonRepudiation"] } // don't need to care ordering
 ```
