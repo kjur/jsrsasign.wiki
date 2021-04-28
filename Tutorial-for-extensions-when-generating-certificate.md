@@ -18,6 +18,6 @@ This document describes samples for extensions.
 ```JavaScript
 { extname: "basicConstraints",
   critical: true,
-  cA: true,     // OPTION
+  cA: true,     // OPTION. "false" can also be specified.
   pathLen: 2 }  // OPTION
 ```
