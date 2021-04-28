@@ -1,0 +1,21 @@
+Extensions can be specified as JSON object when generating a certificate.
+
+This document describes samples for extensions.
+
+### Common to extensions
+
+"extname" member shall be specified. "critical" flag is OPTION.
+
+```JavaScript
+{ extname: "NAME-OF-EXTENSION",
+  critical: true, // OPTION: critical flag can be specified
+  ... extension values ... }
+```
+
+### Basic Constraints
+```JavaScript
+{ extname: "basicConstraints",
+  critical: true,
+  cA: true,
+  pathLen: 2 }
+```
