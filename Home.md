@@ -20,6 +20,7 @@ Off course, you can also clone it by git:
 * [Signature class tutorial](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-Signature-class)
 * [ASN.1 DER primitive encoder tutorial](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-ASN1-DER-Primitive-Encoder)
 * [[Tutorial for generating X.509 certificate]] ![new page][newbadge]
+* [[Tutorial for extensions when generating certificate]] ![under construction][underconstruction]
 * [Turtorial for parsing X.509 certificate](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-parsing-X.509-certificate)
 * [Tutorial for interoperability with Java signing](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-interoperability-with-java-signing)
 * [[Tutorial for interoperability with OpenSSL in ECDSA signing and verification]] ![new page][newbadge]
