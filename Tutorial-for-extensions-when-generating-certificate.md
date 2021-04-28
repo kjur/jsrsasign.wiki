@@ -31,3 +31,20 @@ Key usage value can also be specified by [DERBitString](https://kjur.github.io/j
 { extname: "keyUsage", bit: "11" }
 { extname: "keyUsage", array: [true, true, false, true] }
 ```
+
+### CRL Distribution Points
+```JavaScript
+{ extname: "cRLDistributionPoints",
+  array: [
+    {fulluri: "http://repository.example.com/CA1.crl"}
+  ] }
+```
+
+### Authority Info Access
+```JavaScript
+{ extname: "authorityInfoAccess",
+  array: [
+    {ocsp: 'http://ocsp.example.org'},
+    {caissuer: 'https://repository.example.org/ca1.crt'}  
+  ] }
+```
