@@ -26,3 +26,8 @@ This document describes samples for extensions.
 ```JavaScript
 { extname: "keyUsage", names: ["digitalSignature", "nonRepudiation"] } // don't need to care ordering
 ```
+Key usage value can also be specified by [DERBitString](https://kjur.github.io/jsrsasign/api/symbols/KJUR.asn1.DERBitString.html) parameters.
+```JavaScript
+{ extname: "keyUsage", bit: "11" }
+{ extname: "keyUsage", array: [true, true, false, true] }
+```
