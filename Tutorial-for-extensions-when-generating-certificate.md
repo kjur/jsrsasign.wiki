@@ -1,3 +1,5 @@
+# UNDER CONSTRUCTION
+
 Extensions can be specified as JSON object when generating a certificate.
 
 This document describes samples for extensions.
