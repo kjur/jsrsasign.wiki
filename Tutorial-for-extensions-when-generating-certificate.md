@@ -125,7 +125,17 @@ SubjectAltName and IssuerAltName have the same style of parameters.
 }
 ```
 ### OCSP No Check
+OCSPNoCheck extension is generally used in OCSP responder certificate. It doesn't require any other parameters.
+```JavaScript
+{ extname: "ocspNoCheck" }
+```
 ### Adobe Time Stamp
+This extension is used in Adobe CDS certificate to specify timestamp service URL.
+```JavaScript
+{ extname: "adobeTimeStamp",
+  uri: "http://tsa.example.com/",
+  reqauth: true }
+```
 ### Subject Directory Attributes
 ### Private Extension
 ### CRL Number
