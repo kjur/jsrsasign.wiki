@@ -84,3 +84,22 @@ Otherwise you can explicitly specify them by "issuer" and "sn" members as follow
   issuer: { ldapstr: "CN=CA1,O=Test,C=JP" },
   sn: { hex: "1fda3d..." } }
 ```
+
+### Subject Alt Name and Issuer Alt Name
+SubjectAltName and IssuerAltName have the same style of parameters.
+```JavaScript
+{ extname: "subjectAltName", // for IssuerAltName, "issuerAltName" shall be specified
+  array: [
+    {rfc822: "foo@example.com"},    // [1] rfc822Name
+    {dns: "example.org"},           // [2] dNSName
+    {dn: "/C=JP/O=Test"},           // [4] Name (i.e. X.500 Name)
+    {dn: {str: "/C=JP/O=Test"}},    // [4] Name
+    {dn: {ldapstr: "O=Test,C=JP"}}, // [4] Name
+    {dn: {certissuer: "-----BEGIN CERTIFICATE..."}},  // [4] Name (issuer name of certificate)
+    {dn: {certsubject: "-----BEGIN CERTIFICATE..."}}, // [4] Name (subject name of certificate)
+    {uri: "http://example.net/"},   // [6] uniformResourceIdentifier
+    {ip: "192.168.1.1"},            // [8] iPAddress (IPv4 address)
+    {ip: "2001:db4::4:1"}           // [8] iPAddress (IPv6 address)
+  ] }
+```
+[0] otherName, [3] x400Address, [5] ediPartyName and [8] registeredID are not supported yet.
