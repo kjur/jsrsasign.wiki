@@ -48,3 +48,12 @@ Key usage value can also be specified by [DERBitString](https://kjur.github.io/j
     {caissuer: 'https://repository.example.org/ca1.crt'}  
   ] }
 ```
+
+### Subject Key Identifier
+You can specify "kid" by PEM string of certificate or public key or key object which can accept by [KEYUTIL.getKey](https://kjur.github.io/jsrsasign/api/symbols/KEYUTIL.html#.getKey) method.
+```JavaScript
+{ extname: "subjectKeyIdentifier",
+  kid: ...PEM-OF-CERT-OR-PUBKEY... }
+{ extname: "subjectKeyIdentifier",
+  kid: ...KEYOBJECT... }
+```
