@@ -150,8 +150,27 @@ This extension is used in a qualified certificate. All of supported attributes a
 ```
 ### Private Extension
 If you want to specify a private extension PrivateExtension class can be used. The "extn" member shall have ASN1Util.newObject parameter to specify arbitrary ASN.1 object.
+```JavaScript
 { extname: "1.2.5.6" // any extension OID
   extn: {seq: [{prnstr:"abc"},{utf8str:"def"}]} }
+```
 ### CRL Number
+This extension may be specified in a CRL extension.
+```JavaScript
+{ extname: "cRLNumber", 
+  num: {"int": 12345} }
+```
+
 ### CRL Reason
+This extension may be specified in CRL entry extension or single OCSP response.
+```JavaScript
+{ extname: "cRLReason",
+  code: 2 } // (2) cACompromise
+```
+
 ### OCSP Nonce
+This extension may be specified in OCSP response extension.
+```JavaScript
+{ extname: "ocspNonce",
+  hex: "12ab..." }
+```
