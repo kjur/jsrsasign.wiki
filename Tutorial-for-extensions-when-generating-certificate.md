@@ -50,7 +50,7 @@ Key usage value can also be specified by [DERBitString](https://kjur.github.io/j
 ```
 
 ### Subject Key Identifier
-You can specify "kid" by PEM string of certificate or public key or key object which can accept by [KEYUTIL.getKey](https://kjur.github.io/jsrsasign/api/symbols/KEYUTIL.html#.getKey) method.
+You can specify "kid" by PEM string of certificate or public key or key object which can accept by [KEYUTIL.getKey](https://kjur.github.io/jsrsasign/api/symbols/KEYUTIL.html#.getKey) method. Its key ID value will be calculated automatically by the method specified in [RFC 5280 section 4.2.1.2 (1)](https://tools.ietf.org/html/rfc5280#section-4.2.1.2).
 ```JavaScript
 { extname: "subjectKeyIdentifier",
   kid: ...PEM-OF-CERT-OR-PUBKEY... }
