@@ -137,7 +137,21 @@ This extension is used in Adobe CDS certificate to specify timestamp service URL
   reqauth: true }
 ```
 ### Subject Directory Attributes
+This extension is used in a qualified certificate. All of supported attributes are in this example.
+```JavaScript
+{ extname: "subjectDirectoryAttributes",
+  array: [
+    { attr: "dateOfBirth", str: "19701231230000Z" },
+    { attr: "placeOfBirth", str: "Tokyo" },
+    { attr: "gender", str: "F" },
+    { attr: "countryOfCitizenship", str: "JP" },
+    { attr: "countryOfResidence", str: "JP" }
+  ] }
+```
 ### Private Extension
+If you want to specify a private extension PrivateExtension class can be used. The "extn" member shall have ASN1Util.newObject parameter to specify arbitrary ASN.1 object.
+{ extname: "1.2.5.6" // any extension OID
+  extn: {seq: [{prnstr:"abc"},{utf8str:"def"}]} }
 ### CRL Number
 ### CRL Reason
 ### OCSP Nonce
