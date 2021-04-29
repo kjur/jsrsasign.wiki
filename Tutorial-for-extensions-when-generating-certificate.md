@@ -61,3 +61,24 @@ https://kjur.github.io/jsrsasign/api/symbols/KJUR.asn1.DEROctetString.html).
 { extname: "subjectKeyIdentifier", hex: "1abd23f..." }
 { extname: "subjectKeyIdentifier", str: "\x3f\xa1..." }
 ```
+
+### Authority Key Identifier
+AuthorityKeyIdentifier has three optional fields. 
+```
+AuthorityKeyIdentifier ::= SEQUENCE {
+  keyIdentifier             [0] KeyIdentifier           OPTIONAL,
+  authorityCertIssuer       [1] GeneralNames            OPTIONAL,
+  authorityCertSerialNumber [2] CertificateSerialNumber OPTIONAL  }
+```
+As for "keyIdentifier", the same members as "SubjectKeyIdentifier" are available.
+For "authorityCertIssuer" and "authorityCertSerialNumber", you can specify them by "isscert" member with certificate PEM string.
+```JavaScript
+{ extname: "authorityKeyIdentifier",
+  isscert: "-----BEGIN CERTIFICATE..." }
+```
+Otherwise you can explicitly specify them by "issuer" and "sn" members as follows:
+```JavaScript
+{ extname: "authorityKeyIdentifier",
+  issuer: { ldapstr: "CN=CA1,O=Test,C=JP" },
+  sn: { hex: "1fda3d..." } }
+```
