@@ -103,3 +103,24 @@ SubjectAltName and IssuerAltName have the same style of parameters.
   ] }
 ```
 [0] otherName, [3] x400Address, [5] ediPartyName and [8] registeredID are not supported yet.
+
+### Certificate Policies
+```JavaScript
+{ extname: "certificatePolicies",
+  array: [ // array of PolicyInformation
+    { policyoid: "1.2.3.4.5",
+      array: [ // PolicyQualifiers
+        { cps: "https://example.com/repository" },
+        { unotice: {
+          noticeref: { // CA SHOULD NOT use this by RFC
+            org: {type: "ia5", str: "Sample Org"},
+            noticenum: [{int: 5}, {hex: "01af"}]
+          },
+          exptext: {type: "ia5", str: "Sample Policy"}
+        } }
+      ]
+    },
+    { policyoid: "0.1.2.3.4" }
+  ]
+}
+```
