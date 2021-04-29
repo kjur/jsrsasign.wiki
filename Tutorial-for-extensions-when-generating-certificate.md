@@ -55,7 +55,7 @@ You can specify "kid" by PEM string of certificate or public key or key object w
 { extname: "subjectKeyIdentifier", kid: ...PEM-OF-CERT-OR-PUBKEY... }
 { extname: "subjectKeyIdentifier", kid: ...KEYOBJECT... }
 ```
-Otherwise you can explicitly specify key identifier by "hex" or raw string which can be accepted by [DEROctetString class](
+Otherwise you can explicitly specify key identifier value by hexadecimal or raw string which can be accepted by [DEROctetString class](
 https://kjur.github.io/jsrsasign/api/symbols/KJUR.asn1.DEROctetString.html).
 ```JavaScript
 { extname: "subjectKeyIdentifier", hex: "1abd23f..." }
