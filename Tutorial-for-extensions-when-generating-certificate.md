@@ -74,11 +74,13 @@ As for "keyIdentifier", the same members as "SubjectKeyIdentifier" are available
 For "authorityCertIssuer" and "authorityCertSerialNumber", you can specify them by "isscert" member with certificate PEM string.
 ```JavaScript
 { extname: "authorityKeyIdentifier",
+  kid: "-----BEGIN CERTIFICATE...",
   isscert: "-----BEGIN CERTIFICATE..." }
 ```
 Otherwise you can explicitly specify them by "issuer" and "sn" members as follows:
 ```JavaScript
 { extname: "authorityKeyIdentifier",
+  kid: "-----BEGIN CERTIFICATE...",
   issuer: { ldapstr: "CN=CA1,O=Test,C=JP" },
   sn: { hex: "1fda3d..." } }
 ```
