@@ -50,10 +50,14 @@ Key usage value can also be specified by [DERBitString](https://kjur.github.io/j
 ```
 
 ### Subject Key Identifier
-You can specify "kid" by PEM string of certificate or public key or key object which can accept by [KEYUTIL.getKey](https://kjur.github.io/jsrsasign/api/symbols/KEYUTIL.html#.getKey) method. Its key ID value will be calculated automatically by the method specified in [RFC 5280 section 4.2.1.2 (1)](https://tools.ietf.org/html/rfc5280#section-4.2.1.2).
+You can specify "kid" by PEM string of certificate or public key or key object which can be accepted by [KEYUTIL.getKey](https://kjur.github.io/jsrsasign/api/symbols/KEYUTIL.html#.getKey) method. Its key ID value will be calculated automatically by the method specified in [RFC 5280 section 4.2.1.2 (1)](https://tools.ietf.org/html/rfc5280#section-4.2.1.2).
 ```JavaScript
-{ extname: "subjectKeyIdentifier",
-  kid: ...PEM-OF-CERT-OR-PUBKEY... }
-{ extname: "subjectKeyIdentifier",
-  kid: ...KEYOBJECT... }
+{ extname: "subjectKeyIdentifier", kid: ...PEM-OF-CERT-OR-PUBKEY... }
+{ extname: "subjectKeyIdentifier", kid: ...KEYOBJECT... }
+```
+Otherwise you can explicitly specify key identifier by "hex" or raw string which can be accepted by [DEROctetString class](
+https://kjur.github.io/jsrsasign/api/symbols/KJUR.asn1.DEROctetString.html).
+```JavaScript
+{ extname: "subjectKeyIdentifier", hex: "1abd23f..." }
+{ extname: "subjectKeyIdentifier", str: "\x3f\xa1..." }
 ```
