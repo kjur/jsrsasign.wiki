@@ -16,19 +16,19 @@ Off course, you can also clone it by git:
 
 ## PROGRAMMING TUTORIAL
 
-* [MessageDigest class tutorial](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-MessageDigest-class)
-* [Signature class tutorial](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-Signature-class)
-* [ASN.1 DER primitive encoder tutorial](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-ASN1-DER-Primitive-Encoder)
+* [[Tutorial for MessageDigest class]]
+* [[Tutorial for Signature class]]
+* [[Tutorial for ASN1 DER Primitive Encoder]]
 * [[Tutorial for generating X.509 certificate]] ![new page][newbadge]
 * [[Tutorial for extensions when generating certificate]] ![new page][newbadge]
-* [Turtorial for parsing X.509 certificate](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-parsing-X.509-certificate)
-* [Tutorial for interoperability with Java signing](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-interoperability-with-java-signing)
+* [[Tutorial for parsing X.509 certificate]]
+* [[Tutorial for interoperability with java signing]]
 * [[Tutorial for interoperability with OpenSSL in ECDSA signing and verification]] ![new page][newbadge]
 * [[Tutorial for accessing deep inside of ASN.1 structure by using new ASN1HEX.getIdxbyListEx]] ![new page][newbadge]
-* [Tutorial for JWS generation](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWS-generation)
-* [Tutorial for JWS verification](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWS-verification)
-* [Tutorial for JWT generation](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWT-generation)
-* [Tutorial for JWT verification](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-JWT-verification)
+* [[Tutorial for JWS generation]]
+* [[Tutorial for JWS verification]]
+* [[Tutorial for JWT generation]]
+* [[Tutorial for JWT verification]]
 
 You can also find more sample codes in [Node.js sample codes](https://github.com/kjur/jsrsasign/tree/master/sample_node), [tool web pages](https://github.com/kjur/jsrsasign/tree/master/tool), [test codes](https://github.com/kjur/jsrsasign/tree/master/test) and [API documents](https://kjur.github.io/jsrsasign/api/).
 
