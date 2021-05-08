@@ -53,8 +53,8 @@ You can also find more sample codes in [Node.js sample codes](https://github.com
 
 ## Sample Node script tools
 NOTE: Before using there tools, please install "jsrsasign", "jsrsasign-util" and "commander" npm packages since "jsrsasign 6.0.0".
-* [jwssign - sign JWS(JSON Web Signature)](https://github.com/kjur/jsrsasign/wiki/Sample-Node-Tool---jwssign)
-* [jwtverify - verify JWT/JWS signature](https://github.com/kjur/jsrsasign/wiki/Sample-Node-Tool---jwtverify)
+* [[jwssign - sign JWS(JSON Web Signature)|Sample Node Tool   jwssign]]
+* [[jwtverify - verify JWT/JWS signature|Sample Node Tool   jwtverify]]
 * [[more sample tools in Node.JS|Sample Node Tool List]]
 
 [newbadge]: https://img.shields.io/static/v1?label=<&message=new&color=brightgreen "new page"
