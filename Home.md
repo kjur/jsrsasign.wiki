@@ -37,6 +37,7 @@ You can also find more sample codes in [Node.js sample codes](https://github.com
 * [[Tutorial for ASN.1 structure classes of X.509 certificate OBSOLETED]]
 * [[Tutorial for signing and verification with extended RSAKey class]] (DEPRECATED)
 * [Tutorial for reading PKCS#5 RSA private key with password](https://github.com/kjur/jsrsasign/wiki/Tutorial-for-reading-PKCS%235-RSA-private-key-with-password) (class DELETED)
+* [[Tutorial for reading PKCS5 RSA private key with password]] (class DELETED)
 
 ## VERSION MIGRATION GUIDE
 
