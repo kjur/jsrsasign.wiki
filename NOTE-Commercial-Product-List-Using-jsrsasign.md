@@ -57,7 +57,7 @@ The "jsrsasign" library is also bundled by commercial products. Here is a some o
 ## OPEN SOURCE SOFTWARE BUNDLED
 
 - [zoomcharts](https://zoomcharts.com/)
-    - [zoomchars] JavaScript graph chart library [(license)](https://zoomcharts.com/developers/en/overview/oss.html)
+    - [zoomcharts](https://zoomcharts.com/) JavaScript graph chart library [(license)](https://zoomcharts.com/developers/en/overview/oss.html)
 
 ## SAMPLE CODES
 
