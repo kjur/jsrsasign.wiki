@@ -19,12 +19,12 @@ Off course, you can also clone it by git:
 * [[Tutorial for MessageDigest class]]
 * [[Tutorial for Signature class]]
 * [[Tutorial for ASN1 DER Primitive Encoder]]
-* [[Tutorial for generating X.509 certificate]] ![new page][newbadge]
-* [[Tutorial for extensions when generating certificate]] ![new page][newbadge]
+* [[Tutorial for generating X.509 certificate]]
+* [[Tutorial for extensions when generating certificate]]
 * [[Tutorial for parsing X.509 certificate]]
 * [[Tutorial for interoperability with java signing]]
-* [[Tutorial for interoperability with OpenSSL in ECDSA signing and verification]] ![new page][newbadge]
-* [[Tutorial for accessing deep inside of ASN.1 structure by using new ASN1HEX.getIdxbyListEx]] ![new page][newbadge]
+* [[Tutorial for interoperability with OpenSSL in ECDSA signing and verification]]
+* [[Tutorial for accessing deep inside of ASN.1 structure by using new ASN1HEX.getIdxbyListEx]]
 * [[Tutorial for JWS generation]]
 * [[Tutorial for JWS verification]]
 * [[Tutorial for JWT generation]]
@@ -41,15 +41,15 @@ You can also find more sample codes in [Node.js sample codes](https://github.com
 ## VERSION MIGRATION GUIDE
 
 * [[jsrsasign 4.9.x to 5.0.0 JWS API migration guide|NOTE jsrsasign 4.9.x to 5.0.0 JWS API migration guide]]
-* [[jsrsasign 8.0.x to 9.0.0 Certificate and CSR API migration guide|NOTE jsrsasign 8.0.x to 9.0.0 Certificate and CSR API migration guide]] ![new page][newbadge]
+* [[jsrsasign 8.0.x to 9.0.0 Certificate and CSR API migration guide|NOTE jsrsasign 8.0.x to 9.0.0 Certificate and CSR API migration guide]]
 
 ## NOTES
 
 * [[DN(distinguished name) representation in jsrsasign (06-Nov-2016)|NOTE distinguished name representation in jsrsasign]]
 * [[jsrsasign subset package|NOTE jsrsasign subset package]]
 * [[PKCS5 private key ASN.1 structure|NOTE PKCS5 private key ASN.1 structure]]
-* [[string converter list|NOTE string converter list]] ![under construction][underconstruction]
-* [[Commercial Product List Using jsrsasign|NOTE Commercial Product List Using jsrsasign]] ![new page][newbadge]
+* [[string converter list|NOTE string converter list]]
+* [[Commercial Product List Using jsrsasign|NOTE Commercial Product List Using jsrsasign]]
 
 ## Sample Node script tools
 NOTE: Before using there tools, please install "jsrsasign", "jsrsasign-util" and "commander" npm packages since "jsrsasign 6.0.0".
