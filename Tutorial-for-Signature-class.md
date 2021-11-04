@@ -1,6 +1,6 @@
 [TOP](http://kjur.github.io/jsrsasign/) | [DOWNLOADS](https://github.com/kjur/jsrsasign/tags/) | [TUTORIALS](https://github.com/kjur/jsrsasign/wiki#programming-tutorial) | [API REFERENCE](http://kjur.github.io/jsrsasign/api/) | [DEMOS](http://kjur.github.io/jsrsasign/index.html#demo)
 ***
-The [KJUR.crypto.Signature](http://kjur.github.io/jsrsasign/api/symbols/KJUR.crypto.Signature.html) class is a very similar to Java JCE [java.security.Signature] (http://docs.oracle.com/javase/7/docs/api/index.html?java/security/Signature.html) class for digital signature algorithm calculation. So it's easy to learn.
+The [KJUR.crypto.Signature](http://kjur.github.io/jsrsasign/api/symbols/KJUR.crypto.Signature.html) class is a very similar to Java JCE [java.security.Signature](http://docs.oracle.com/javase/7/docs/api/index.html?java/security/Signature.html) class for digital signature algorithm calculation. So it's easy to learn.
 
 ### Getting Started
 Here is a basic example for 'SHA1withRSA' signature calculation.
