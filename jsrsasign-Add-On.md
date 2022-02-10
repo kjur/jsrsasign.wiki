@@ -1,0 +1,19 @@
+Jsrsasign starts to support Add-On feature from 10.5.2. When you need extra OID definitions, private extensions or functions, you may use add-on's.
+
+# Current List of Add-On NPM packages
+- [jsrsasgn-oid-jpki](https://www.npmjs.com/package/jsrsasign-oid-jpki) - extra object identifier definitions for JPKI Japanese citizen card
+
+If you find or develop "add-on", please let me know. I'll add it to this list.
+
+# Sample usage for add-on
+```
+% npm install -g jsrsasign-oid-jpki
+```
+In your Node script, you can add "jsrsasign-oid-jpki" add-on like this:
+```JavaScript
+var jsrsasign = require("jsrsasign");
+require("jsrsasign-oid-jpki").addon(jsrsasign);
+// Then you can use JPKI OID definitions
+console.log(jsrsasign.KJUR.asn1.x509.OID.name2oid("jpki-pd-commonName"));
+// -> "1.2.392.200149.8.5.5.1"
+```
