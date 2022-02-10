@@ -17,3 +17,4 @@ require("jsrsasign-oid-jpki").addon(jsrsasign);
 console.log(jsrsasign.KJUR.asn1.x509.OID.name2oid("jpki-pd-commonName"));
 // -> "1.2.392.200149.8.5.5.1"
 ```
+You can see JPKI OID definitions by [the code](https://github.com/kjur/jsrsasign-oid-jpki/blob/main/lib/index.js).
