@@ -3,6 +3,7 @@ Jsrsasign starts to support Add-On feature from 10.5.2. When you need extra OID 
 # Current List of Add-On NPM packages
 - [jsrsasgn-oid-jpki](https://www.npmjs.com/package/jsrsasign-oid-jpki) - extra object identifier definitions for JPKI Japanese citizen card
 - [jsrsasgn-oid-jpcomreg](https://www.npmjs.com/package/jsrsasign-oid-jpcomreg) - extra object identifier definitions for Japanese Commercial Registry certificate
+- [jsrsasign-oid-psd2](https://www.npmjs.com/package/jsrsasign-oid-psd2) - EU Payment Services Directive(PSD2) object identifier definitions
 
 If you find or develop "add-on", please let me know. I'll add it to this list.
 
