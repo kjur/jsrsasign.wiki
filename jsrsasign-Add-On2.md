@@ -13,7 +13,21 @@ In the future, custom X.509 extension generator class will also be supported.
 
 Please let me know if you publish any your custom addon. I'll add it here.
 
-## Usage for Node.JS
+## Loading Add-on Module for Node.JS
+Here is a sample for QC.
+```JavaScript
+let jsrsasign = require("jsrsasign");
+require("jsrsasign-addon-qc").register(jsrsasign);
+```
+## Loading Add-on Module for HTML and JavaScript Page
+```html
+<script type="module">
+import jsrsasign from 'https://cdn.jsdelivr.net/npm/jsrsasign@10.7.0/+esm';
+import qcAddon from 'https://cdn.jsdelivr.net/npm/jsrsasign-addon-qc@0.9.4/+esm';
+qcAddon.register(jsrsasign);
+// Then you can use jsrsasign with supports qualified certificate parser and OIDs
+</script>
+```
 
-## Usage for HTML and JavaScript Page
+
 
