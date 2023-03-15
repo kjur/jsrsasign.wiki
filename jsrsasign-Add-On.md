@@ -1,5 +1,7 @@
 Jsrsasign starts to support Add-On feature from 10.5.2. When you need extra OID definitions, private extensions or functions, you may use add-on's.
 
+# CAUTION: New Add On architecture was introduced from 10.7.0. Please see [[jsrsasign Add On2]].
+
 # Current List of Add-On NPM packages
 - [jsrsasign-oid-jpki](https://www.npmjs.com/package/jsrsasign-oid-jpki) - extra object identifier definitions for JPKI Japanese citizen card
 - [jsrsasign-oid-jpcomreg](https://www.npmjs.com/package/jsrsasign-oid-jpcomreg) - extra object identifier definitions for Japanese Commercial Registry certificate
